@@ -2,7 +2,7 @@
  "kuupaev": "2026-12-10",
  "signaalid": {
   "t1": {
-   "hoog": 54,
+   "hoog": 57,
    "horisont": 0,
    "moju": 3
   },
@@ -12,22 +12,22 @@
    "moju": 3
   },
   "t3": {
-   "hoog": 49,
+   "hoog": 52,
    "horisont": 2,
    "moju": 3
   },
   "t4": {
-   "hoog": 71,
+   "hoog": 72,
    "horisont": 2,
    "moju": 2
   },
   "t5": {
-   "hoog": 52,
+   "hoog": 47,
    "horisont": 1,
    "moju": 2
   },
   "t6": {
-   "hoog": 37,
+   "hoog": 41,
    "horisont": 3,
    "moju": 2
   },
@@ -37,7 +37,7 @@
    "moju": 3
   },
   "w2": {
-   "hoog": 35,
+   "hoog": 42,
    "horisont": 3,
    "moju": 3
   },
@@ -47,12 +47,12 @@
    "moju": 3
   },
   "m2": {
-   "hoog": 41,
+   "hoog": 28,
    "horisont": 1,
    "moju": 2
   },
   "m3": {
-   "hoog": 73,
+   "hoog": 61,
    "horisont": 0,
    "moju": 3
   },
