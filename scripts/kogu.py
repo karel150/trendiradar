@@ -62,7 +62,10 @@ def hangi(url, params=None, tries=3, oota=2.0, kas_json=True, timeout=45):
     for k in range(tries):
         try:
             r = SESS.get(url, params=params, timeout=timeout)
-            if r.status_code == 429 or r.status_code >= 500:
+            if r.status_code == 429:
+                time.sleep(oota * 2)
+                raise RuntimeError("HTTP 429 (päringulimiit)")
+            if r.status_code >= 500:
                 raise RuntimeError(f"HTTP {r.status_code}")
             if r.status_code >= 400:
                 # 4xx ei parane kordamisest
@@ -140,11 +143,11 @@ _gd_viimane = [0.0]
 
 
 def gdelt(params):
-    oodata = 5.6 - (time.time() - _gd_viimane[0])
+    oodata = 6.5 - (time.time() - _gd_viimane[0])
     if oodata > 0:
         time.sleep(oodata)
     try:
-        return hangi(GD_URL, params, tries=3, oota=7)
+        return hangi(GD_URL, params, tries=2, oota=8, timeout=25)
     finally:
         _gd_viimane[0] = time.time()
 
@@ -378,8 +381,17 @@ def main():
     eel_sig = {s["id"]: s for s in eelmine.get("signaalid", [])}
     staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in ["openalex", "gdelt", "wiki", "hn", "eurostat", "rss"]}
 
+    jarjest = {k: 0 for k in staatus}
+    keelatud = set()
+    algus = time.time()
+
     def kirjuta_viga(allikas, kus, e):
         staatus[allikas]["viga"] += 1
+        jarjest[allikas] = jarjest.get(allikas, 0) + 1
+        if jarjest[allikas] >= 3 and allikas not in keelatud:
+            keelatud.add(allikas)
+            staatus[allikas]["vead"].append("katkestatud pärast 3 järjestikust viga; ülejäänud signaalid kasutavad eelmist seisu")
+            logi(f"  !! {allikas} katkestatud pärast 3 järjestikust viga")
         if len(staatus[allikas]["vead"]) < 8:
             staatus[allikas]["vead"].append(f"{kus}: {str(e)[:180]}")
         logi(f"  ! {allikas} {kus}: {str(e)[:180]}")
@@ -428,19 +440,26 @@ def main():
 
     tulemus = []
     for s in sig:
-        logi(f"[{s['id']}] {s['nimi']}")
+        logi(f"[{s['id']}] {s['nimi']}  (+{time.time() - algus:.0f} s)")
         p = s.get("paringud") or {}
         eel_all = (eel_sig.get(s["id"]) or {}).get("allikad", {})
         allikad = naidis_allikad(s) if a.naidis else {}
 
         def kasuta(allikas, fn):
-            if a.naidis or allikas not in lubatud:
+            if not a.naidis and allikas in keelatud and allikas in eel_all:
+                allikad[allikas] = {**eel_all[allikas], "vananenud": True}
+                staatus[allikas]["vana"] += 1
+                return
+            if a.naidis or allikas not in lubatud or allikas in keelatud:
                 if not a.naidis and allikas in eel_all:
                     allikad[allikas] = eel_all[allikas]
                 return
             try:
+                t0 = time.time()
                 allikad[allikas] = {**fn(), "seisuga": TANA.isoformat()}
                 staatus[allikas]["ok"] += 1
+                jarjest[allikas] = 0
+                logi(f"  {allikas}: ok ({time.time() - t0:.1f} s)")
             except Exception as e:  # noqa: BLE001
                 kirjuta_viga(allikas, s["id"], e)
                 if allikas in eel_all:
