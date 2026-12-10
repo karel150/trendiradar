@@ -5,6 +5,17 @@ Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniminist
 **Vaade:** https://karel150.github.io/trendiradar/
 **Manustatav vaade:** https://karel150.github.io/trendiradar/?embed=1
 
+## Radarid
+
+| Radar | Seadistus | Andmed | Vaade |
+|---|---|---|---|
+| Tulevikuseire signaalid (STEEPV, 30 signaali) | `config/signaalid.yaml` | `docs/data/radar.json` | [ava](https://karel150.github.io/trendiradar/) |
+| Tehnoloogiaradar (20 tehnoloogiagruppi, 4 valdkonda) | `config/tehnoloogiad.yaml` | `docs/data/tehnoloogiad.json` | [ava](https://karel150.github.io/trendiradar/?radar=tehnoloogiad) |
+
+Tehnoloogiaradari valdkonnad: digitehnoloogiad (T01–T08), bio- ja tervisetehnoloogiad (T09–T12), energiatehnoloogiad (T13–T16), materjalid ja tootmine (T17–T20). Detailvaade näitab ingliskeelset nimetust, tehnoloogiat nimetavaid ülevaateid (JRC, McKinsey, Stanford, WEF) ja lähimaid TAIE fookusvaldkondi. **Horisont, mõju ja ebakindlus on tehnoloogiaradaris esialgne hinnang ja vajab analüütiku ülevaatust.**
+
+Uue radari lisamiseks loo `config/<nimi>.yaml` (vt `tehnoloogiad.yaml` struktuuri: `pealkiri`, `kirjeldus`, `yksus`, `sektorid`, `signaalid`), lisa nimi töövoogude `for r in ...` tsüklitesse ja `docs/index.html` loendisse `RADARID`.
+
 ## Kuidas see töötab
 
 | Kiht | Ajahorisont | Allikas | Mida mõõdetakse |
@@ -59,10 +70,10 @@ cd docs && python -m http.server         # ava http://localhost:8000
 
 ## Lisamine majanduse dashboardile
 
-**1. Iframe** (kõige lihtsam, Quarto või mis tahes HTML-leht):
+**1. Iframe** (kõige lihtsam, Quarto või mis tahes HTML-leht). `radar=signaalid` või `radar=tehnoloogiad`; lisa `&ainult` radarivahetuse peitmiseks:
 
 ```html
-<iframe src="https://karel150.github.io/trendiradar/?embed=1&teema=light"
+<iframe src="https://karel150.github.io/trendiradar/?radar=tehnoloogiad&embed=1&teema=light"
         style="width:100%;height:1500px;border:0" loading="lazy" title="Trendiradar"></iframe>
 ```
 
@@ -74,7 +85,7 @@ cd docs && python -m http.server         # ava http://localhost:8000
 <script src="https://karel150.github.io/trendiradar/trendiradar.js"></script>
 <script>
   TrendiRadar.mount('#trendiradar', {
-    andmed: 'https://karel150.github.io/trendiradar/data/radar.json',
+    andmed: 'https://karel150.github.io/trendiradar/data/tehnoloogiad.json',   // või data/radar.json
     pealkiri: false,     // dashboardi vahekaardil pole eraldi pealkirja vaja
     teema: 'light'       // 'auto' | 'light' | 'dark'
   });

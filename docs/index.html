@@ -23,10 +23,18 @@
   const q = new URLSearchParams(location.search);
   const embed = q.has('embed');
   if (embed) document.body.classList.add('embed');
+  const RADARID = [
+    { id: 'signaalid', nimi: 'Tulevikuseire signaalid', andmed: 'data/radar.json' },
+    { id: 'tehnoloogiad', nimi: 'Tehnoloogiaradar', andmed: 'data/tehnoloogiad.json' }
+  ];
+  const aktiivne = RADARID.find(r => r.id === q.get('radar')) || RADARID[0];
+  const link = r => { const u = new URLSearchParams(q); u.set('radar', r.id); return '?' + u.toString(); };
+  document.title = aktiivne.id === 'signaalid' ? 'MKM trendiradar' : 'MKM ' + aktiivne.nimi.toLowerCase();
   TrendiRadar.mount('#radar', {
-    andmed: 'data/radar.json',
+    andmed: aktiivne.andmed,
     pealkiri: !embed,
-    teema: q.get('teema') || 'auto'
+    teema: q.get('teema') || 'auto',
+    radarid: q.has('ainult') ? [] : RADARID.map(r => ({ nimi: r.nimi, url: link(r), aktiivne: r === aktiivne }))
   });
 </script>
 </body>

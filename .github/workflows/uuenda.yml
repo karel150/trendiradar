@@ -23,7 +23,7 @@ concurrency:
 jobs:
   uuenda:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -42,13 +42,16 @@ jobs:
           EPO_KEY: ${{ secrets.EPO_KEY }}
           EPO_SECRET: ${{ secrets.EPO_SECRET }}
           ALLIKAD: ${{ github.event.inputs.allikad }}
+          GDELT_EELARVE_MIN: '9'
         run: |
           if [ -n "$ALLIKAD" ]; then
             [[ "$ALLIKAD" =~ ^[a-z,]+$ ]] || { echo "Vigane allikate loend"; exit 1; }
-            python scripts/kogu.py --allikad "$ALLIKAD"
-          else
-            python scripts/kogu.py
           fi
+          for r in signaalid tehnoloogiad; do
+            echo "::group::Radar $r"
+            if [ -n "$ALLIKAD" ]; then python scripts/kogu.py --radar "$r" --allikad "$ALLIKAD"; else python scripts/kogu.py --radar "$r"; fi
+            echo "::endgroup::"
+          done
 
       - name: Salvesta andmed
         run: |

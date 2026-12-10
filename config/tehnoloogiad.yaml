@@ -1,0 +1,423 @@
+# MKM tehnoloogiaradar: 20 tehnoloogiagruppi
+# ---------------------------------------------------------------
+# Väljade tähendus on sama mis failis signaalid.yaml. Lisaväljad (en_nimi, nimetavad, taie,
+# alamvaldkondi) kuvatakse detailvaates.
+#
+# NB! horisont, moju ja ebakindlus on ESIALGNE hinnang ja vajab analüütiku ülevaatust:
+#   horisont   = millal on oodata tehnoloogia olulist mõju Eesti majandusele
+#                (0 = 0–2 a, 1 = 2–5 a, 2 = 5–10 a, 3 = 10+ a)
+#   moju       = oodatav mõju Eesti majandusele (1–3)
+#   ebakindlus = kui ebakindel on tehnoloogia areng ja mõju (1–3)
+#   tyyp       = trend (laialt kasutusele jõudmas) või signaal (varajane, tekkiv)
+
+pealkiri: Tehnoloogiaradar
+kirjeldus: 20 tehnoloogiagruppi, mida rahvusvahelised ülevaated (JRC, McKinsey, Stanford, WEF) peavad kriitiliseks. Valdkond, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, patentide, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.
+yksus: tehnoloogiat
+sektorid: [Digitehnoloogiad, Bio- ja tervisetehnoloogiad, Energiatehnoloogiad, Materjalid ja tootmine]
+
+signaalid:
+
+- id: T01
+  nimi: Tehisintellekti mudelid ja TI-põhised lahendused
+  en_nimi: AI models and AI-native solutions
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 2
+  alamvaldkondi: 7
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: [digi3, digi4]
+  kirjeldus: Alusmudelid, keelemudelid ja nende peale ehitatud TI-põhised tooted ning tööprotsessid.
+  moju_eestile: Tootlikkuse kasv teenustes ja avalikus sektoris; eeldab andmeid, oskusi ja arvutusvõimsust.
+  eurostat: ai_ettevotted
+  paringud:
+    openalex: '"large language model" OR "foundation model" OR "generative AI"'
+    patendid: 'ta="large language model" or ta="generative artificial intelligence" or ta="foundation model"'
+    gdelt: '("generative AI" OR "large language model")'
+    wiki: Large_language_model
+    hn: LLM
+    markesonad: [large language model, generative AI, foundation model, tehisintellekt, keelemudel]
+
+- id: T02
+  nimi: Robootika ja kehastatud tehisintellekt
+  en_nimi: Robotics and embodied AI
+  sektor: Digitehnoloogiad
+  tyyp: signaal
+  horisont: 1
+  moju: 3
+  ebakindlus: 3
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: [digi1]
+  kirjeldus: Robotid, mis õpivad ja tegutsevad füüsilises keskkonnas, sh humanoidrobotid ja koostöörobotid.
+  moju_eestile: Leevendab tööjõupuudust tööstuses ja logistikas; investeerimisvõime ja oskused on piiravad tegurid.
+  eurostat: toostus
+  paringud:
+    openalex: '"embodied AI" OR "humanoid robot" OR "robot learning"'
+    patendid: 'ta="humanoid robot" or ta="robot learning" or ta="collaborative robot"'
+    gdelt: '("humanoid robot" OR "embodied AI")'
+    wiki: Robotics
+    hn: robotics
+    markesonad: [embodied, humanoid, robotics, robootika, cobot]
+
+- id: T03
+  nimi: Autonoomsed süsteemid ja droonid
+  en_nimi: Autonomous systems and drones
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 2
+  nimetavad: [JRC, McKinsey, Stanford]
+  taie: [digi1]
+  kirjeldus: Droonid, isejuhtivad sõidukid ja autonoomsed süsteemid nii tsiviil- kui ka kaitsekasutuses.
+  moju_eestile: Kiiresti kasvav kaitse- ja kaksikkasutusega tööstus; võimalused logistikas ja seires.
+  paringud:
+    openalex: '"unmanned aerial vehicle" OR "autonomous vehicle" OR "drone swarm"'
+    patendid: 'ta="unmanned aerial vehicle" or ta="drone"'
+    gdelt: '(drones OR "autonomous vehicle")'
+    wiki: Unmanned_aerial_vehicle
+    hn: drone
+    markesonad: [drone, droon, unmanned aerial, autonomous vehicle, isejuhtiv]
+
+- id: T04
+  nimi: Kvanttehnoloogiad
+  en_nimi: Quantum technologies
+  sektor: Digitehnoloogiad
+  tyyp: signaal
+  horisont: 2
+  moju: 2
+  ebakindlus: 3
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: []
+  kirjeldus: Kvantarvutus, kvantside ja kvantsensorid.
+  moju_eestile: Pikaajaline mõju krüptograafiale ja arvutusmahukatele valdkondadele; lähiajal teadus- ja testtaristu.
+  paringud:
+    openalex: '"quantum computing" OR "quantum sensing" OR "quantum communication"'
+    patendid: 'ta="quantum computer" or ta="quantum sensor" or ta="quantum key distribution"'
+    gdelt: '("quantum computing" OR "quantum computer")'
+    wiki: Quantum_technology
+    hn: quantum computing
+    markesonad: [quantum, kvant]
+
+- id: T05
+  nimi: Küberturve, krüptograafia ja digitaalne usaldus
+  en_nimi: Cybersecurity, cryptography and digital trust
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 1
+  alamvaldkondi: 4
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: [digi2]
+  kirjeldus: Küberkaitse, kvantkindel krüptograafia, digitaalne identiteet ja usaldusteenused.
+  moju_eestile: Digiriigi alus ja Eesti tugev ekspordivaldkond.
+  paringud:
+    openalex: '"cybersecurity" OR "post-quantum cryptography" OR "zero trust"'
+    patendid: 'ta="cybersecurity" or ta="post-quantum" or ta="zero trust"'
+    gdelt: '(cybersecurity OR ransomware)'
+    wiki: Computer_security
+    hn: zero trust
+    markesonad: [cybersecurity, küberturve, küberturvalisus, ransomware, cryptography, krüptograafia, digital identity]
+
+- id: T06
+  nimi: Pooljuhid, fotoonika ja elektroonikakomponendid
+  en_nimi: Semiconductors, photonics and electronic components
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  alamvaldkondi: 3
+  nimetavad: [JRC, McKinsey, Stanford]
+  taie: [digi1]
+  kirjeldus: Kiibid, chiplet'id, integreeritud fotoonika ja muud elektroonikakomponendid.
+  moju_eestile: Euroopa kiibimääruse mõjul tekkivad tarneahelad; Eesti elektroonikatööstus on pigem koostes.
+  eurostat: toostus
+  paringud:
+    openalex: '"integrated photonics" OR "semiconductor manufacturing" OR "chiplet"'
+    patendid: 'ta="photonic integrated circuit" or ta="chiplet"'
+    gdelt: '(semiconductor OR "chip manufacturing")'
+    wiki: Semiconductor_industry
+    hn: semiconductor
+    markesonad: [semiconductor, pooljuht, chips act, kiibimäärus, photonics, fotoonika]
+
+- id: T07
+  nimi: Täiustatud side- ja sensortehnoloogiad
+  en_nimi: Advanced connectivity and sensing
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  alamvaldkondi: 5
+  nimetavad: [JRC, McKinsey]
+  taie: [digi1]
+  kirjeldus: 6G, satelliitinternet ning side ja sensorite ühendamine.
+  moju_eestile: Hajutatud tööstuse ja saarte ühenduvus; sensorandmed seire ja kaitse jaoks.
+  paringud:
+    openalex: '"6G" OR "satellite internet" OR "integrated sensing and communication"'
+    patendid: 'ta="6G" or ta="integrated sensing and communication"'
+    gdelt: '("6G network" OR "satellite internet")'
+    wiki: 6G
+    hn: 6G
+    markesonad: [6G, connectivity, sidetehnoloogia, satellite internet, sensor network]
+
+- id: T08
+  nimi: Kosmosetehnoloogia
+  en_nimi: Space technology
+  sektor: Digitehnoloogiad
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  nimetavad: [JRC, McKinsey, Stanford]
+  taie: []
+  kirjeldus: Väikesatelliidid, satelliidikonstellatsioonid ja Maa seire andmed.
+  moju_eestile: Satelliidiandmete teenused ja kosmose-alased idufirmad; kaitse ja seire.
+  paringud:
+    openalex: '"small satellite" OR "satellite constellation" OR "earth observation"'
+    patendid: 'ta="satellite constellation" or ta="small satellite"'
+    gdelt: '("satellite constellation" OR "space industry")'
+    wiki: NewSpace
+    hn: satellite
+    markesonad: [space, kosmos, satellite, satelliit, earth observation]
+
+- id: T09
+  nimi: Sünteetiline bioloogia, geenitehnoloogia ja genoomika
+  en_nimi: Engineered biology and genomics
+  sektor: Bio- ja tervisetehnoloogiad
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: [tervis1, rv_toit3]
+  kirjeldus: Geenitoimetamine, sünteetiline bioloogia ja genoomiandmete kasutamine.
+  moju_eestile: Geenivaramu andmed loovad eelise personaalmeditsiinis; rakendused toidus ja põllumajanduses.
+  paringud:
+    openalex: '"synthetic biology" OR "CRISPR" OR "genome editing"'
+    patendid: 'ta="CRISPR" or ta="synthetic biology" or ta="genome editing"'
+    gdelt: '(CRISPR OR "gene editing")'
+    wiki: Synthetic_biology
+    hn: CRISPR
+    markesonad: [synthetic biology, CRISPR, genome, geenitehnoloogia, genoomika, biobank, geenivaramu]
+
+- id: T10
+  nimi: Biotootmine ja täppisfermentatsioon
+  en_nimi: Biomanufacturing and precision fermentation
+  sektor: Bio- ja tervisetehnoloogiad
+  tyyp: signaal
+  horisont: 1
+  moju: 2
+  ebakindlus: 3
+  nimetavad: [McKinsey, Stanford, WEF, JRC]
+  taie: [rv_toit3, rv_toit2, rv_puit1, tervis1]
+  kirjeldus: Mikroorganismide abil toodetud valgud, kemikaalid ja materjalid.
+  moju_eestile: Väärindab toidu- ja puidutööstuse kõrvalvooge; Eestis on tegevaid ettevõtteid.
+  paringud:
+    openalex: '"precision fermentation" OR "biomanufacturing"'
+    patendid: 'ta="precision fermentation" or ta="biomanufacturing"'
+    gdelt: '("precision fermentation" OR biomanufacturing)'
+    wiki: Precision_fermentation
+    markesonad: [precision fermentation, biomanufacturing, biotootmine, fermentation, bioeconomy, biomajandus]
+
+- id: T11
+  nimi: Uue põlvkonna ravimid ja täppismeditsiin
+  en_nimi: Advanced therapeutics and precision diagnostics
+  sektor: Bio- ja tervisetehnoloogiad
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  nimetavad: [McKinsey, Stanford, WEF, JRC]
+  taie: [tervis1, tervis2]
+  kirjeldus: Geeni- ja rakuteraapiad, mRNA-ravimid ning täppisdiagnostika.
+  moju_eestile: Tervisetehnoloogia ettevõtete kasv; geenivaramu ja e-tervise andmete kasutus.
+  paringud:
+    openalex: '"cell therapy" OR "gene therapy" OR "mRNA therapeutics" OR "precision medicine"'
+    patendid: 'ta="gene therapy" or ta="cell therapy" or ta="precision medicine"'
+    gdelt: '("gene therapy" OR "precision medicine")'
+    wiki: Precision_medicine
+    markesonad: [precision medicine, täppismeditsiin, personaalmeditsiin, gene therapy, cell therapy]
+
+- id: T12
+  nimi: Neurotehnoloogia
+  en_nimi: Neurotechnology
+  sektor: Bio- ja tervisetehnoloogiad
+  tyyp: signaal
+  horisont: 2
+  moju: 1
+  ebakindlus: 3
+  nimetavad: [JRC, Stanford]
+  taie: [tervis1]
+  kirjeldus: Aju-arvuti liidesed, neurostimulatsioon ja ajutegevuse mõõtmine.
+  moju_eestile: Pikemas plaanis meditsiiniseadmed ja taastusravi; eetika ja andmekaitse küsimused.
+  paringud:
+    openalex: '"brain-computer interface" OR "neurotechnology"'
+    patendid: 'ta="brain-computer interface" or ta="brain computer interface"'
+    gdelt: '("brain-computer interface" OR neurotechnology)'
+    wiki: Brain–computer_interface
+    hn: brain-computer interface
+    markesonad: [brain-computer, neurotechnology, neurotehnoloogia]
+
+- id: T13
+  nimi: Energiasalvestus ja akud
+  en_nimi: Energy storage and batteries
+  sektor: Energiatehnoloogiad
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 1
+  nimetavad: [McKinsey, Stanford, WEF]
+  taie: [energia2]
+  kirjeldus: Võrgusalvestid, uue põlvkonna akukeemiad (naatriumioon, tahkis) ja pikaajaline salvestus.
+  moju_eestile: Taastuvenergia tasakaalustamine ja varustuskindlus; võimalused akukomponentide tootmises.
+  eurostat: taastuv_elekter
+  paringud:
+    openalex: '"energy storage" OR "sodium-ion battery" OR "solid-state battery"'
+    patendid: 'ta="solid-state battery" or ta="sodium-ion battery" or ta="battery energy storage"'
+    gdelt: '("battery storage" OR "energy storage")'
+    wiki: Battery_energy_storage_system
+    hn: battery
+    markesonad: [battery, aku, energy storage, energiasalvest, salvestus]
+
+- id: T14
+  nimi: Nutivõrgud ja energiasüsteemi paindlikkus
+  en_nimi: Smart grids and energy flexibility
+  sektor: Energiatehnoloogiad
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 2
+  nimetavad: [WEF, McKinsey, Stanford]
+  taie: [energia2, digi6]
+  kirjeldus: Tarbimise juhtimine, virtuaalsed elektrijaamad ja võrgu digitaliseerimine.
+  moju_eestile: Sünkroniseeritud võrgus kasvab paindlikkuse väärtus; võimalus Eesti tarkvaraettevõtetele.
+  eurostat: taastuv_elekter
+  paringud:
+    openalex: '"smart grid" OR "demand response" OR "virtual power plant"'
+    patendid: 'ta="smart grid" or ta="virtual power plant" or ta="demand response"'
+    gdelt: '("smart grid" OR "grid flexibility")'
+    wiki: Smart_grid
+    markesonad: [smart grid, nutivõrk, demand response, flexibility, paindlikkus, virtual power plant]
+
+- id: T15
+  nimi: Vesinik ja sünteetilised kütused
+  en_nimi: Hydrogen and e-fuels
+  sektor: Energiatehnoloogiad
+  tyyp: signaal
+  horisont: 1
+  moju: 2
+  ebakindlus: 3
+  nimetavad: [McKinsey, Stanford]
+  taie: [energia1]
+  kirjeldus: Roheline vesinik, elektrolüüserid ja vesinikust toodetud sünteetilised kütused.
+  moju_eestile: Sõltub odavast taastuvelektrist; võimalik roll tööstuses, transpordis ja eksportkütustes.
+  paringud:
+    openalex: '"green hydrogen" OR "electrolyzer" OR "e-fuels"'
+    patendid: 'ta="electrolyzer" or ta="electrolyser" or ta="e-fuel"'
+    gdelt: '("green hydrogen" OR "e-fuels")'
+    wiki: Green_hydrogen
+    markesonad: [hydrogen, vesinik, e-fuel, electrolys, elektrolüüs]
+
+- id: T16
+  nimi: Tuumaenergia ja uue põlvkonna energiatootmine
+  en_nimi: Nuclear and next-generation power generation
+  sektor: Energiatehnoloogiad
+  tyyp: signaal
+  horisont: 2
+  moju: 3
+  ebakindlus: 3
+  nimetavad: [JRC, McKinsey, Stanford]
+  taie: [energia1, rv_maapou6]
+  kirjeldus: Väikesed moodulreaktorid, tuumasüntees ja süvageotermia.
+  moju_eestile: Võimalik stabiilne süsinikuneutraalne elektriallikas; pikk ettevalmistus ja suur kulude ebakindlus.
+  paringud:
+    openalex: '"small modular reactor" OR "fusion energy" OR "deep geothermal"'
+    patendid: 'ta="small modular reactor" or ta="fusion reactor"'
+    gdelt: '("small modular reactor" OR "nuclear power")'
+    wiki: Small_modular_reactor
+    hn: nuclear
+    markesonad: [nuclear, tuumaenergia, small modular, fusion, geothermal, geotermia]
+
+- id: T17
+  nimi: Kriitilised toorained
+  en_nimi: Critical raw materials
+  sektor: Materjalid ja tootmine
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 2
+  nimetavad: [JRC, McKinsey, Stanford, WEF]
+  taie: [rv_maapou4, rv_jaatmed1]
+  kirjeldus: Kriitiliste toorainete kaevandamine, töötlemine, asendamine ja ringlussevõtt.
+  moju_eestile: Haruldaste muldmetallide töötlemine ja magnetitootmine Ida-Virumaal; maavarade uuringud.
+  paringud:
+    openalex: '"critical raw materials" OR "critical minerals" OR "rare earth"'
+    patendid: 'ta="rare earth magnet" or ta="rare earth recycling" or ta="lithium extraction"'
+    gdelt: '("critical minerals" OR "rare earths")'
+    wiki: Rare-earth_element
+    markesonad: [critical raw materials, critical minerals, rare earth, kriitilised toorained, haruldased muldmetallid]
+
+- id: T18
+  nimi: Uudsed materjalid ja nanotehnoloogia
+  en_nimi: Advanced materials and nanotechnology
+  sektor: Materjalid ja tootmine
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  nimetavad: [JRC, Stanford, WEF, McKinsey]
+  taie: [rv_puit1, rv_jaatmed1]
+  kirjeldus: Nanomaterjalid, metamaterjalid, grafeen ja biopõhised materjalid.
+  moju_eestile: Puidu- ja keemiatööstuse väärindamine; Eesti materjaliteaduse tugevused.
+  paringud:
+    openalex: '"advanced materials" OR "metamaterial" OR "graphene" OR "nanomaterials"'
+    patendid: 'ta="graphene" or ta="metamaterial" or ta="nanomaterial"'
+    gdelt: '("advanced materials" OR graphene)'
+    wiki: Nanotechnology
+    hn: graphene
+    markesonad: [advanced materials, nanotechnology, nanotehnoloogia, graphene, grafeen, materjaliteadus]
+
+- id: T19
+  nimi: Süsinikuhõive ja saasteainete kõrvaldamine
+  en_nimi: Carbon capture and pollutant removal
+  sektor: Materjalid ja tootmine
+  tyyp: signaal
+  horisont: 2
+  moju: 2
+  ebakindlus: 3
+  nimetavad: [WEF, Stanford, McKinsey]
+  taie: [rv_jaatmed1, rv_jaatmed3, energia1]
+  kirjeldus: Süsinikdioksiidi püüdmine tööstusest ja õhust, selle ladustamine ja kasutamine.
+  moju_eestile: Põlevkivi- ja tsemenditööstuse heite vähendamine; sõltub süsinikuhinnast.
+  paringud:
+    openalex: '"carbon capture" OR "direct air capture" OR "CCUS"'
+    patendid: 'ta="carbon capture" or ta="direct air capture"'
+    gdelt: '("carbon capture" OR "direct air capture")'
+    wiki: Carbon_capture_and_storage
+    markesonad: [carbon capture, direct air capture, CCS, CCUS, süsinikuhõive]
+
+- id: T20
+  nimi: Kihtlisandustootmine ja digitaalsed kaksikud
+  en_nimi: Additive manufacturing and digital twins
+  sektor: Materjalid ja tootmine
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 1
+  alamvaldkondi: 2
+  nimetavad: [Stanford, McKinsey]
+  taie: [digi1, digi3]
+  kirjeldus: 3D-printimine tööstuses ning tootmisprotsesside virtuaalsed mudelid.
+  moju_eestile: Väikeseeriate ja varuosade kohalik tootmine; efektiivsuse kasv tööstuses.
+  eurostat: tootlikkus
+  paringud:
+    openalex: '"additive manufacturing" OR "3D printing" OR "digital twin"'
+    patendid: 'ta="additive manufacturing" or ta="digital twin"'
+    gdelt: '("3D printing" OR "digital twin")'
+    wiki: 3D_printing
+    hn: 3D printing
+    markesonad: [additive manufacturing, 3D printing, 3D-print, digital twin, digitaalne kaksik]

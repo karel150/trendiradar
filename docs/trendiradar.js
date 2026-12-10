@@ -44,7 +44,7 @@
 .tr-kpi{display:flex;flex-wrap:wrap;gap:10px}.tr-kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 15px;min-width:112px}
 .tr-kpi b{display:block;font-size:28px;line-height:1.1;font-weight:800}.tr-kpi span{font-size:13px;color:var(--mut)}
 .tr-badge{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:12px;background:var(--amber);color:#1c1405;margin-right:6px}
-.tr-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tr-tabs button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.tr-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tr-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.tr-nav a{display:inline-flex;align-items:center;min-height:38px;padding:5px 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}.tr-nav a[aria-current=page]{background:var(--ink);color:var(--card);border-color:var(--ink)}.tr-tabs button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .tr-main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;align-items:start}
 .tr-main.wide{grid-template-columns:minmax(0,1fr)}
 @media(max-width:920px){.tr-main{grid-template-columns:minmax(0,1fr)}}
@@ -129,7 +129,7 @@
       if (st.sek.size && !st.sek.has(s.sektor)) return false;
       if (st.tyyp.size && !st.tyyp.has(s.tyyp)) return false;
       if (st.kiir && s.suund !== 'kiireneb' && !s.uus) return false;
-      if (st.q && !(s.nimi + ' ' + s.kirjeldus + ' ' + s.moju_eestile + ' ' + s.valdkond).toLowerCase().includes(st.q)) return false;
+      if (st.q && !(s.nimi + ' ' + ((s.lisa || {}).en_nimi || '') + ' ' + s.kirjeldus + ' ' + s.moju_eestile + ' ' + s.valdkond).toLowerCase().includes(st.q)) return false;
       return true;
     };
     const vali = id => { st.sel = st.sel === id ? null : id; joonistaPea(); joonistaDetail(); joonistaTabel();
@@ -144,10 +144,11 @@
       const rap = (D.raportid || []).filter(r => (r.kuupaev || '') >= kuu).length;
       const vana = Object.values(D.allikad_staatus || {}).some(v => v.vana > 0 || v.viga > 0);
       el.innerHTML = `
-${opt.pealkiri ? `<header class="tr-hd"><div><h1>Trendiradar</h1>
-<p>Majandus- ja Kommunikatsiooniministeeriumi tulevikuseire. Sektor, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, patentide, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.</p>
+${(opt.radarid || []).length > 1 ? `<nav class="tr-nav" aria-label="Radarid">${opt.radarid.map(r => `<a href="${esc(r.url)}" aria-current="${r.aktiivne ? 'page' : 'false'}">${esc(r.nimi)}</a>`).join('')}</nav>` : ''}
+${opt.pealkiri ? `<header class="tr-hd"><div><h1>${esc(D.pealkiri || 'Trendiradar')}</h1>
+<p>${esc(D.kirjeldus || 'Majandus- ja Kommunikatsiooniministeeriumi tulevikuseire. Sektor, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, patentide, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.')}</p>
 <p style="margin-top:8px">${D.naidisandmed ? '<span class="tr-badge">Näidisandmed</span>' : ''}${vana ? '<span class="tr-badge">Osa allikaid vananenud</span>' : ''}<span class="mut" style="font-size:14px">Uuendatud ${esc(kpv(D.uuendatud))}</span></p></div>
-<div class="tr-kpi"><div><b>${S.length}</b><span>signaali</span></div><div><b>${kiir}</b><span>kiirenevat</span></div><div><b>${uusi}</b><span>uut signaali</span></div><div><b>${rap}</b><span>raportit 30 päevas</span></div></div></header>` : ''}
+<div class="tr-kpi"><div><b>${S.length}</b><span>${esc(D.yksus || 'signaali')}</span></div><div><b>${kiir}</b><span>kiirenevat</span></div><div><b>${uusi}</b><span>uut signaali</span></div><div><b>${rap}</b><span>raportit 30 päevas</span></div></div></header>` : ''}
 <div class="tr-main">
 <section class="tr-card tr-chartcard">
 <div class="tr-tabs" role="tablist">${[['radar', 'Radar'], ['maatriks', 'Hoog × mõju'], ['tabel', 'Tabel'], ['raportid', 'Raportid']].map(([k, n]) => `<button data-v="${k}" aria-pressed="${st.vaade === k}">${n}</button>`).join('')}</div>
@@ -216,10 +217,10 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
     }
 
     function radariAsukohad(W, H) {
-      const R = Math.min(W, H) / 2 * rf(W), yhik = R / 4;
+      const R = Math.min(W, H) / 2 * rf(W), yhik = R / 4, SW = 360 / D.sektorid.length, AMX = Math.min(26, SW * 0.43);
       const pts = D.signaalid.map(s => {
-        const r = rnd(s.id), size = suurus(s), b0 = RB[s.horisont], w = RB[s.horisont + 1] - b0, rr = b0 + w * (0.15 + r() * 0.7), am = Math.min(26, Math.max(5, (0.22 / Math.max(rr, 0.2)) * 57.3));
-        const a = (s.sektor * 60 + am + r() * (60 - 2 * am)) * Math.PI / 180;
+        const r = rnd(s.id), size = suurus(s), b0 = RB[s.horisont], w = RB[s.horisont + 1] - b0, rr = b0 + w * (0.15 + r() * 0.7), am = Math.min(AMX, Math.max(5, (0.22 / Math.max(rr, 0.2)) * 57.3));
+        const a = (s.sektor * SW + am + r() * (SW - 2 * am)) * Math.PI / 180;
         return { s, size, x: rr * Math.sin(a), y: rr * Math.cos(a), lo: b0 + w * 0.12, hi: b0 + w * 0.88 };
       });
       for (let it = 0; it < 80; it++) {
@@ -228,9 +229,9 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
           if (d < m) { const k = (m - d) / 2 / d; p.x -= dx * k; p.y -= dy * k; q.x += dx * k; q.y += dy * k; }
         }
         for (const p of pts) {
-          const r = Math.min(p.hi, Math.max(p.lo, Math.hypot(p.x, p.y))), am = Math.min(26, Math.max(5, (0.22 / Math.max(r, 0.2)) * 57.3));
-          let a = Math.atan2(p.x, p.y) * 57.2958; let rel = ((a - p.s.sektor * 60) % 360 + 360) % 360; if (rel > 210) rel -= 360;
-          rel = Math.min(60 - am, Math.max(am, rel)); a = (p.s.sektor * 60 + rel) / 57.2958; p.x = r * Math.sin(a); p.y = r * Math.cos(a);
+          const r = Math.min(p.hi, Math.max(p.lo, Math.hypot(p.x, p.y))), am = Math.min(AMX, Math.max(5, (0.22 / Math.max(r, 0.2)) * 57.3));
+          let a = Math.atan2(p.x, p.y) * 57.2958; let rel = ((a - p.s.sektor * SW) % 360 + 360) % 360; if (rel > 180 + SW / 2) rel -= 360;
+          rel = Math.min(SW - am, Math.max(am, rel)); a = (p.s.sektor * SW + rel) / 57.2958; p.x = r * Math.sin(a); p.y = r * Math.cos(a);
         }
       }
       return pts.map(p => ({ s: p.s, size: p.size, r: Math.hypot(p.x, p.y), ang: ((Math.atan2(p.x, p.y) * 57.2958) + 360) % 360 }));
@@ -259,7 +260,8 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
       const W = peaChart.getWidth(), H = peaChart.getHeight(), kitsas = W < 540;
       if (st.vaade === 'radar') {
         const pts = radariAsukohad(W, H);
-        const jooned = [0, 1, 2, 3, 4, 5].map(i => ({ type: 'line', coordinateSystem: 'polar', silent: true, symbol: 'none', lineStyle: { color: P.line, width: 1.2 }, data: [[0, i * 60], [4, i * 60]], z: 1 }));
+        const SW = 360 / D.sektorid.length;
+        const jooned = D.sektorid.map((_, i) => ({ type: 'line', coordinateSystem: 'polar', silent: true, symbol: 'none', lineStyle: { color: P.line, width: 1.2 }, data: [[0, i * SW], [4, i * SW]], z: 1 }));
         peaChart.setOption({
           animationDuration: 500, textStyle: { fontFamily: 'inherit' },
           polar: { radius: Math.round(rf(W) * 100) + '%', center: ['50%', '50%'] },
@@ -267,8 +269,8 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
             axisLabel: { show: false } },
           radiusAxis: { type: 'value', min: 0, max: 4, interval: 1, axisLine: { show: false }, axisTick: { show: false }, axisLabel: { show: false },
             splitLine: { show: false } },
-          graphic: [3, 2, 1, 0].map(i => ({ type: 'circle', silent: true, z: 0, shape: { cx: W / 2, cy: H / 2, r: RB[i + 1] / 4 * Math.min(W, H) / 2 * rf(W) }, style: { fill: P.rings[i], stroke: P.line, lineWidth: 1 } })).concat(kitsas ? [] : D.sektorid.map((n, i) => { const ang = (i * 60 + 30) / 57.2958, Rp = Math.min(W, H) / 2 * rf(W) + 14, sx = Math.sin(ang);
-            return { type: 'text', silent: true, z: 5, x: W / 2 + Rp * sx, y: H / 2 - Rp * Math.cos(ang), style: { text: n, fill: P.sek[i], fontSize: 14, fontWeight: 700, fontFamily: getComputedStyle(el).fontFamily, align: sx > 0.2 ? 'left' : sx < -0.2 ? 'right' : 'center', verticalAlign: 'middle' } }; })),
+          graphic: [3, 2, 1, 0].map(i => ({ type: 'circle', silent: true, z: 0, shape: { cx: W / 2, cy: H / 2, r: RB[i + 1] / 4 * Math.min(W, H) / 2 * rf(W) }, style: { fill: P.rings[i], stroke: P.line, lineWidth: 1 } })).concat(kitsas ? [] : D.sektorid.map((n, i) => { const ang = (i * SW + SW / 2) / 57.2958, Rp = Math.min(W, H) / 2 * rf(W) + 14, sx = Math.sin(ang);
+            return { type: 'text', silent: true, z: 5, x: W / 2 + Rp * sx, y: H / 2 - Rp * Math.cos(ang), style: { text: n, fill: P.sek[i % 6], fontSize: 14, fontWeight: 700, fontFamily: getComputedStyle(el).fontFamily, align: sx > 0.2 ? 'left' : sx < -0.2 ? 'right' : 'center', verticalAlign: 'middle' } }; })),
           tooltip: tooltip(),
           series: [...jooned,
             { type: 'scatter', coordinateSystem: 'polar', silent: true, symbolSize: 0, z: 2, data: D.horisondid.map((h, i) => ({ value: [(RB[i] + RB[i + 1]) / 2, 0], label: { show: true, position: 'inside', formatter: h[0], color: P.mut, fontSize: 11, fontWeight: 600, textBorderColor: P.card, textBorderWidth: 3 } })) },
@@ -331,20 +333,21 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
       const es = s.eurostat;
       const pat = (A.epo || {}).uued || [], top = (A.openalex || {}).top || [], art = (A.gdelt || {}).artiklid || [], rap = s.raportid || [];
       const osad = Object.entries(s.hoo_osad || {});
-      box.innerHTML = `<div class="tr-dh"><span class="tr-nr" style="background:${c}">${nrMap[s.id]}</span><h3>${esc(s.nimi)}</h3></div>
+      const L = s.lisa || {}, loend = v => Array.isArray(v) ? v.join(', ') : String(v ?? '');
+      box.innerHTML = `<div class="tr-dh"><span class="tr-nr" style="background:${c}">${nrMap[s.id]}</span><h3>${esc(s.nimi)}${L.en_nimi ? `<br><small class="mut" style="font-size:14px;font-weight:400">${esc(L.en_nimi)}</small>` : ''}</h3></div>
 <div class="tr-tags"><span>${esc(D.sektorid[s.sektor])}</span><span>${TYYP[s.tyyp]}</span><span>${esc(D.horisondid[s.horisont].join(' · '))}</span>${s.uus ? '<span class="am">Uus</span>' : ''}${s.suund === 'kiireneb' ? '<span class="am">Kiireneb</span>' : ''}</div>
 <div class="tr-hoog"><b>${s.hoog ?? '—'}</b><div><strong>Hoog</strong> <small>0–100, 50 = signaalide mediaan${s.hoo_muutus != null ? ` · ${s.hoo_muutus > 0 ? '+' : ''}${s.hoo_muutus} vs ${esc(kpv(D.eelmine_ylevaade))}` : ''}</small></div>
 <div class="tr-osad">${osad.length ? osad.map(([k, z]) => { const w = Math.min(50, Math.abs(z) / 3 * 50); return `<div class="tr-osa"><span>${LUHI[k] || k}</span><i><b style="${z >= 0 ? 'left:50%' : `left:${50 - w}%`};width:${w}%;background:${z >= 0 ? P.pos : P.neg}"></b></i><em>${z > 0 ? '+' : ''}${z.toFixed(1)}</em></div>`; }).join('') : '<span class="mut">Hoo arvutamiseks pole piisavalt andmeid.</span>'}</div></div>
 <div class="tr-meters">${meter('Mõju (hinnang)', s.moju)}${meter('Ebakindlus (hinnang)', s.ebakindlus)}</div>
 <p>${esc(s.kirjeldus)}</p><h4>Mõju Eesti majandusele</h4><p style="margin-top:0">${esc(s.moju_eestile)}</p>
-<dl><dt>MKM valdkond</dt><dd>${esc(s.valdkond) || '—'}</dd></dl>
+<dl>${s.valdkond ? `<dt>MKM valdkond</dt><dd>${esc(s.valdkond)}</dd>` : ''}${L.nimetavad ? `<dt>Nimetavad ülevaated</dt><dd>${esc(loend(L.nimetavad))}</dd>` : ''}${L.taie && loend(L.taie) ? `<dt>Lähimad TAIE fookusvaldkonnad</dt><dd>${esc(loend(L.taie))}</dd>` : ''}${L.alamvaldkondi ? `<dt>Alamvaldkondi</dt><dd>${esc(L.alamvaldkondi)}</dd>` : ''}</dl>
 ${['openalex', 'epo', 'gdelt', 'wiki', 'hn'].map(allikaKaart).join('')}
 ${es && es.rida ? `<div class="tr-src"><header><div><b>Eesti majandus · Eurostat</b><br><span>${esc(es.nimi)}, ${esc(es.yhik)}</span></div><div style="text-align:right"><span class="tr-kasv">${esc(String(es.rida[es.rida.length - 1][1]).replace('.', ','))}</span><br><span>${esc(es.rida[es.rida.length - 1][0])}</span></div></header><div class="tr-spark" data-k="eurostat"></div><div class="tr-note">Tabel <a href="https://ec.europa.eu/eurostat/databrowser/view/${encodeURIComponent(es.tabel)}/default/table" target="_blank" rel="noopener">${esc(es.tabel)}</a>${es.vananenud ? ' · ⚠ vananenud' : ''}</div></div>` : ''}
 ${top.length ? `<h4>Viimase aasta enimviidatud teadustööd</h4><ul class="tr-links">${top.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''} · ${t.viiteid} viidet</span></li>`).join('')}</ul>` : ''}
 ${pat.length ? `<h4>Värsked patendid (viimased 6 kuud)</h4><ul class="tr-links">${pat.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
 ${art.length ? `<h4>Värske meediakajastus</h4><ul class="tr-links">${art.slice(0, 5).map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
 ${rap.length ? `<h4>Seotud raportid ja eeltrükid</h4><ul class="tr-links">${rap.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.voog)}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
-<p class="tr-note" style="margin-top:16px"><a href="https://github.com/${esc(opt.repo)}/blob/main/config/signaalid.yaml" target="_blank" rel="noopener">Muuda signaali hinnangut või päringuid GitHubis</a></p>`;
+<p class="tr-note" style="margin-top:16px"><a href="https://github.com/${esc(opt.repo)}/blob/main/config/${esc(D.radar || 'signaalid')}.yaml" target="_blank" rel="noopener">Muuda hinnangut või päringuid GitHubis</a></p>`;
       box.querySelectorAll('.tr-spark').forEach(n => { const k = n.dataset.k; spark(n, k === 'eurostat' ? es.rida : ((k === 'openalex' || k === 'epo') ? A[k].rida.filter(r => r[0] < new Date().getFullYear()) : A[k].rida), k === 'eurostat' ? P.blue : c); });
     }
 

@@ -15,6 +15,7 @@ Kasutus:
   python scripts/kogu.py --ainult t1,m3     # ainult osa signaale (testimiseks)
   python scripts/kogu.py --allikad wiki,hn  # ainult osa allikaid
   python scripts/kogu.py --naidis           # sünteetilised näidisandmed ilma võrguta (arenduseks)
+  python scripts/kogu.py --radar tehnoloogiad   # teine radar (config/tehnoloogiad.yaml -> docs/data/tehnoloogiad.json)
 
 Keskkonnamuutujad (valikulised): KONTAKT_EPOST (OpenAlexi "polite pool"), OPENALEX_API_KEY, EPO_KEY ja EPO_SECRET (patendid).
 """
@@ -44,6 +45,8 @@ AJALUGU = VALJUND / "ajalugu"
 SEKTORID = ["Sotsiaalne", "Tehnoloogiline", "Majanduslik", "Keskkond", "Poliitiline", "Väärtused"]
 HORISONDID = [["0–2 a", "Tegutse"], ["2–5 a", "Valmistu"], ["5–10 a", "Jälgi"], ["10+ a", "Skanni"]]
 TYYBID = {"megatrend", "trend", "signaal", "wildcard"}
+TUNTUD_VALJAD = {"id", "nimi", "sektor", "tyyp", "horisont", "moju", "ebakindlus", "kirjeldus", "moju_eestile", "valdkond",
+                 "paringud", "eurostat"}
 HOO_ALLIKAD = ["openalex", "epo", "wiki", "gdelt", "hn"]
 
 KONTAKT = os.environ.get("KONTAKT_EPOST", "").strip()
@@ -208,7 +211,7 @@ def _tekst(x):
 
 def epo_aastad(cql):
     out = []
-    for y in range(TANA.year - 8, TANA.year):
+    for y in range(TANA.year - 6, TANA.year):
         d = epo_get("published-data/search", {"q": f'({cql}) and pd within "{y}0101 {y}1231"', "Range": "1-1"})
         n = ((d or {}).get("ops:world-patent-data", {}).get("ops:biblio-search", {}).get("@total-result-count", 0))
         out.append([y, int(n)])
@@ -470,12 +473,23 @@ def main():
     ap.add_argument("--ainult", help="komaga eraldatud signaalide id-d")
     ap.add_argument("--allikad", help="komaga eraldatud allikad: openalex,epo,gdelt,wiki,hn,eurostat,rss")
     ap.add_argument("--naidis", action="store_true", help="sünteetilised näidisandmed, võrku ei kasutata")
-    ap.add_argument("--valjund", default=str(VALJUND / "radar.json"), help="väljundfail (vaikimisi docs/data/radar.json; --ainult korral radar_test.json)")
+    ap.add_argument("--radar", default="signaalid", help="radari seadistus failist config/<radar>.yaml (vaikimisi signaalid)")
+    ap.add_argument("--valjund", help="väljundfail (vaikimisi docs/data/radar.json või docs/data/<radar>.json)")
     a = ap.parse_args()
-    if a.ainult and a.valjund == str(VALJUND / "radar.json"):
-        a.valjund = str(VALJUND / "radar_test.json")  # osaline käivitus ei kirjuta päris andmeid üle
+    if not re.fullmatch(r"[a-z0-9_-]+", a.radar):
+        sys.exit("vigane radari nimi")
+    global AJALUGU
+    tyvi = "radar" if a.radar == "signaalid" else a.radar
+    AJALUGU = VALJUND / ("ajalugu" if a.radar == "signaalid" else f"ajalugu-{a.radar}")
+    if not a.valjund:
+        # osaline käivitus ei kirjuta päris andmeid üle
+        a.valjund = str(VALJUND / (f"{tyvi}_test.json" if a.ainult else f"{tyvi}.json"))
 
-    sig = yaml.safe_load((CFG / "signaalid.yaml").read_text(encoding="utf-8")) or []
+    toores = yaml.safe_load((CFG / f"{a.radar}.yaml").read_text(encoding="utf-8")) or []
+    meta = {k: v for k, v in toores.items() if k != "signaalid"} if isinstance(toores, dict) else {}
+    sig = (toores.get("signaalid") if isinstance(toores, dict) else toores) or []
+    if meta.get("sektorid"):
+        SEKTORID[:] = list(meta["sektorid"])
     cfg = yaml.safe_load((CFG / "allikad.yaml").read_text(encoding="utf-8")) or {}
     kontrolli_seadistus(sig)
     if a.ainult:
@@ -488,7 +502,7 @@ def main():
         logi("EPO_KEY/EPO_SECRET puuduvad – patendikiht jäetakse vahele")
     kaalud = {**{k: 1.0 for k in HOO_ALLIKAD}, **(cfg.get("kaalud") or {})}
 
-    eelmine = loe_json(a.valjund) or loe_json(VALJUND / "radar.json") or {}
+    eelmine = loe_json(a.valjund) or loe_json(VALJUND / f"{tyvi}.json") or {}
     if eelmine.get("naidisandmed"):
         eelmine = {}  # näidisandmeid ei kasutata kunagi päris andmete varuvariandina
     eel_sig = {s["id"]: s for s in eelmine.get("signaalid", [])}
@@ -626,6 +640,7 @@ def main():
             "horisont": s["horisont"], "moju": s["moju"], "ebakindlus": s["ebakindlus"],
             "kirjeldus": s.get("kirjeldus", ""), "moju_eestile": s.get("moju_eestile", ""), "valdkond": s.get("valdkond", ""),
             "paringud": {k: v for k, v in p.items() if k != "markesonad"},
+            "lisa": {k: v for k, v in s.items() if k not in TUNTUD_VALJAD},
             "allikad": allikad, "raportid": seotud, "eurostat": es,
         })
 
@@ -702,6 +717,7 @@ def main():
     vastus = {
         "uuendatud": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "naidisandmed": bool(a.naidis),
+        "radar": a.radar, "pealkiri": meta.get("pealkiri"), "kirjeldus": meta.get("kirjeldus"), "yksus": meta.get("yksus"),
         "sektorid": SEKTORID, "horisondid": HORISONDID, "kaalud": kaalud,
         "eelmine_ylevaade": (snap or {}).get("kuupaev"),
         "allikad_staatus": staatus,

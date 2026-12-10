@@ -1,6 +1,6 @@
 name: Uuenda patendiandmeid (EPO)
 
-# EPO OPS lubab umbes 5 otsingut minutis, seega patendikiht (~25 min) uueneb eraldi,
+# EPO OPS lubab umbes 5 otsingut minutis, seega patendikiht (~50 min kahe radari peale) uueneb eraldi,
 # pühapäeva öösel enne esmaspäevast täisuuendust.
 on:
   schedule:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   epo:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,8 @@ jobs:
         env:
           EPO_KEY: ${{ secrets.EPO_KEY }}
           EPO_SECRET: ${{ secrets.EPO_SECRET }}
-        run: python scripts/kogu.py --allikad epo
+        run: |
+          for r in signaalid tehnoloogiad; do python scripts/kogu.py --radar "$r" --allikad epo; done
       - name: Salvesta andmed
         run: |
           git config user.name "github-actions[bot]"

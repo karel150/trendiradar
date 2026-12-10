@@ -28,8 +28,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Kogu GDELT-i andmed
         env:
-          GDELT_EELARVE_MIN: '15'
-        run: python scripts/kogu.py --allikad gdelt
+          GDELT_EELARVE_MIN: '7'
+        run: |
+          for r in signaalid tehnoloogiad; do python scripts/kogu.py --radar "$r" --allikad gdelt; done
       - name: Salvesta andmed
         run: |
           git config user.name "github-actions[bot]"
