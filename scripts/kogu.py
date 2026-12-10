@@ -129,15 +129,17 @@ def openalex_top(paring):
 
 
 def openalex_kasv(rida, kogu_rida):
-    """Viimase täisaasta aastakasv 3 aasta jooksul, võrrelduna kogu teaduskirjanduse kasvuga."""
+    """Viimase täisaasta keskmine aastakasv (3 a, väikese baasi korral lühem periood),
+    teaduse puhul võrrelduna kogu teaduskirjanduse kasvuga. Kasutatakse ka patentide jaoks."""
     d = dict(rida)
     k = dict(kogu_rida) if kogu_rida else {}
     y = TANA.year - 1
-    if d.get(y - 3, 0) < 5:
-        return None, None
-    g = logkasv(d[y], d[y - 3]) / 3
-    gk = (logkasv(k[y], k[y - 3]) / 3) if k.get(y - 3) else 0.0
-    return math.exp(g) - 1, g - gk
+    for vahe in (3, 2, 1):
+        if d.get(y - vahe, 0) >= 5 and d.get(y, 0) > 0:
+            g = logkasv(d[y], d[y - vahe]) / vahe
+            gk = (logkasv(k[y], k[y - vahe]) / vahe) if k.get(y - vahe) else 0.0
+            return math.exp(g) - 1, g - gk
+    return None, None
 
 
 # ---------------------------------------------------------------- EPO OPS (patendid)
@@ -165,8 +167,13 @@ def epo_get(tee, params):
         if oodata > 0:
             time.sleep(oodata)
         _epo["viimane"] = time.time()
-        r = SESS.get(f"{EPO_BASE}/rest-services/{tee}", params=params, timeout=45,
-                     headers={"Authorization": f"Bearer {epo_token()}", "Accept": "application/json"})
+        try:
+            r = SESS.get(f"{EPO_BASE}/rest-services/{tee}", params=params, timeout=45,
+                         headers={"Authorization": f"Bearer {epo_token()}", "Accept": "application/json"})
+        except requests.RequestException as e:
+            logi(f"    EPO ühenduse viga ({type(e).__name__}), proovin uuesti")
+            time.sleep(15 * (k + 1))
+            continue
         m = re.search(r"search=(\w+):(\d+)", r.headers.get("X-Throttling-Control", ""))
         if m and int(m.group(2)) > 0:
             _epo["vahe"] = max(2.2, 60 / int(m.group(2)) * 1.15)
@@ -474,7 +481,8 @@ def main():
     if a.ainult:
         valik = set(a.ainult.split(","))
         sig = [s for s in sig if s["id"] in valik]
-    lubatud = set(a.allikad.split(",")) if a.allikad else {"openalex", "epo", "gdelt", "wiki", "hn", "eurostat", "rss"}
+    # EPO (patendid) ja GDELT on aeglased ning uuenevad ka oma töövoogudes; EPO käib ainult siis, kui see on eraldi nimetatud
+    lubatud = set(a.allikad.split(",")) if a.allikad else {"openalex", "gdelt", "wiki", "hn", "eurostat", "rss"}
     if "epo" in lubatud and not (EPO_KEY and EPO_SECRET) and not a.naidis:
         lubatud.discard("epo")
         logi("EPO_KEY/EPO_SECRET puuduvad – patendikiht jäetakse vahele")

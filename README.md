@@ -43,6 +43,8 @@ Valikulised saladused (Settings → Secrets and variables → Actions):
 - `OPENALEX_API_KEY`: tasuta OpenAlexi API võti suurema päevamahu jaoks.
 - `EPO_KEY` ja `EPO_SECRET`: EPO OPS rakenduse Consumer Key ja Consumer Secret (patendikiht). Ilma nendeta jäetakse patendid vahele.
 
+**Patendikiht (EPO)** uueneb eraldi töövoos **Uuenda patendiandmeid (EPO)** pühapäeva öösel, sest EPO lubab vaid umbes 5 otsingut minutis ja kogu kiht võtab ~25 minutit.
+
 Ühe allika eraldi uuendamiseks sisesta Run workflow aknas väljale `allikad` näiteks `epo`.
 
 ## Kohalik arendus
