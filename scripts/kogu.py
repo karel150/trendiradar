@@ -142,7 +142,7 @@ def openalex_kasv(rida, kogu_rida):
 
 # ---------------------------------------------------------------- EPO OPS (patendid)
 EPO_BASE = "https://ops.epo.org/3.2"
-_epo = {"token": None, "aeg": 0.0, "viimane": 0.0}
+_epo = {"token": None, "aeg": 0.0, "viimane": 0.0, "vahe": 2.5}
 
 
 def epo_token():
@@ -157,13 +157,21 @@ def epo_token():
 
 
 def epo_get(tee, params):
-    for k in range(4):
-        oodata = 2.2 - (time.time() - _epo["viimane"])  # alla 30 päringu minutis
+    """EPO OPS päring. EPO annab vastuse päises X-Throttling-Control lubatud päringute arvu minutis
+    (nt "search=green:30"); tempo kohandatakse selle järgi. ThrottlingControlQuota = minutipiirang
+    (oota ja proovi uuesti), IndividualQuotaPerHour / RegisteredQuotaPerWeek = päris kvoot (katkesta)."""
+    for k in range(5):
+        oodata = _epo["vahe"] - (time.time() - _epo["viimane"])
         if oodata > 0:
             time.sleep(oodata)
         _epo["viimane"] = time.time()
         r = SESS.get(f"{EPO_BASE}/rest-services/{tee}", params=params, timeout=45,
                      headers={"Authorization": f"Bearer {epo_token()}", "Accept": "application/json"})
+        m = re.search(r"search=(\w+):(\d+)", r.headers.get("X-Throttling-Control", ""))
+        if m and int(m.group(2)) > 0:
+            _epo["vahe"] = max(2.2, 60 / int(m.group(2)) * 1.15)
+            if m.group(1) in ("black", "red"):
+                _epo["vahe"] = max(_epo["vahe"], 10)
         if r.status_code == 200:
             return r.json()
         if r.status_code == 404:
@@ -171,11 +179,13 @@ def epo_get(tee, params):
         if r.status_code in (400, 401) and "token" in r.text.lower():
             _epo["token"] = None
             continue
+        pohjus = r.headers.get("X-Rejection-Reason", "")
+        if r.status_code == 403 and ("PerHour" in pohjus or "PerWeek" in pohjus):
+            raise RuntimeError(f"EPO kvoot täis ({pohjus})")
         if r.status_code in (403, 429, 500, 503):
-            pohjus = r.headers.get("X-Rejection-Reason", "")
-            if "quota" in pohjus.lower():
-                raise RuntimeError(f"EPO kvoot täis ({pohjus})")
-            time.sleep(10 * (k + 1))
+            logi(f"    EPO piirang ({pohjus or r.status_code}), ootan {30 * (k + 1)} s")
+            _epo["vahe"] = max(_epo["vahe"], 4.0)
+            time.sleep(30 * (k + 1))
             continue
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
     raise RuntimeError("EPO ei vastanud (korduvad piirangud)")
