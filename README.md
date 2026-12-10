@@ -10,6 +10,7 @@ Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniminist
 | Kiht | Ajahorisont | Allikas | Mida mõõdetakse |
 |---|---|---|---|
 | Teadus | 3–7 a | [OpenAlex](https://openalex.org) | teadustööde arv aastas, 3 a aastakasv võrreldes kogu teaduskirjanduse kasvuga; viimase aasta enimviidatud tööd |
+| Patendid | 2–5 a | [EPO Open Patent Services](https://www.epo.org/en/searching-for-patents/data/web-services/ops) | avaldatud patendidokumentide arv aastas (pealkiri ja kokkuvõte), 3 a aastakasv; viimase 6 kuu patendid Espaceneti linkidega |
 | Meedia | 0–18 kuud | [GDELT 2.0 DOC API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | teema osakaal globaalsest meediakajastusest, viimased 30 p vs eelnevad 60 p; värsked artiklid |
 | Avalik tähelepanu | 0–12 kuud | [Wikimedia pageviews](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/) | ingliskeelse Wikipedia artikli vaatamised, viimased 3 kuud vs eelnevad 12 |
 | Tehnoloogiakogukond | 0–24 kuud | [Hacker News (Algolia)](https://hn.algolia.com/api) | lugude arv kvartalis, viimased 4 vs eelnevad 4 kvartalit |
@@ -28,6 +29,7 @@ Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniminist
 
 - **Olemasolev signaal**: muuda faili [`config/signaalid.yaml`](config/signaalid.yaml) otse GitHubis. Salvestamine käivitab andmete uuenduse automaatselt.
 - **Uus signaal vormiga**: [Issues → New issue → Uus signaal](../../issues/new?template=uus-signaal.yml). Repo omaniku vorm lisatakse YAML-faili automaatselt, andmed uuenevad ja vorm suletakse.
+- **Patendipäring** (`patendid`) on EPO CQL-süntaksis: `ta="digital twin" or ta="virtual twin"` (`ta` = pealkiri ja kokkuvõte, `or`/`and` väiketähtedega).
 - **Päringute nõuanded**: OpenAlexis fraasid jutumärkides ja `OR` suurtähtedega; GDELT-is mitu terminit sulgudes, nt `("robotaxi" OR "autonomous taxi")`; Wikipedia artikli pealkiri alakriipsudega, nt `Small_modular_reactor`.
 
 ## Käsitsi uuendamine
@@ -39,6 +41,9 @@ Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud täiskäivitus 
 Valikulised saladused (Settings → Secrets and variables → Actions):
 - `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ jaoks (kiirem ja stabiilsem).
 - `OPENALEX_API_KEY`: tasuta OpenAlexi API võti suurema päevamahu jaoks.
+- `EPO_KEY` ja `EPO_SECRET`: EPO OPS rakenduse Consumer Key ja Consumer Secret (patendikiht). Ilma nendeta jäetakse patendid vahele.
+
+Ühe allika eraldi uuendamiseks sisesta Run workflow aknas väljale `allikad` näiteks `epo`.
 
 ## Kohalik arendus
 
@@ -85,7 +90,6 @@ signaalid <- radar$signaalid[, c("id", "nimi", "horisont", "moju", "hoog", "suun
 
 ## Laiendamise ideed
 
-- **Patendid** (2–5 a kiht): EPO OPS vajab tasuta OAuth2 kontot. Lisa `EPO_KEY`/`EPO_SECRET` saladused ja uus funktsioon failis `kogu.py`.
 - **CORDIS**: Horisont Euroopa projektide arv ja rahastus teemade kaupa.
 - **Riigi Teataja ja EIS**: Eesti eelnõude ja VTK-de voog poliitikakihti.
 

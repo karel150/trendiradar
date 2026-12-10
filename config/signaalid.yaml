@@ -10,6 +10,7 @@
 #
 # paringud (kõik valikulised; puuduv allikas jäetakse hoo arvutusest välja):
 #   openalex:   teadustööde otsing pealkirjast ja kokkuvõttest. Fraasid jutumärkides, OR suurtähtedega.
+#   patendid:   EPO OPS CQL-päring, nt ta="digital twin" or ta="virtual twin" (ta = pealkiri ja kokkuvõte, väiketähtedega or/and)
 #   gdelt:      globaalse meedia päring. Mitu terminit OR-iga peavad olema sulgudes.
 #   wiki:       ingliskeelse Wikipedia artikli pealkiri (alakriipsudega), vaatamiste dünaamika
 #   hn:         Hacker Newsi otsingusõna (ainult tehnoloogiateemadele)
@@ -28,6 +29,7 @@
   valdkond: Digimajandus, tootlikkus
   eurostat: ai_ettevotted
   paringud:
+    patendid: 'ta="large language model" or ta="generative artificial intelligence"'
     openalex: '"generative AI" OR "large language model" OR "large language models"'
     gdelt: '("generative AI" OR "large language model")'
     wiki: Generative_artificial_intelligence
@@ -45,6 +47,7 @@
   moju_eestile: Laialdasel levikul võib VKEde halduskoormus langeda; kasvab vajadus vastutuse ja auditeerimise reeglite järele.
   valdkond: Ettevõtluskeskkond, digimajandus
   paringud:
+    patendid: 'ta="AI agent" or ta="autonomous software agent"'
     openalex: '"AI agents" OR "agentic AI" OR "LLM agents"'
     gdelt: '("AI agents" OR "agentic AI")'
     wiki: AI_agent
@@ -63,6 +66,7 @@
   valdkond: Tööstus, automatiseerimine
   eurostat: toostus
   paringud:
+    patendid: 'ta="humanoid robot"'
     openalex: '"humanoid robot" OR "humanoid robots"'
     gdelt: '("humanoid robot" OR "humanoid robots")'
     wiki: Humanoid_robot
@@ -80,6 +84,7 @@
   moju_eestile: Digiriigi ja e-teenuste usaldusväärsus eeldab õigeaegset üleminekut kvantkindlale krüptograafiale.
   valdkond: Digiriik, küberturvalisus
   paringud:
+    patendid: 'ta="post-quantum" or ta="quantum key distribution"'
     openalex: '"post-quantum cryptography" OR "quantum-safe"'
     gdelt: '("post-quantum" OR "quantum computing")'
     wiki: Post-quantum_cryptography
@@ -98,6 +103,7 @@
   valdkond: Tööstus, innovatsioon
   eurostat: tootlikkus
   paringud:
+    patendid: 'ta="digital twin"'
     openalex: '"digital twin" OR "digital twins"'
     gdelt: '"digital twin"'
     wiki: Digital_twin
@@ -115,6 +121,7 @@
   moju_eestile: Võimalik stabiilne süsinikuneutraalne elektriallikas tööstusele; suur kulude ja ajakava ebakindlus.
   valdkond: Energia, tööstuse konkurentsivõime
   paringud:
+    patendid: 'ta="small modular reactor"'
     openalex: '"small modular reactor" OR "small modular reactors"'
     gdelt: '("small modular reactor" OR "small modular reactors")'
     wiki: Small_modular_reactor
@@ -147,6 +154,7 @@
   moju_eestile: Energiamahukate tööstusharude konkurentsieelised jaotuksid globaalselt ümber.
   valdkond: Energia, tööstus
   paringud:
+    patendid: 'ta="fusion reactor" or ta="tokamak"'
     openalex: '"fusion power plant" OR "fusion energy" OR "tokamak"'
     gdelt: '("fusion energy" OR "nuclear fusion")'
     wiki: Fusion_power
@@ -214,6 +222,7 @@
   moju_eestile: Mõjutab elektroonika- ja akutööstust; haruldaste muldmetallide töötlemine Ida-Virumaal võib saada strateegilise tähenduse.
   valdkond: Tööstus, tarneahelad
   paringud:
+    patendid: 'ta="rare earth magnet" or ta="rare earth recycling"'
     openalex: '"critical raw materials" OR "critical minerals" OR "rare earth supply"'
     gdelt: '("critical minerals" OR "rare earths")'
     wiki: Rare-earth_element
@@ -277,6 +286,7 @@
   valdkond: Energia, regionaalareng
   eurostat: taastuv_elekter
   paringud:
+    patendid: 'ta="offshore wind turbine"'
     openalex: '"offshore wind" AND (Baltic OR "Baltic Sea")'
     gdelt: '"offshore wind"'
     wiki: Offshore_wind_power
@@ -308,6 +318,7 @@
   moju_eestile: Eksportijatele lisandub andmekoormus; Eesti IT-ettevõtetele avaneb lahenduste turg.
   valdkond: Ringmajandus, eksport, digimajandus
   paringud:
+    patendid: 'ta="digital product passport"'
     openalex: '"digital product passport"'
     gdelt: '"digital product passport"'
     markesonad: [digital product passport, ecodesign, ökodisain, tootepass, circular economy, ringmajandus]
@@ -423,6 +434,7 @@
   moju_eestile: Elektri- ja andmeühenduse katkestused võivad tabada tööstust ja e-teenuseid; varuühenduste vajadus kasvab.
   valdkond: Energia, side, varustuskindlus
   paringud:
+    patendid: 'ta="subsea cable" or ta="submarine cable"'
     openalex: '"undersea cable" OR "submarine cable" OR "critical infrastructure protection"'
     gdelt: '("undersea cable" OR "subsea cable")'
     wiki: Submarine_communications_cable
@@ -454,6 +466,7 @@
   moju_eestile: Võimalus Eesti andmekeskustele ja pilveteenustele; ümberkolimise kulud.
   valdkond: Digimajandus, digiriik
   paringud:
+    patendid: 'ta="sovereign cloud" or ta="data sovereignty"'
     openalex: '"digital sovereignty" OR "data sovereignty"'
     gdelt: '("digital sovereignty" OR "sovereign cloud")'
     wiki: Digital_sovereignty

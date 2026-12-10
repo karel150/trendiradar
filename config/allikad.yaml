@@ -4,6 +4,7 @@
 # Hoo skoori kaalud (0 = allikas ei mõjuta hoogu, aga kuvatakse detailvaates)
 kaalud:
   openalex: 1.0     # teadus, 3–7 a ette
+  epo: 1.0          # patendid, 2–5 a ette
   wiki: 0.8         # avalik tähelepanu
   gdelt: 1.0        # meedia, 0–18 kuud
   hn: 0.6           # tehnoloogiakogukond

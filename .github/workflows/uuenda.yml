@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '23 4 * * 1'     # esmaspäeviti 04:23 UTC (06:23 / 07:23 Eesti aja järgi)
   workflow_dispatch:          # käsitsi: Actions → Uuenda trendiradarit → Run workflow
+    inputs:
+      allikad:
+        description: 'Ainult need allikad (nt epo või wiki,hn). Tühi = kõik.'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths: ['config/**', 'scripts/kogu.py']
@@ -34,7 +39,16 @@ jobs:
         env:
           KONTAKT_EPOST: ${{ secrets.KONTAKT_EPOST }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python scripts/kogu.py
+          EPO_KEY: ${{ secrets.EPO_KEY }}
+          EPO_SECRET: ${{ secrets.EPO_SECRET }}
+          ALLIKAD: ${{ github.event.inputs.allikad }}
+        run: |
+          if [ -n "$ALLIKAD" ]; then
+            [[ "$ALLIKAD" =~ ^[a-z,]+$ ]] || { echo "Vigane allikate loend"; exit 1; }
+            python scripts/kogu.py --allikad "$ALLIKAD"
+          else
+            python scripts/kogu.py
+          fi
 
       - name: Salvesta andmed
         run: |

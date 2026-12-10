@@ -19,10 +19,12 @@
   const TASE = ['', 'Madal', 'Keskmine', 'Kõrge'];
   const ALLIKAS = {
     openalex: ['Teadus', 'OpenAlex', 'teadustööd aastas (täisaastad)', 'aastakasv viimase 3 a jooksul'],
+    epo: ['Patendid', 'EPO', 'avaldatud patendidokumente aastas (täisaastad)', 'aastakasv viimase 3 a jooksul'],
     gdelt: ['Meedia', 'GDELT', 'osakaal globaalsest meediakajastusest, nädalakeskmine', 'viimased 30 p vs eelnevad 60 p'],
     wiki: ['Avalik tähelepanu', 'Wikipedia', 'artikli vaatamisi kuus (inglise keel)', 'viimased 3 kuud vs eelnevad 12 kuud'],
     hn: ['Tehnoloogiakogukond', 'Hacker News', 'lugusid kvartalis', 'viimased 4 kvartalit vs eelnevad 4']
   };
+  const LUHI = { openalex: 'Teadus', epo: 'Patendid', wiki: 'Tähelepanu', gdelt: 'Meedia', hn: 'Tehnoloogia' };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const url = u => /^https?:\/\//i.test(String(u || '')) ? esc(u) : '#';
   const pct = k => k == null ? '—' : (k > 0 ? '+' : '') + Math.round(k * 100) + '%';
@@ -143,7 +145,7 @@
       const vana = Object.values(D.allikad_staatus || {}).some(v => v.vana > 0 || v.viga > 0);
       el.innerHTML = `
 ${opt.pealkiri ? `<header class="tr-hd"><div><h1>Trendiradar</h1>
-<p>Majandus- ja Kommunikatsiooniministeeriumi tulevikuseire. Sektor, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.</p>
+<p>Majandus- ja Kommunikatsiooniministeeriumi tulevikuseire. Sektor, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, patentide, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.</p>
 <p style="margin-top:8px">${D.naidisandmed ? '<span class="tr-badge">Näidisandmed</span>' : ''}${vana ? '<span class="tr-badge">Osa allikaid vananenud</span>' : ''}<span class="mut" style="font-size:14px">Uuendatud ${esc(kpv(D.uuendatud))}</span></p></div>
 <div class="tr-kpi"><div><b>${S.length}</b><span>signaali</span></div><div><b>${kiir}</b><span>kiirenevat</span></div><div><b>${uusi}</b><span>uut signaali</span></div><div><b>${rap}</b><span>raportit 30 päevas</span></div></div></header>` : ''}
 <div class="tr-main">
@@ -190,8 +192,8 @@ ${st.vaade === 'radar' ? `<div class="tr-lg">${D.horisondid.map(h => `<span><i>$
         peaChart.on('click', p => { const id = p.data && p.data.id; if (id && ok(D.signaalid.find(s => s.id === id))) vali(id); });
         joonistaPea();
       } else if (st.vaade === 'tabel') {
-        v.innerHTML = `<div class="tr-scroll"><table><thead><tr>${[['nr', 'Nr'], ['nimi', 'Signaal'], ['horisont', 'Horisont'], ['moju', 'Mõju'], ['hoog', 'Hoog'], ['openalex', 'Teadus'], ['gdelt', 'Meedia'], ['wiki', 'Wiki'], ['hn', 'HN']].map(([k, n]) => `<th data-k="${k}">${n}${st.sort[0] === k ? (st.sort[1] > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
-        v.querySelector('thead').addEventListener('click', e => { const th = e.target.closest('th'); if (!th) return; const k = th.dataset.k; st.sort = [k, st.sort[0] === k ? -st.sort[1] : (['hoog', 'moju', 'openalex', 'gdelt', 'wiki', 'hn'].includes(k) ? -1 : 1)]; joonistaVaade(); });
+        v.innerHTML = `<div class="tr-scroll"><table><thead><tr>${[['nr', 'Nr'], ['nimi', 'Signaal'], ['horisont', 'Horisont'], ['moju', 'Mõju'], ['hoog', 'Hoog'], ['openalex', 'Teadus'], ['epo', 'Patendid'], ['gdelt', 'Meedia'], ['wiki', 'Wiki'], ['hn', 'HN']].map(([k, n]) => `<th data-k="${k}">${n}${st.sort[0] === k ? (st.sort[1] > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
+        v.querySelector('thead').addEventListener('click', e => { const th = e.target.closest('th'); if (!th) return; const k = th.dataset.k; st.sort = [k, st.sort[0] === k ? -st.sort[1] : (['hoog', 'moju', 'openalex', 'epo', 'gdelt', 'wiki', 'hn'].includes(k) ? -1 : 1)]; joonistaVaade(); });
         v.querySelector('tbody').addEventListener('click', e => { const r = e.target.closest('tr[data-id]'); if (r) vali(r.dataset.id); });
         v.querySelector('tbody').addEventListener('keydown', e => { const r = e.target.closest('tr[data-id]'); if (r && e.key === 'Enter') vali(r.dataset.id); });
         joonistaTabel();
@@ -294,11 +296,11 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
 
     function joonistaTabel() {
       const tb = el.querySelector('.tr-view tbody'); if (!tb) return;
-      const g = (s, k) => k === 'nr' ? nrMap[s.id] : ['openalex', 'gdelt', 'wiki', 'hn'].includes(k) ? (s.allikad[k] || {}).kasv ?? -1e9 : s[k] ?? -1;
+      const g = (s, k) => k === 'nr' ? nrMap[s.id] : ['openalex', 'epo', 'gdelt', 'wiki', 'hn'].includes(k) ? (s.allikad[k] || {}).kasv ?? -1e9 : s[k] ?? -1;
       const list = D.signaalid.filter(ok).sort((a, b) => { const x = g(a, st.sort[0]), y = g(b, st.sort[0]); return (typeof x === 'string' ? x.localeCompare(y, 'et') : x - y) * st.sort[1]; });
       tb.innerHTML = list.length ? list.map(s => `<tr data-id="${esc(s.id)}" tabindex="0" class="${s.id === st.sel ? 'sel' : ''}"><td><span class="tr-nr" style="background:var(--s${s.sektor})">${nrMap[s.id]}</span></td><td><b>${esc(s.nimi)}</b>${s.uus ? ' <span class="tr-badge" style="font-size:11px">uus</span>' : ''}</td><td>${esc(D.horisondid[s.horisont][0])}</td><td>${TASE[s.moju]}</td>
-<td class="n">${s.hoog ?? '—'}<span class="tr-bar"><b style="width:${s.hoog ?? 0}%;${s.suund === 'kiireneb' ? 'background:var(--amber)' : ''}"></b></span></td>${['openalex', 'gdelt', 'wiki', 'hn'].map(k => `<td class="n">${pct((s.allikad[k] || {}).kasv)}</td>`).join('')}</tr>`).join('')
-        : '<tr><td colspan="9" class="mut">Filtritele vastavaid signaale pole.</td></tr>';
+<td class="n">${s.hoog ?? '—'}<span class="tr-bar"><b style="width:${s.hoog ?? 0}%;${s.suund === 'kiireneb' ? 'background:var(--amber)' : ''}"></b></span></td>${['openalex', 'epo', 'gdelt', 'wiki', 'hn'].map(k => `<td class="n">${pct((s.allikad[k] || {}).kasv)}</td>`).join('')}</tr>`).join('')
+        : '<tr><td colspan="10" class="mut">Filtritele vastavaid signaale pole.</td></tr>';
     }
 
     const meter = (l, v) => `<div class="tr-mt"><span>${l}</span><i>${[1, 2, 3].map(k => `<b class="${k <= v ? 'on' : ''}"></b>`).join('')}</i><em>${TASE[v]}</em></div>`;
@@ -321,35 +323,36 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
       const c = P.sek[s.sektor], A = s.allikad || {};
       const allikaKaart = k => {
         const a = A[k]; if (!a || !a.rida || !a.rida.length) return '';
-        let rida = a.rida; if (k === 'openalex') rida = rida.filter(r => r[0] < new Date().getFullYear());
+        let rida = a.rida; if (k === 'openalex' || k === 'epo') rida = rida.filter(r => r[0] < new Date().getFullYear());
         const m = ALLIKAS[k];
         return `<div class="tr-src"><header><div><b>${m[0]} · ${m[1]}</b><br><span>${m[2]}</span></div><div style="text-align:right"><span class="tr-kasv" style="color:${a.kasv == null ? P.mut : a.kasv >= 0 ? P.pos : P.neg}">${pct(a.kasv)}</span><br><span>${m[3]}</span></div></header>
 <div class="tr-spark" data-k="${k}"></div>${a.vananenud ? `<div class="tr-note">⚠ Allikas ei vastanud, näidatud seis ${esc(kpv(a.seisuga))}.</div>` : ''}${k === 'wiki' && a.artikkel ? `<div class="tr-note">Artikkel: <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(a.artikkel)}" target="_blank" rel="noopener">${esc(a.artikkel.replace(/_/g, ' '))}</a></div>` : ''}</div>`;
       };
       const es = s.eurostat;
-      const top = (A.openalex || {}).top || [], art = (A.gdelt || {}).artiklid || [], rap = s.raportid || [];
+      const pat = (A.epo || {}).uued || [], top = (A.openalex || {}).top || [], art = (A.gdelt || {}).artiklid || [], rap = s.raportid || [];
       const osad = Object.entries(s.hoo_osad || {});
       box.innerHTML = `<div class="tr-dh"><span class="tr-nr" style="background:${c}">${nrMap[s.id]}</span><h3>${esc(s.nimi)}</h3></div>
 <div class="tr-tags"><span>${esc(D.sektorid[s.sektor])}</span><span>${TYYP[s.tyyp]}</span><span>${esc(D.horisondid[s.horisont].join(' · '))}</span>${s.uus ? '<span class="am">Uus</span>' : ''}${s.suund === 'kiireneb' ? '<span class="am">Kiireneb</span>' : ''}</div>
 <div class="tr-hoog"><b>${s.hoog ?? '—'}</b><div><strong>Hoog</strong> <small>0–100, 50 = signaalide mediaan${s.hoo_muutus != null ? ` · ${s.hoo_muutus > 0 ? '+' : ''}${s.hoo_muutus} vs ${esc(kpv(D.eelmine_ylevaade))}` : ''}</small></div>
-<div class="tr-osad">${osad.length ? osad.map(([k, z]) => { const w = Math.min(50, Math.abs(z) / 3 * 50); return `<div class="tr-osa"><span>${ALLIKAS[k][0]}</span><i><b style="${z >= 0 ? 'left:50%' : `left:${50 - w}%`};width:${w}%;background:${z >= 0 ? P.pos : P.neg}"></b></i><em>${z > 0 ? '+' : ''}${z.toFixed(1)}</em></div>`; }).join('') : '<span class="mut">Hoo arvutamiseks pole piisavalt andmeid.</span>'}</div></div>
+<div class="tr-osad">${osad.length ? osad.map(([k, z]) => { const w = Math.min(50, Math.abs(z) / 3 * 50); return `<div class="tr-osa"><span>${LUHI[k] || k}</span><i><b style="${z >= 0 ? 'left:50%' : `left:${50 - w}%`};width:${w}%;background:${z >= 0 ? P.pos : P.neg}"></b></i><em>${z > 0 ? '+' : ''}${z.toFixed(1)}</em></div>`; }).join('') : '<span class="mut">Hoo arvutamiseks pole piisavalt andmeid.</span>'}</div></div>
 <div class="tr-meters">${meter('Mõju (hinnang)', s.moju)}${meter('Ebakindlus (hinnang)', s.ebakindlus)}</div>
 <p>${esc(s.kirjeldus)}</p><h4>Mõju Eesti majandusele</h4><p style="margin-top:0">${esc(s.moju_eestile)}</p>
 <dl><dt>MKM valdkond</dt><dd>${esc(s.valdkond) || '—'}</dd></dl>
-${['openalex', 'gdelt', 'wiki', 'hn'].map(allikaKaart).join('')}
+${['openalex', 'epo', 'gdelt', 'wiki', 'hn'].map(allikaKaart).join('')}
 ${es && es.rida ? `<div class="tr-src"><header><div><b>Eesti majandus · Eurostat</b><br><span>${esc(es.nimi)}, ${esc(es.yhik)}</span></div><div style="text-align:right"><span class="tr-kasv">${esc(String(es.rida[es.rida.length - 1][1]).replace('.', ','))}</span><br><span>${esc(es.rida[es.rida.length - 1][0])}</span></div></header><div class="tr-spark" data-k="eurostat"></div><div class="tr-note">Tabel <a href="https://ec.europa.eu/eurostat/databrowser/view/${encodeURIComponent(es.tabel)}/default/table" target="_blank" rel="noopener">${esc(es.tabel)}</a>${es.vananenud ? ' · ⚠ vananenud' : ''}</div></div>` : ''}
 ${top.length ? `<h4>Viimase aasta enimviidatud teadustööd</h4><ul class="tr-links">${top.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''} · ${t.viiteid} viidet</span></li>`).join('')}</ul>` : ''}
+${pat.length ? `<h4>Värsked patendid (viimased 6 kuud)</h4><ul class="tr-links">${pat.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
 ${art.length ? `<h4>Värske meediakajastus</h4><ul class="tr-links">${art.slice(0, 5).map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.allikas || '')}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
 ${rap.length ? `<h4>Seotud raportid ja eeltrükid</h4><ul class="tr-links">${rap.map(t => `<li><a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.pealkiri)}</a><span>${esc(t.voog)}${t.kuupaev ? ' · ' + esc(kpv(t.kuupaev)) : ''}</span></li>`).join('')}</ul>` : ''}
 <p class="tr-note" style="margin-top:16px"><a href="https://github.com/${esc(opt.repo)}/blob/main/config/signaalid.yaml" target="_blank" rel="noopener">Muuda signaali hinnangut või päringuid GitHubis</a></p>`;
-      box.querySelectorAll('.tr-spark').forEach(n => { const k = n.dataset.k; spark(n, k === 'eurostat' ? es.rida : (k === 'openalex' ? A[k].rida.filter(r => r[0] < new Date().getFullYear()) : A[k].rida), k === 'eurostat' ? P.blue : c); });
+      box.querySelectorAll('.tr-spark').forEach(n => { const k = n.dataset.k; spark(n, k === 'eurostat' ? es.rida : ((k === 'openalex' || k === 'epo') ? A[k].rida.filter(r => r[0] < new Date().getFullYear()) : A[k].rida), k === 'eurostat' ? P.blue : c); });
     }
 
     function joonistaFooter() {
-      const nimed = { openalex: 'OpenAlex', gdelt: 'GDELT', wiki: 'Wikipedia', hn: 'Hacker News', eurostat: 'Eurostat', rss: 'RSS-vood' };
+      const nimed = { openalex: 'OpenAlex', epo: 'EPO patendid', gdelt: 'GDELT', wiki: 'Wikipedia', hn: 'Hacker News', eurostat: 'Eurostat', rss: 'RSS-vood' };
       const st_ = D.allikad_staatus || {};
       const vead = Object.entries(st_).flatMap(([k, v]) => (v.vead || []).map(e => `${nimed[k] || k}: ${e}`));
-      el.querySelector('.tr-ft').innerHTML = `<div>Andmed: OpenAlex (CC0), GDELT Project, Wikimedia pageviews, Hacker News (Algolia), Eurostat, asutuste RSS-vood. Uuendatud ${esc(kpv(D.uuendatud))}.${D.naidisandmed ? ' <b>Näidisandmed – mitte päris mõõtmised.</b>' : ''}</div>
+      el.querySelector('.tr-ft').innerHTML = `<div>Andmed: OpenAlex (CC0), EPO Open Patent Services, GDELT Project, Wikimedia pageviews, Hacker News (Algolia), Eurostat, asutuste RSS-vood. Uuendatud ${esc(kpv(D.uuendatud))}.${D.naidisandmed ? ' <b>Näidisandmed – mitte päris mõõtmised.</b>' : ''}</div>
 <div class="tr-st">${Object.entries(st_).map(([k, v]) => `<span><span class="tr-dot" style="background:${v.viga ? (v.ok ? P.amber : P.neg) : v.ok ? P.pos : P.mut}"></span><b>${nimed[k] || k}</b> ${v.ok} ok${v.vana ? `, ${v.vana} vana` : ''}${v.viga ? `, ${v.viga} viga` : ''}</span>`).join('')}</div>
 ${vead.length ? `<details><summary>Allikate vead (${vead.length})</summary><ul>${vead.map(e => `<li>${esc(e)}</li>`).join('')}</ul></details>` : ''}`;
     }

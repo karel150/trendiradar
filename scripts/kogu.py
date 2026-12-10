@@ -3,6 +3,7 @@
 
 Allikad (kiht -> allikas):
   teadus     OpenAlex (teadustööde arv aastas, viimase aasta enimviidatud tööd)
+  patendid   EPO OPS (avaldatud patendidokumentide arv aastas, värsked patendid)
   meedia     GDELT 2.0 DOC API (meedia tähelepanu osakaal 3 kuu jooksul, värsked artiklid)
   tähelepanu Wikipedia vaatamised (24 kuud)
   tehnoloogia Hacker News (lugude arv kvartalite kaupa)
@@ -15,7 +16,7 @@ Kasutus:
   python scripts/kogu.py --allikad wiki,hn  # ainult osa allikaid
   python scripts/kogu.py --naidis           # sünteetilised näidisandmed ilma võrguta (arenduseks)
 
-Keskkonnamuutujad (valikulised): KONTAKT_EPOST (OpenAlexi "polite pool"), OPENALEX_API_KEY.
+Keskkonnamuutujad (valikulised): KONTAKT_EPOST (OpenAlexi "polite pool"), OPENALEX_API_KEY, EPO_KEY ja EPO_SECRET (patendid).
 """
 import argparse
 import datetime as dt
@@ -43,10 +44,12 @@ AJALUGU = VALJUND / "ajalugu"
 SEKTORID = ["Sotsiaalne", "Tehnoloogiline", "Majanduslik", "Keskkond", "Poliitiline", "Väärtused"]
 HORISONDID = [["0–2 a", "Tegutse"], ["2–5 a", "Valmistu"], ["5–10 a", "Jälgi"], ["10+ a", "Skanni"]]
 TYYBID = {"megatrend", "trend", "signaal", "wildcard"}
-HOO_ALLIKAD = ["openalex", "wiki", "gdelt", "hn"]
+HOO_ALLIKAD = ["openalex", "epo", "wiki", "gdelt", "hn"]
 
 KONTAKT = os.environ.get("KONTAKT_EPOST", "").strip()
 OA_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
+EPO_KEY = os.environ.get("EPO_KEY", "").strip()
+EPO_SECRET = os.environ.get("EPO_SECRET", "").strip()
 UA = "MKM-trendiradar/1.0 (+https://github.com/karel150/trendiradar" + (f"; {KONTAKT}" if KONTAKT else "") + ")"
 SESS = requests.Session()
 SESS.headers["User-Agent"] = UA
@@ -135,6 +138,86 @@ def openalex_kasv(rida, kogu_rida):
     g = logkasv(d[y], d[y - 3]) / 3
     gk = (logkasv(k[y], k[y - 3]) / 3) if k.get(y - 3) else 0.0
     return math.exp(g) - 1, g - gk
+
+
+# ---------------------------------------------------------------- EPO OPS (patendid)
+EPO_BASE = "https://ops.epo.org/3.2"
+_epo = {"token": None, "aeg": 0.0, "viimane": 0.0}
+
+
+def epo_token():
+    if _epo["token"] and time.time() - _epo["aeg"] < 15 * 60:
+        return _epo["token"]
+    r = SESS.post(f"{EPO_BASE}/auth/accesstoken", data={"grant_type": "client_credentials"},
+                  auth=(EPO_KEY, EPO_SECRET), timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f"EPO autentimine ebaõnnestus: HTTP {r.status_code} {r.text[:150]}")
+    _epo["token"], _epo["aeg"] = r.json()["access_token"], time.time()
+    return _epo["token"]
+
+
+def epo_get(tee, params):
+    for k in range(4):
+        oodata = 2.2 - (time.time() - _epo["viimane"])  # alla 30 päringu minutis
+        if oodata > 0:
+            time.sleep(oodata)
+        _epo["viimane"] = time.time()
+        r = SESS.get(f"{EPO_BASE}/rest-services/{tee}", params=params, timeout=45,
+                     headers={"Authorization": f"Bearer {epo_token()}", "Accept": "application/json"})
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code == 404:
+            return None  # päringule vastavaid patente pole
+        if r.status_code in (400, 401) and "token" in r.text.lower():
+            _epo["token"] = None
+            continue
+        if r.status_code in (403, 429, 500, 503):
+            pohjus = r.headers.get("X-Rejection-Reason", "")
+            if "quota" in pohjus.lower():
+                raise RuntimeError(f"EPO kvoot täis ({pohjus})")
+            time.sleep(10 * (k + 1))
+            continue
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+    raise RuntimeError("EPO ei vastanud (korduvad piirangud)")
+
+
+def _loend(x):
+    return x if isinstance(x, list) else ([x] if x else [])
+
+
+def _tekst(x):
+    return x.get("$") if isinstance(x, dict) else x
+
+
+def epo_aastad(cql):
+    out = []
+    for y in range(TANA.year - 8, TANA.year):
+        d = epo_get("published-data/search", {"q": f'({cql}) and pd within "{y}0101 {y}1231"', "Range": "1-1"})
+        n = ((d or {}).get("ops:world-patent-data", {}).get("ops:biblio-search", {}).get("@total-result-count", 0))
+        out.append([y, int(n)])
+    return out
+
+
+def epo_uued(cql):
+    algus = (TANA - dt.timedelta(days=180)).strftime("%Y%m%d")
+    d = epo_get("published-data/search/biblio", {"q": f'({cql}) and pd within "{algus} {TANA:%Y%m%d}"', "Range": "1-5"})
+    tul = ((d or {}).get("ops:world-patent-data", {}).get("ops:biblio-search", {}).get("ops:search-result") or {})
+    out = []
+    for ed in _loend(tul.get("exchange-documents")):
+        for e in _loend(ed.get("exchange-document")):
+            b = e.get("bibliographic-data") or {}
+            pealk = _loend(b.get("invention-title"))
+            nimi = next((_tekst(t) for t in pealk if isinstance(t, dict) and t.get("@lang") == "en"), None) or (_tekst(pealk[0]) if pealk else None)
+            ids = _loend((b.get("publication-reference") or {}).get("document-id"))
+            kuup = next((_tekst(x.get("date")) for x in ids if isinstance(x, dict) and x.get("@document-id-type") == "docdb"), None)
+            taotl = _loend(((b.get("parties") or {}).get("applicants") or {}).get("applicant"))
+            taotleja = next((_tekst((a.get("applicant-name") or {}).get("name")) for a in taotl if isinstance(a, dict) and a.get("@data-format") == "epodoc"), None)
+            pn = f"{e.get('@country', '')}{e.get('@doc-number', '')}{e.get('@kind', '')}"
+            if nimi and pn:
+                out.append({"pealkiri": str(nimi).strip().capitalize(), "url": f"https://worldwide.espacenet.com/patent/search?q=pn%3D{pn}",
+                            "kuupaev": f"{kuup[:4]}-{kuup[4:6]}-{kuup[6:8]}" if kuup and len(kuup) == 8 else None,
+                            "allikas": (str(taotleja).strip().rstrip(",").title() if taotleja else pn)})
+    return out
 
 
 # ---------------------------------------------------------------- GDELT
@@ -342,6 +425,11 @@ def naidis_allikad(s):
         rida[-1][1] = int(rida[-1][1] * 0.9)
         k, g = openalex_kasv(rida, [[y, 9e6 * 1.04 ** (y - 2015)] for y, _ in rida])
         out["openalex"] = {"rida": rida, "kasv": k, "g": g, "top": []}
+    if p.get("patendid"):
+        b = r.uniform(20, 900)
+        rida = [[TANA.year - 8 + i, int(b * math.exp(tr * i) * r.uniform(0.9, 1.1))] for i in range(8)]
+        k, g = openalex_kasv(rida, None)
+        out["epo"] = {"rida": rida, "kasv": k, "g": g, "uued": []}
     if p.get("gdelt"):
         b = r.uniform(0.002, 0.08)
         rida = [[(TANA - dt.timedelta(weeks=12 - i)).isoformat(), round(b * math.exp(tr * i / 6) * r.uniform(0.8, 1.2), 5)] for i in range(13)]
@@ -363,7 +451,7 @@ def naidis_allikad(s):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ainult", help="komaga eraldatud signaalide id-d")
-    ap.add_argument("--allikad", help="komaga eraldatud allikad: openalex,gdelt,wiki,hn,eurostat,rss")
+    ap.add_argument("--allikad", help="komaga eraldatud allikad: openalex,epo,gdelt,wiki,hn,eurostat,rss")
     ap.add_argument("--naidis", action="store_true", help="sünteetilised näidisandmed, võrku ei kasutata")
     ap.add_argument("--valjund", default=str(VALJUND / "radar.json"), help="väljundfail (vaikimisi docs/data/radar.json; --ainult korral radar_test.json)")
     a = ap.parse_args()
@@ -376,14 +464,17 @@ def main():
     if a.ainult:
         valik = set(a.ainult.split(","))
         sig = [s for s in sig if s["id"] in valik]
-    lubatud = set(a.allikad.split(",")) if a.allikad else {"openalex", "gdelt", "wiki", "hn", "eurostat", "rss"}
+    lubatud = set(a.allikad.split(",")) if a.allikad else {"openalex", "epo", "gdelt", "wiki", "hn", "eurostat", "rss"}
+    if "epo" in lubatud and not (EPO_KEY and EPO_SECRET) and not a.naidis:
+        lubatud.discard("epo")
+        logi("EPO_KEY/EPO_SECRET puuduvad – patendikiht jäetakse vahele")
     kaalud = {**{k: 1.0 for k in HOO_ALLIKAD}, **(cfg.get("kaalud") or {})}
 
     eelmine = loe_json(a.valjund) or loe_json(VALJUND / "radar.json") or {}
     if eelmine.get("naidisandmed"):
         eelmine = {}  # näidisandmeid ei kasutata kunagi päris andmete varuvariandina
     eel_sig = {s["id"]: s for s in eelmine.get("signaalid", [])}
-    staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in ["openalex", "gdelt", "wiki", "hn", "eurostat", "rss"]}
+    staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in ["openalex", "epo", "gdelt", "wiki", "hn", "eurostat", "rss"]}
 
     jarjest = {k: 0 for k in staatus}
     keelatud = set()
@@ -482,6 +573,16 @@ def main():
                     top = (eel_all.get("openalex") or {}).get("top", [])
                 return {"rida": rida, "kasv": k, "g": g, "top": top}
             kasuta("openalex", _oa)
+        if p.get("patendid"):
+            def _epo_():
+                rida = epo_aastad(p["patendid"])
+                k, g = openalex_kasv(rida, None)
+                try:
+                    uued = epo_uued(p["patendid"])
+                except Exception:  # noqa: BLE001
+                    uued = (eel_all.get("epo") or {}).get("uued", [])
+                return {"rida": rida, "kasv": k, "g": g, "uued": uued}
+            kasuta("epo", _epo_)
         if p.get("wiki"):
             def _wk():
                 rida, k, g = wiki(p["wiki"])
