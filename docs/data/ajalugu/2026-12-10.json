@@ -2,122 +2,122 @@
  "kuupaev": "2026-12-10",
  "signaalid": {
   "t1": {
-   "hoog": 49,
+   "hoog": 54,
    "horisont": 0,
    "moju": 3
   },
   "t2": {
-   "hoog": 78,
+   "hoog": 92,
    "horisont": 1,
    "moju": 3
   },
   "t3": {
-   "hoog": 48,
+   "hoog": 49,
    "horisont": 2,
    "moju": 3
   },
   "t4": {
-   "hoog": 65,
+   "hoog": 71,
    "horisont": 2,
    "moju": 2
   },
   "t5": {
-   "hoog": 54,
+   "hoog": 52,
    "horisont": 1,
    "moju": 2
   },
   "t6": {
-   "hoog": 45,
+   "hoog": 37,
    "horisont": 3,
    "moju": 2
   },
   "w1": {
-   "hoog": 44,
+   "hoog": 60,
    "horisont": 1,
    "moju": 3
   },
   "w2": {
-   "hoog": 43,
+   "hoog": 35,
    "horisont": 3,
    "moju": 3
   },
   "m1": {
-   "hoog": 37,
+   "hoog": 38,
    "horisont": 0,
    "moju": 3
   },
   "m2": {
-   "hoog": 44,
+   "hoog": 41,
    "horisont": 1,
    "moju": 2
   },
   "m3": {
-   "hoog": 68,
+   "hoog": 73,
    "horisont": 0,
    "moju": 3
   },
   "m4": {
-   "hoog": 54,
+   "hoog": 47,
    "horisont": 1,
    "moju": 2
   },
   "m5": {
-   "hoog": 55,
+   "hoog": 48,
    "horisont": 0,
    "moju": 2
   },
   "w3": {
-   "hoog": 40,
+   "hoog": 47,
    "horisont": 1,
    "moju": 3
   },
   "k1": {
-   "hoog": 62,
+   "hoog": 65,
    "horisont": 0,
    "moju": 2
   },
   "k2": {
-   "hoog": 41,
+   "hoog": 44,
    "horisont": 1,
    "moju": 3
   },
   "k3": {
-   "hoog": 49,
+   "hoog": 36,
    "horisont": 2,
    "moju": 2
   },
   "k4": {
-   "hoog": 66,
+   "hoog": 95,
    "horisont": 1,
    "moju": 2
   },
   "s1": {
-   "hoog": 47,
+   "hoog": 46,
    "horisont": 0,
    "moju": 2
   },
   "s2": {
-   "hoog": 58,
+   "hoog": 64,
    "horisont": 1,
    "moju": 3
   },
   "s3": {
-   "hoog": 62,
+   "hoog": 66,
    "horisont": 1,
    "moju": 2
   },
   "s4": {
-   "hoog": 50,
+   "hoog": 43,
    "horisont": 1,
    "moju": 3
   },
   "p1": {
-   "hoog": 66,
+   "hoog": 69,
    "horisont": 0,
    "moju": 2
   },
   "p2": {
-   "hoog": 51,
+   "hoog": 49,
    "horisont": 0,
    "moju": 3
   },
@@ -127,27 +127,27 @@
    "moju": 3
   },
   "p4": {
-   "hoog": 28,
+   "hoog": 5,
    "horisont": 1,
    "moju": 2
   },
   "v1": {
-   "hoog": 70,
+   "hoog": 75,
    "horisont": 1,
    "moju": 2
   },
   "v2": {
-   "hoog": 47,
+   "hoog": 51,
    "horisont": 1,
    "moju": 2
   },
   "v3": {
-   "hoog": 43,
+   "hoog": 51,
    "horisont": 1,
    "moju": 1
   },
   "v4": {
-   "hoog": 51,
+   "hoog": 56,
    "horisont": 2,
    "moju": 1
   }
