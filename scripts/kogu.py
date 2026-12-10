@@ -143,11 +143,11 @@ _gd_viimane = [0.0]
 
 
 def gdelt(params):
-    oodata = 6.5 - (time.time() - _gd_viimane[0])
+    oodata = 10 - (time.time() - _gd_viimane[0])
     if oodata > 0:
         time.sleep(oodata)
     try:
-        return hangi(GD_URL, params, tries=2, oota=8, timeout=25)
+        return hangi(GD_URL, params, tries=2, oota=15, timeout=25)
     finally:
         _gd_viimane[0] = time.time()
 
@@ -378,6 +378,8 @@ def main():
     kaalud = {**{k: 1.0 for k in HOO_ALLIKAD}, **(cfg.get("kaalud") or {})}
 
     eelmine = loe_json(a.valjund) or loe_json(VALJUND / "radar.json") or {}
+    if eelmine.get("naidisandmed"):
+        eelmine = {}  # näidisandmeid ei kasutata kunagi päris andmete varuvariandina
     eel_sig = {s["id"]: s for s in eelmine.get("signaalid", [])}
     staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in ["openalex", "gdelt", "wiki", "hn", "eurostat", "rss"]}
 
@@ -388,10 +390,11 @@ def main():
     def kirjuta_viga(allikas, kus, e):
         staatus[allikas]["viga"] += 1
         jarjest[allikas] = jarjest.get(allikas, 0) + 1
-        if jarjest[allikas] >= 3 and allikas not in keelatud:
+        piir = 6 if allikas == "gdelt" else 3
+        if jarjest[allikas] >= piir and allikas not in keelatud:
             keelatud.add(allikas)
-            staatus[allikas]["vead"].append("katkestatud pärast 3 järjestikust viga; ülejäänud signaalid kasutavad eelmist seisu")
-            logi(f"  !! {allikas} katkestatud pärast 3 järjestikust viga")
+            staatus[allikas]["vead"].append(f"katkestatud pärast {piir} järjestikust viga; ülejäänud signaalid kasutavad eelmist seisu")
+            logi(f"  !! {allikas} katkestatud pärast {piir} järjestikust viga")
         if len(staatus[allikas]["vead"]) < 8:
             staatus[allikas]["vead"].append(f"{kus}: {str(e)[:180]}")
         logi(f"  ! {allikas} {kus}: {str(e)[:180]}")
@@ -476,17 +479,6 @@ def main():
                     top = (eel_all.get("openalex") or {}).get("top", [])
                 return {"rida": rida, "kasv": k, "g": g, "top": top}
             kasuta("openalex", _oa)
-        if p.get("gdelt"):
-            def _gd():
-                rida, k, g = gdelt_ajarida(p["gdelt"])
-                if not rida:
-                    raise ValueError("tühi ajarida (kontrolli päringut)")
-                try:
-                    art = gdelt_artiklid(p["gdelt"])
-                except Exception:  # noqa: BLE001
-                    art = (eel_all.get("gdelt") or {}).get("artiklid", [])
-                return {"rida": rida, "kasv": k, "g": g, "artiklid": art}
-            kasuta("gdelt", _gd)
         if p.get("wiki"):
             def _wk():
                 rida, k, g = wiki(p["wiki"])
@@ -514,6 +506,44 @@ def main():
             "paringud": {k: v for k, v in p.items() if k != "markesonad"},
             "allikad": allikad, "raportid": seotud, "eurostat": es,
         })
+
+    # GDELT eraldi ja ajaeelarvega: GitHubi jagatud IP-aadressid saavad GDELT-ilt sageli vastuse 429.
+    # Mis eelarvesse ei mahu, kasutab eelmist seisu ja jõuab järgmisel käivitusel uuesti järjekorda.
+    if not a.naidis:
+        eelarve = float(os.environ.get("GDELT_EELARVE_MIN", "18")) * 60
+        gd0 = time.time()
+        # alusta signaalidest, mille GDELT-i andmed on kõige vanemad
+        jarjekord = sorted(zip(tulemus, sig), key=lambda ts: ((eel_sig.get(ts[1]["id"]) or {}).get("allikad", {}).get("gdelt") or {}).get("seisuga") or "")
+        for t, s in jarjekord:
+            q = (s.get("paringud") or {}).get("gdelt")
+            if not q:
+                continue
+            eel = ((eel_sig.get(s["id"]) or {}).get("allikad") or {}).get("gdelt")
+            if "gdelt" not in lubatud or "gdelt" in keelatud or time.time() - gd0 > eelarve:
+                if eel:
+                    t["allikad"]["gdelt"] = {**eel, "vananenud": True}
+                    staatus["gdelt"]["vana"] += 1
+                continue
+            try:
+                t1 = time.time()
+                rida, k, g = gdelt_ajarida(q)
+                if not rida:
+                    raise ValueError("tühi ajarida (kontrolli päringut)")
+                try:
+                    art = gdelt_artiklid(q)
+                except Exception:  # noqa: BLE001
+                    art = (eel or {}).get("artiklid", [])
+                t["allikad"]["gdelt"] = {"rida": rida, "kasv": k, "g": g, "artiklid": art, "seisuga": TANA.isoformat()}
+                staatus["gdelt"]["ok"] += 1
+                jarjest["gdelt"] = 0
+                logi(f"  gdelt {s['id']}: ok ({time.time() - t1:.1f} s)")
+            except Exception as e:  # noqa: BLE001
+                kirjuta_viga("gdelt", s["id"], e)
+                if eel:
+                    t["allikad"]["gdelt"] = {**eel, "vananenud": True}
+                    staatus["gdelt"]["vana"] += 1
+        if time.time() - gd0 > eelarve:
+            staatus["gdelt"]["vead"].append(f"ajaeelarve ({eelarve / 60:.0f} min) täis; ülejäänud signaalid uuenevad järgmisel korral")
 
     # hoo skoor: iga allika kasvumõõdik standardiseeritakse signaalide vahel (robustne z), kaalutud keskmine
     z = {src: robust_z({t["id"]: (t["allikad"].get(src) or {}).get("g") for t in tulemus}) for src in HOO_ALLIKAD}
