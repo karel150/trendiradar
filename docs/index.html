@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MKM trendiradar</title>
+<meta name="description" content="Majandus- ja Kommunikatsiooniministeeriumi tulevikuseire trendiradar: signaalid STEEPV-sektorite ja ajahorisondi järgi, hoog päris andmeallikatest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light dark}
+  body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;background:#f4f6fa}
+  @media (prefers-color-scheme:dark){body{background:#0d1422}}
+  #radar{max-width:1280px;margin:0 auto;padding:clamp(16px,3vw,40px) max(3vw,14px)}
+  body.embed #radar{padding:8px;max-width:none}
+</style>
+</head>
+<body>
+<div id="radar"><p style="padding:20px;color:#5b6782">Laadin trendiradarit…</p></div>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
+<script src="trendiradar.js"></script>
+<script>
+  const q = new URLSearchParams(location.search);
+  const embed = q.has('embed');
+  if (embed) document.body.classList.add('embed');
+  TrendiRadar.mount('#radar', {
+    andmed: 'data/radar.json',
+    pealkiri: !embed,
+    teema: q.get('teema') || 'auto'
+  });
+</script>
+</body>
+</html>

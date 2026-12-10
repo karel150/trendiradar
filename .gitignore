@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+docs/data/radar_test.json
+.venv/

@@ -1,0 +1,86 @@
+# Andmeallikate seadistus
+# ---------------------------------------------------------------
+
+# Hoo skoori kaalud (0 = allikas ei mõjuta hoogu, aga kuvatakse detailvaates)
+kaalud:
+  openalex: 1.0     # teadus, 3–7 a ette
+  wiki: 0.8         # avalik tähelepanu
+  gdelt: 1.0        # meedia, 0–18 kuud
+  hn: 0.6           # tehnoloogiakogukond
+
+# Mõttekodade, asutuste ja eeltrükkide RSS/Atom-vood.
+# Uued kirjed sobitatakse signaalide märksõnadega; kõik kirjed näidatakse vaates "Raportid".
+rss:
+  - nimi: Riigikogu Arenguseire Keskus
+    kiht: Poliitika ja mõttekojad
+    url: https://arenguseire.ee/feed/
+  - nimi: Bruegel
+    kiht: Poliitika ja mõttekojad
+    url: https://www.bruegel.org/rss.xml
+  - nimi: Euroopa Parlamendi mõttekoda (EPRS)
+    kiht: Poliitika ja mõttekojad
+    url: https://www.europarl.europa.eu/rss/doc/publications-thinktank/en.xml
+  - nimi: EKP väljaanded
+    kiht: Poliitika ja mõttekojad
+    url: https://www.ecb.europa.eu/rss/pub.html
+  - nimi: IMF väljaanded
+    kiht: Poliitika ja mõttekojad
+    url: https://www.imf.org/en/Publications/RSS?language=eng
+  - nimi: OECD väljaanded
+    kiht: Poliitika ja mõttekojad
+    url: https://www.oecd.org/en/publications.rss
+  - nimi: arXiv – tehisintellekt
+    kiht: Teadus
+    url: https://rss.arxiv.org/rss/cs.AI
+  - nimi: arXiv – robootika
+    kiht: Teadus
+    url: https://rss.arxiv.org/rss/cs.RO
+  - nimi: arXiv – majandus
+    kiht: Teadus
+    url: https://rss.arxiv.org/rss/econ.GN
+
+# Eesti majanduse kontrollkiht (Eurostat JSON-stat API).
+# Kõik mõõtmed peale aja peavad olema fikseeritud ühele väärtusele.
+eurostat:
+  toostus:
+    nimi: Töötleva tööstuse toodangu indeks
+    yhik: 2021 = 100, sesoonselt ja kalendriefektist tasandatud
+    tabel: sts_inpr_m
+    filtrid: {geo: EE, nace_r2: C, s_adj: SCA, unit: I21}
+    alates: '2018-01'
+  vabad_kohad:
+    nimi: Vabade ametikohtade määr
+    yhik: '%'
+    tabel: jvs_q_nace2
+    filtrid: {geo: EE, nace_r2: B-S, sizeclas: TOTAL, indic_em: JOBRATE, s_adj: NSA}
+    alates: '2015-Q1'
+  tootlikkus:
+    nimi: Reaalne tööjõu tootlikkus töötunni kohta
+    yhik: indeks
+    tabel: nama_10_lp_ulc
+    filtrid: {geo: EE, na_item: RLPR_HW, unit: I15}
+    alates: '2010'
+  taastuv_elekter:
+    nimi: Taastuvenergia osakaal elektris
+    yhik: '%'
+    tabel: nrg_ind_ren
+    filtrid: {geo: EE, nrg_bal: REN_ELC, unit: PC}
+    alates: '2010'
+  vanurid:
+    nimi: 65-aastaste ja vanemate osakaal rahvastikus
+    yhik: '%'
+    tabel: demo_pjanind
+    filtrid: {geo: EE, indic_de: PC_Y65_MAX}
+    alates: '2005'
+  tais_oppimine:
+    nimi: Täiskasvanute (25–64) õppes osalemine viimase 4 nädala jooksul
+    yhik: '%'
+    tabel: trng_lfse_01
+    filtrid: {geo: EE, sex: T, age: Y25-64, unit: PC}
+    alates: '2010'
+  ai_ettevotted:
+    nimi: Tehisintellekti kasutavad ettevõtted (10+ töötajat)
+    yhik: '% ettevõtetest'
+    tabel: isoc_eb_ai
+    filtrid: {geo: EE, indic_is: E_AI_TANY, size_emp: 10_C10_S951_XK, unit: PC_ENT}
+    alates: '2020'

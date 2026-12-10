@@ -1,0 +1,88 @@
+name: Uus signaal
+description: Lisa trendiradarile uus signaal. Repo omaniku vorm lisatakse automaatselt ja andmed uuenevad.
+title: "Uus signaal: "
+labels: ["uus-signaal"]
+body:
+  - type: input
+    id: nimi
+    attributes:
+      label: Signaali nimi
+      placeholder: nt Robotaksod linnatranspordis
+    validations: {required: true}
+  - type: dropdown
+    id: sektor
+    attributes:
+      label: Sektor
+      options: [Sotsiaalne, Tehnoloogiline, Majanduslik, Keskkond, Poliitiline, Väärtused]
+    validations: {required: true}
+  - type: dropdown
+    id: tyyp
+    attributes:
+      label: Tüüp
+      options: [Trend, Megatrend, Nõrk signaal, Wild card]
+    validations: {required: true}
+  - type: dropdown
+    id: horisont
+    attributes:
+      label: Horisont
+      description: Millal mõju Eestis avaldub?
+      options: [0–2 a (tegutse), 2–5 a (valmistu), 5–10 a (jälgi), 10+ a (skanni)]
+    validations: {required: true}
+  - type: dropdown
+    id: moju
+    attributes:
+      label: Mõju
+      options: [Madal, Keskmine, Kõrge]
+    validations: {required: true}
+  - type: dropdown
+    id: ebakindlus
+    attributes:
+      label: Ebakindlus
+      options: [Madal, Keskmine, Kõrge]
+    validations: {required: true}
+  - type: textarea
+    id: kirjeldus
+    attributes:
+      label: Kirjeldus
+      description: Mis toimub? 1–2 lauset.
+    validations: {required: true}
+  - type: textarea
+    id: moju_eestile
+    attributes:
+      label: Mõju Eesti majandusele
+    validations: {required: true}
+  - type: input
+    id: valdkond
+    attributes:
+      label: MKM valdkond
+      placeholder: nt Tööstus, eksport
+  - type: markdown
+    attributes:
+      value: |
+        ### Andmepäringud (inglise keeles, kõik valikulised)
+        Fraasid pane jutumärkidesse. OpenAlexis kasuta `OR`; meediapäringus pane mitu terminit sulgudesse, nt `("robotaxi" OR "autonomous taxi")`.
+  - type: input
+    id: openalex
+    attributes:
+      label: Teaduspäring (OpenAlex)
+      placeholder: '"robotaxi" OR "autonomous ride-hailing"'
+  - type: input
+    id: gdelt
+    attributes:
+      label: Meediapäring (GDELT)
+      placeholder: '("robotaxi" OR "autonomous taxi")'
+  - type: input
+    id: wiki
+    attributes:
+      label: Wikipedia artikkel (ingliskeelse artikli pealkiri)
+      placeholder: Robotaxi
+  - type: input
+    id: hn
+    attributes:
+      label: Hacker Newsi otsingusõna (ainult tehnoloogiateemadele)
+      placeholder: robotaxi
+  - type: input
+    id: markesonad
+    attributes:
+      label: Märksõnad raportite sobitamiseks (komaga eraldatud, eesti ja inglise keeles)
+      placeholder: robotaxi, isejuhtiv, autonomous vehicle

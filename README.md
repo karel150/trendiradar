@@ -1,0 +1,92 @@
+# MKM trendiradar
+
+Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniministeeriumi tarbeks. Signaalid paiknevad kuues STEEPV-sektoris ja neljal ajahorisondi ringil. Iga signaali **hoog** arvutatakse päris andmeallikatest ja uueneb iga nädal GitHub Actionsiga.
+
+**Vaade:** https://karel150.github.io/trendiradar/
+**Manustatav vaade:** https://karel150.github.io/trendiradar/?embed=1
+
+## Kuidas see töötab
+
+| Kiht | Ajahorisont | Allikas | Mida mõõdetakse |
+|---|---|---|---|
+| Teadus | 3–7 a | [OpenAlex](https://openalex.org) | teadustööde arv aastas, 3 a aastakasv võrreldes kogu teaduskirjanduse kasvuga; viimase aasta enimviidatud tööd |
+| Meedia | 0–18 kuud | [GDELT 2.0 DOC API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | teema osakaal globaalsest meediakajastusest, viimased 30 p vs eelnevad 60 p; värsked artiklid |
+| Avalik tähelepanu | 0–12 kuud | [Wikimedia pageviews](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/) | ingliskeelse Wikipedia artikli vaatamised, viimased 3 kuud vs eelnevad 12 |
+| Tehnoloogiakogukond | 0–24 kuud | [Hacker News (Algolia)](https://hn.algolia.com/api) | lugude arv kvartalis, viimased 4 vs eelnevad 4 kvartalit |
+| Poliitika ja mõttekojad | 1–3 a | RSS: Arenguseire Keskus, Bruegel, EPRS, EKP, IMF, OECD, arXiv | uued raportid, sobitatud signaalide märksõnadega |
+| Eesti majandus | kontrollkiht | [Eurostat](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction) | signaaliga seotud Eesti näitaja (tööstustoodang, vabad ametikohad, tootlikkus jne) |
+
+**Hoog (0–100)**: iga allika kasvumõõdik (logaritmiline kasv) standardiseeritakse signaalide vahel robustse z-skooriga (mediaan ja MAD), kaalutakse (`config/allikad.yaml` → `kaalud`) ning teisendatakse skaalale `50 + 15 × z`. 50 tähendab signaalide mediaani, üle 50 kasvab tähelepanu teistest kiiremini. Hoog on suhteline, mitte absoluutne mõõdik.
+
+**Analüütiku hinnang**: sektor, tüüp, horisont, mõju ja ebakindlus on käsitsi määratud failis `config/signaalid.yaml`. Andmed ei määra horisonti, need näitavad, kas tähelepanu kasvab.
+
+**Muutus**: igast nädala uuendusest salvestatakse hetkeseis kausta `docs/data/ajalugu/`. Kui hoog kasvab eelmise ülevaatega võrreldes vähemalt 8 punkti, märgitakse signaal kiirenevaks.
+
+**Vead ja vananenud andmed**: kui allikas ei vasta, kasutatakse eelmise uuenduse väärtust ning vaade näitab märget „vananenud“. Allikate seis on lehe jaluses.
+
+## Signaalide muutmine
+
+- **Olemasolev signaal**: muuda faili [`config/signaalid.yaml`](config/signaalid.yaml) otse GitHubis. Salvestamine käivitab andmete uuenduse automaatselt.
+- **Uus signaal vormiga**: [Issues → New issue → Uus signaal](../../issues/new?template=uus-signaal.yml). Repo omaniku vorm lisatakse YAML-faili automaatselt, andmed uuenevad ja vorm suletakse.
+- **Päringute nõuanded**: OpenAlexis fraasid jutumärkides ja `OR` suurtähtedega; GDELT-is mitu terminit sulgudes, nt `("robotaxi" OR "autonomous taxi")`; Wikipedia artikli pealkiri alakriipsudega, nt `Small_modular_reactor`.
+
+## Käsitsi uuendamine
+
+Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud käivitus on esmaspäeviti hommikul. Täiskäivitus kestab umbes 8–12 minutit (GDELT lubab ühe päringu 5 sekundi kohta).
+
+Valikulised saladused (Settings → Secrets and variables → Actions):
+- `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ jaoks (kiirem ja stabiilsem).
+- `OPENALEX_API_KEY`: tasuta OpenAlexi API võti suurema päevamahu jaoks.
+
+## Kohalik arendus
+
+```bash
+pip install -r requirements.txt
+python scripts/kogu.py --naidis          # sünteetilised näidisandmed ilma võrguta
+python scripts/kogu.py --ainult t1,m3    # osa signaale, kirjutab docs/data/radar_test.json
+python scripts/kogu.py                   # täiskäivitus
+cd docs && python -m http.server         # ava http://localhost:8000
+```
+
+## Lisamine majanduse dashboardile
+
+**1. Iframe** (kõige lihtsam, Quarto või mis tahes HTML-leht):
+
+```html
+<iframe src="https://karel150.github.io/trendiradar/?embed=1&teema=light"
+        style="width:100%;height:1500px;border:0" loading="lazy" title="Trendiradar"></iframe>
+```
+
+**2. JavaScripti moodul** (sulandub lehe fondi ja paigutusega; andmed loetakse otse GitHub Pagesist):
+
+```html
+<div id="trendiradar"></div>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
+<script src="https://karel150.github.io/trendiradar/trendiradar.js"></script>
+<script>
+  TrendiRadar.mount('#trendiradar', {
+    andmed: 'https://karel150.github.io/trendiradar/data/radar.json',
+    pealkiri: false,     // dashboardi vahekaardil pole eraldi pealkirja vaja
+    teema: 'light'       // 'auto' | 'light' | 'dark'
+  });
+</script>
+```
+
+Kui leht laadib ECharts juba ise (nt echarts4r), jäta esimene `<script>` ära.
+
+**3. Andmed R-is** (nt oma graafikute või tabelite jaoks):
+
+```r
+radar <- jsonlite::fromJSON("https://karel150.github.io/trendiradar/data/radar.json")
+signaalid <- radar$signaalid[, c("id", "nimi", "horisont", "moju", "hoog", "suund")]
+```
+
+## Laiendamise ideed
+
+- **Patendid** (2–5 a kiht): EPO OPS vajab tasuta OAuth2 kontot. Lisa `EPO_KEY`/`EPO_SECRET` saladused ja uus funktsioon failis `kogu.py`.
+- **CORDIS**: Horisont Euroopa projektide arv ja rahastus teemade kaupa.
+- **Riigi Teataja ja EIS**: Eesti eelnõude ja VTK-de voog poliitikakihti.
+
+## Litsentsid ja allikad
+
+OpenAlexi andmed CC0. GDELT, Wikimedia, Hacker News, Eurostat ja RSS-voogude sisu kuulub vastavatele allikatele; vaade näitab pealkirju ja linke algallikale.

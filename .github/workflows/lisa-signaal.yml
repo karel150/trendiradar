@@ -1,0 +1,52 @@
+name: Lisa signaal vormist
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  lisa:
+    # ainult repo omaniku vormid lisatakse automaatselt
+    if: contains(github.event.issue.labels.*.name, 'uus-signaal') && github.event.issue.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install pyyaml
+
+      - name: Lisa signaal faili config/signaalid.yaml
+        id: lisa
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python scripts/lisa_signaal.py
+
+      - name: Salvesta, käivita andmete uuendus ja sulge vorm
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          SIGNAAL_ID: ${{ steps.lisa.outputs.id }}
+          SIGNAAL_NIMI: ${{ steps.lisa.outputs.nimi }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/signaalid.yaml
+          git commit -m "Uus signaal: $SIGNAAL_NIMI (#$ISSUE)"
+          git push origin HEAD:main
+          gh workflow run uuenda.yml --ref main
+          gh issue close "$ISSUE" --comment "Lisatud signaal **$SIGNAAL_ID** – $SIGNAAL_NIMI. Andmete uuendus käivitati; radar uueneb mõne minuti pärast."
+
+      - name: Teata veast
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: gh issue comment "$ISSUE" --body "Signaali lisamine ebaõnnestus. Vaata Actions logi ja paranda vormi väljad (või lisa signaal käsitsi faili config/signaalid.yaml)."

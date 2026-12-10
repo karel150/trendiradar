@@ -1,0 +1,510 @@
+# MKM trendiradari signaalid
+# ---------------------------------------------------------------
+# Iga signaal = üks jälgitav teema. Analüütiku hinnang (sektor, horisont, mõju,
+# ebakindlus, tekstid) on käsitsi; hoog arvutatakse päringute põhjal päris allikatest.
+#
+# sektor:     Sotsiaalne | Tehnoloogiline | Majanduslik | Keskkond | Poliitiline | Väärtused
+# tyyp:       megatrend | trend | signaal (nõrk signaal) | wildcard
+# horisont:   0 = 0–2 a (tegutse), 1 = 2–5 a (valmistu), 2 = 5–10 a (jälgi), 3 = 10+ a (skanni)
+# moju, ebakindlus: 1 = madal, 2 = keskmine, 3 = kõrge
+#
+# paringud (kõik valikulised; puuduv allikas jäetakse hoo arvutusest välja):
+#   openalex:   teadustööde otsing pealkirjast ja kokkuvõttest. Fraasid jutumärkides, OR suurtähtedega.
+#   gdelt:      globaalse meedia päring. Mitu terminit OR-iga peavad olema sulgudes.
+#   wiki:       ingliskeelse Wikipedia artikli pealkiri (alakriipsudega), vaatamiste dünaamika
+#   hn:         Hacker Newsi otsingusõna (ainult tehnoloogiateemadele)
+#   markesonad: märksõnad mõttekodade ja asutuste RSS-voogude sobitamiseks (eesti ja inglise keeles)
+# eurostat:     viide failis allikad.yaml defineeritud Eesti majandusnäitajale (kontrollkiht)
+
+- id: t1
+  nimi: Generatiivne tehisintellekt teenustes
+  sektor: Tehnoloogiline
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 2
+  kirjeldus: Keelemudelid liiguvad katsetustest igapäevastesse tööprotsessidesse, nagu klienditeenindus, raamatupidamine ja tarkvaraarendus.
+  moju_eestile: Võimalik tootlikkuse kasv teadmusmahukates teenustes; surve madalama lisandväärtusega kontoritöökohtadele.
+  valdkond: Digimajandus, tootlikkus
+  eurostat: ai_ettevotted
+  paringud:
+    openalex: '"generative AI" OR "large language model" OR "large language models"'
+    gdelt: '("generative AI" OR "large language model")'
+    wiki: Generative_artificial_intelligence
+    hn: LLM
+    markesonad: [generative AI, large language model, tehisintellekt, artificial intelligence]
+
+- id: t2
+  nimi: Tehisintellekti agendid tugitegevustes
+  sektor: Tehnoloogiline
+  tyyp: signaal
+  horisont: 1
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Ettevõtted hakkavad laskma tarkvara-agentidel iseseisvalt hankeid, arveid ja päringuid menetleda.
+  moju_eestile: Laialdasel levikul võib VKEde halduskoormus langeda; kasvab vajadus vastutuse ja auditeerimise reeglite järele.
+  valdkond: Ettevõtluskeskkond, digimajandus
+  paringud:
+    openalex: '"AI agents" OR "agentic AI" OR "LLM agents"'
+    gdelt: '("AI agents" OR "agentic AI")'
+    wiki: AI_agent
+    hn: AI agents
+    markesonad: [AI agents, agentic AI, TI-agent]
+
+- id: t3
+  nimi: Humanoidrobotid tootmises
+  sektor: Tehnoloogiline
+  tyyp: signaal
+  horisont: 2
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Mitu tootjat piloteerib humanoidroboteid laotöös ja koosteliinidel.
+  moju_eestile: Pikemas plaanis võib leevendada tööjõupuudust töötlevas tööstuses; Eesti ettevõtete investeerimisvõime on piiratud.
+  valdkond: Tööstus, automatiseerimine
+  eurostat: toostus
+  paringud:
+    openalex: '"humanoid robot" OR "humanoid robots"'
+    gdelt: '("humanoid robot" OR "humanoid robots")'
+    wiki: Humanoid_robot
+    hn: humanoid robot
+    markesonad: [humanoid, robotics, robotiseerimine, automatiseerimine]
+
+- id: t4
+  nimi: Kvantarvutus ja krüptograafia
+  sektor: Tehnoloogiline
+  tyyp: signaal
+  horisont: 2
+  moju: 2
+  ebakindlus: 3
+  kirjeldus: Kvantarvutite areng ohustab tänaseid krüptoalgoritme; kvantkindlate algoritmide standardid on juba avaldatud.
+  moju_eestile: Digiriigi ja e-teenuste usaldusväärsus eeldab õigeaegset üleminekut kvantkindlale krüptograafiale.
+  valdkond: Digiriik, küberturvalisus
+  paringud:
+    openalex: '"post-quantum cryptography" OR "quantum-safe"'
+    gdelt: '("post-quantum" OR "quantum computing")'
+    wiki: Post-quantum_cryptography
+    hn: post-quantum
+    markesonad: [quantum, kvant, post-quantum]
+
+- id: t5
+  nimi: Tööstuse digitaalsed kaksikud
+  sektor: Tehnoloogiline
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Tootmisliinide ja tehaste virtuaalmudelid odavnevad ning jõuavad keskmise suurusega ettevõteteni.
+  moju_eestile: Võimaldab väiksematel tootjatel efektiivsust tõsta; nõuab andmeoskusi.
+  valdkond: Tööstus, innovatsioon
+  eurostat: tootlikkus
+  paringud:
+    openalex: '"digital twin" OR "digital twins"'
+    gdelt: '"digital twin"'
+    wiki: Digital_twin
+    hn: digital twin
+    markesonad: [digital twin, digitaalne kaksik, industry 4.0, tööstus 4.0]
+
+- id: t6
+  nimi: Väikesed moodulreaktorid
+  sektor: Tehnoloogiline
+  tyyp: trend
+  horisont: 3
+  moju: 2
+  ebakindlus: 3
+  kirjeldus: Väikeste moodulreaktorite arendus on mitmes riigis litsentsimisjärgus; esimesed kommertsjaamad on alles ehitamisel.
+  moju_eestile: Võimalik stabiilne süsinikuneutraalne elektriallikas tööstusele; suur kulude ja ajakava ebakindlus.
+  valdkond: Energia, tööstuse konkurentsivõime
+  paringud:
+    openalex: '"small modular reactor" OR "small modular reactors"'
+    gdelt: '("small modular reactor" OR "small modular reactors")'
+    wiki: Small_modular_reactor
+    hn: small modular reactor
+    markesonad: [small modular reactor, SMR, tuumaenergia, nuclear energy, nuclear power]
+
+- id: w1
+  nimi: Pikaajaline elektrikatkestus Baltikumis
+  sektor: Tehnoloogiline
+  tyyp: wildcard
+  horisont: 1
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Ulatuslik, mitmepäevane elektrikatkestus pärast Mandri-Euroopa sagedusalaga sünkroniseerimist.
+  moju_eestile: Tööstuse seisakud ja e-teenuste katkestused; paneb proovile ettevõtete talitluspidevuse.
+  valdkond: Energia, varustuskindlus
+  paringud:
+    gdelt: '(blackout electricity grid)'
+    wiki: Power_outage
+    markesonad: [blackout, power outage, elektrikatkestus, grid resilience, varustuskindlus]
+
+- id: w2
+  nimi: Läbimurre tuumasünteesis
+  sektor: Tehnoloogiline
+  tyyp: wildcard
+  horisont: 3
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Kommertsliku tuumasünteesi saavutamine muudaks energia hinnakujundust põhjalikult.
+  moju_eestile: Energiamahukate tööstusharude konkurentsieelised jaotuksid globaalselt ümber.
+  valdkond: Energia, tööstus
+  paringud:
+    openalex: '"fusion power plant" OR "fusion energy" OR "tokamak"'
+    gdelt: '("fusion energy" OR "nuclear fusion")'
+    wiki: Fusion_power
+    hn: fusion energy
+    markesonad: [fusion energy, nuclear fusion, tuumasüntees]
+
+- id: m1
+  nimi: Euroopa kaitsetööstuse kasv
+  sektor: Majanduslik
+  tyyp: trend
+  horisont: 0
+  moju: 3
+  ebakindlus: 1
+  kirjeldus: Euroopa riigid suurendavad kaitsekulutusi ja eelistavad üha enam kohalikke tarnijaid.
+  moju_eestile: Uued tellimused Eesti metalli-, elektroonika- ja tarkvaraettevõtetele; konkurents tööjõu ja kapitali pärast.
+  valdkond: Tööstus, kaitsetööstus, eksport
+  eurostat: toostus
+  paringud:
+    openalex: '"defence industry" OR "defense industry" OR "defence industrial base"'
+    gdelt: '("defence industry" OR "defense industry")'
+    wiki: Arms_industry
+    markesonad: [defence industry, defense industry, defence spending, kaitsetööstus, rearm]
+
+- id: m2
+  nimi: Tarneahelate lähistamine
+  sektor: Majanduslik
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Ettevõtted toovad tootmist Aasiast Euroopale lähemale, et vähendada geopoliitilisi ja logistikariske.
+  moju_eestile: Võimalus tõusta Põhjamaade allhankijana; eeldab konkurentsivõimelist energiahinda ja tööjõudu.
+  valdkond: Eksport, välisinvesteeringud
+  paringud:
+    openalex: '"nearshoring" OR "reshoring" OR "friend-shoring"'
+    gdelt: '(nearshoring OR reshoring)'
+    wiki: Nearshoring
+    markesonad: [nearshoring, reshoring, friend-shoring, supply chain, tarneahel]
+
+- id: m3
+  nimi: Tööjõupuudus ja vananev tööjõud
+  sektor: Majanduslik
+  tyyp: megatrend
+  horisont: 0
+  moju: 3
+  ebakindlus: 1
+  kirjeldus: Tööealise elanikkonna kahanemine piirab majanduskasvu kõigis sektorites.
+  moju_eestile: Kasv peab tulema tootlikkusest; palgasurve ja automatiseerimise vajadus suureneb.
+  valdkond: Tööturg, oskused
+  eurostat: vabad_kohad
+  paringud:
+    openalex: '"labour shortage" OR "labor shortage" OR "labour shortages" OR "labor shortages"'
+    gdelt: '("labour shortage" OR "labor shortage")'
+    wiki: Labor_shortage
+    markesonad: [labour shortage, labor shortage, tööjõupuudus, tööjõu puudus, labour market, tööturg]
+
+- id: m4
+  nimi: Kriitiliste toorainete hinnakõikumised
+  sektor: Majanduslik
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 3
+  kirjeldus: Akumetallide ja haruldaste muldmetallide tarne on koondunud vähestesse riikidesse ning ekspordipiirangud sagenevad.
+  moju_eestile: Mõjutab elektroonika- ja akutööstust; haruldaste muldmetallide töötlemine Ida-Virumaal võib saada strateegilise tähenduse.
+  valdkond: Tööstus, tarneahelad
+  paringud:
+    openalex: '"critical raw materials" OR "critical minerals" OR "rare earth supply"'
+    gdelt: '("critical minerals" OR "rare earths")'
+    wiki: Rare-earth_element
+    markesonad: [critical raw materials, critical minerals, rare earth, haruldased muldmetallid, kriitilised toorained]
+
+- id: m5
+  nimi: Teenuste eksport kaugtööna
+  sektor: Majanduslik
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Teadmusteenuseid ostetakse üha enam piiriüleselt ilma füüsilise kohalolekuta.
+  moju_eestile: Eesti spetsialistid saavad müüa teenuseid kõrgema palgatasemega turgudele; konkurents kasvab ka siseturul.
+  valdkond: Eksport, teenused
+  paringud:
+    openalex: '"services trade" AND (digital OR remote)'
+    gdelt: '("digitally delivered services" OR "services exports")'
+    markesonad: [services trade, services exports, teenuste eksport, digitally delivered]
+
+- id: w3
+  nimi: Ülemaailmne tarneahela šokk
+  sektor: Majanduslik
+  tyyp: wildcard
+  horisont: 1
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Uus ulatuslik häire, nt pandeemia või konflikt Aasias, peatab olulised kaubavood.
+  moju_eestile: Tööstuse sisendite kättesaadavus halveneb; varude ja alternatiivsete tarnijate väärtus kasvab.
+  valdkond: Tarneahelad, varustuskindlus
+  paringud:
+    openalex: '"supply chain disruption" OR "supply chain disruptions"'
+    gdelt: '("supply chain disruption" OR "shipping disruption")'
+    markesonad: [supply chain disruption, shipping disruption, tarneahela häire, chokepoint]
+
+- id: k1
+  nimi: CBAM süsiniku piirimeede
+  sektor: Keskkond
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 1
+  kirjeldus: ELi süsiniku piirimeetme lõplik etapp algas 2026. aastal; importijad peavad maksma toodetega seotud heite eest.
+  moju_eestile: Mõjutab terase, alumiiniumi, väetiste ja tsemendi importijaid; võib muuta tarneahelaid.
+  valdkond: Tööstus, kaubandus
+  paringud:
+    openalex: '"carbon border adjustment"'
+    gdelt: '("carbon border adjustment" OR CBAM)'
+    wiki: Carbon_Border_Adjustment_Mechanism
+    markesonad: [CBAM, carbon border, süsiniku piirimeede]
+
+- id: k2
+  nimi: Avamere tuuleenergia Läänemerel
+  sektor: Keskkond
+  tyyp: trend
+  horisont: 1
+  moju: 3
+  ebakindlus: 2
+  kirjeldus: Läänemere-äärsetes riikides, sh Eesti läänerannikul, on kavandamisel mitu avamere tuuleparki.
+  moju_eestile: Võimalik odavam roheline elekter tööstusele ja tööd saarte sadamatele; sõltub vähempakkumistest.
+  valdkond: Energia, regionaalareng
+  eurostat: taastuv_elekter
+  paringud:
+    openalex: '"offshore wind" AND (Baltic OR "Baltic Sea")'
+    gdelt: '"offshore wind"'
+    wiki: Offshore_wind_power
+    markesonad: [offshore wind, avameretuul, meretuulepark, tuuleenergia, wind power]
+
+- id: k3
+  nimi: Kliimamuutuse mõju metsandusele
+  sektor: Keskkond
+  tyyp: megatrend
+  horisont: 2
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Soojemad talved lühendavad külmunud pinnasega raieperioodi ning suurendavad kahjurite ja tormikahjude riski.
+  moju_eestile: Puidutööstus on oluline eksportija; tooraine kättesaadavus ja hind võivad kõikuda.
+  valdkond: Puidutööstus, eksport
+  paringud:
+    openalex: '"climate change" AND ("boreal forest" OR "forest disturbance" OR "bark beetle")'
+    gdelt: '("bark beetle" OR "forest damage")'
+    markesonad: [forestry, metsandus, puidutööstus, bark beetle, kooreüraski]
+
+- id: k4
+  nimi: Digitaalne tootepass
+  sektor: Keskkond
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 1
+  kirjeldus: ELi ökodisaini määrus toob järk-järgult kohustuse lisada toodetele digitaalne pass päritolu ja ringlussevõtu andmetega.
+  moju_eestile: Eksportijatele lisandub andmekoormus; Eesti IT-ettevõtetele avaneb lahenduste turg.
+  valdkond: Ringmajandus, eksport, digimajandus
+  paringud:
+    openalex: '"digital product passport"'
+    gdelt: '"digital product passport"'
+    wiki: Digital_product_passport
+    markesonad: [digital product passport, ecodesign, ökodisain, tootepass, circular economy, ringmajandus]
+
+- id: s1
+  nimi: Kaugtöö ja regionaalne hajumine
+  sektor: Sotsiaalne
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Hübriidtöö on kinnistunud ja osa töötajaid kolib suurlinnadest väiksematesse keskustesse.
+  moju_eestile: Võimalus maapiirkondadele ja saartele; eeldab head ühendust ja teenuseid.
+  valdkond: Regionaalareng, side
+  paringud:
+    openalex: '"remote work" OR "hybrid work" OR "telework"'
+    gdelt: '("remote work" OR "hybrid work")'
+    wiki: Remote_work
+    hn: remote work
+    markesonad: [remote work, hybrid work, telework, kaugtöö, regionaalne areng]
+
+- id: s2
+  nimi: Globaalne talendikonkurents
+  sektor: Sotsiaalne
+  tyyp: trend
+  horisont: 1
+  moju: 3
+  ebakindlus: 2
+  kirjeldus: Riigid konkureerivad üha aktiivsemalt IKT-, inseneri- ja teadusspetsialistide pärast.
+  moju_eestile: Kasvuettevõtete laienemine sõltub välistalentide ligitõmbamisest ja hoidmisest.
+  valdkond: Tööturg, idufirmad
+  paringud:
+    openalex: '"talent attraction" OR "skilled migration" OR "brain drain"'
+    gdelt: '("talent shortage" OR "skilled workers visa")'
+    wiki: Brain_drain
+    markesonad: [talent, skilled migration, talendid, brain drain, välistalent]
+
+- id: s3
+  nimi: Mikrokvalifikatsioonid ja elukestev õpe
+  sektor: Sotsiaalne
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Lühikesed tunnistusega kursused täiendavad või osaliselt asendavad pikki tasemeõppe programme.
+  moju_eestile: Kiirem ümberõpe automatiseerimise ja rohepöörde tõttu muutuvatel ametikohtadel.
+  valdkond: Oskused, tööturg
+  eurostat: tais_oppimine
+  paringud:
+    openalex: '"micro-credentials" OR "microcredentials" OR "upskilling"'
+    gdelt: '(upskilling OR reskilling)'
+    wiki: Lifelong_learning
+    markesonad: [micro-credential, upskilling, reskilling, ümberõpe, elukestev õpe, oskused, skills]
+
+- id: s4
+  nimi: Rahvastiku vananemine
+  sektor: Sotsiaalne
+  tyyp: megatrend
+  horisont: 1
+  moju: 3
+  ebakindlus: 1
+  kirjeldus: Eakate osakaal ja ülalpeetavate määr kasvavad järgmistel kümnenditel.
+  moju_eestile: Tarbimise struktuur muutub ja hõbemajanduse teenuste nõudlus kasvab; surve riigieelarvele.
+  valdkond: Tööturg, tarbimine
+  eurostat: vanurid
+  paringud:
+    openalex: '"population ageing" OR "population aging" OR "silver economy"'
+    gdelt: '("population ageing" OR "aging population")'
+    wiki: Population_ageing
+    markesonad: [ageing, aging population, demograafia, rahvastik, vananemine, silver economy]
+
+- id: p1
+  nimi: ELi tehisintellekti määruse rakendamine
+  sektor: Poliitiline
+  tyyp: trend
+  horisont: 0
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Tehisintellekti määruse nõuded rakenduvad järk-järgult; kõrge riskiga süsteemidele lisanduvad vastavushindamised.
+  moju_eestile: Selgem õigusraamistik kasutajatele; väiksematele arendajatele vastavuskulu.
+  valdkond: Digimajandus, õigusloome
+  paringud:
+    openalex: '"AI Act" AND (European OR EU)'
+    gdelt: '"AI Act"'
+    wiki: Artificial_Intelligence_Act
+    hn: AI Act
+    markesonad: [AI Act, tehisintellekti määrus, AI regulation]
+
+- id: p2
+  nimi: Geopoliitiline killustumine
+  sektor: Poliitiline
+  tyyp: megatrend
+  horisont: 0
+  moju: 3
+  ebakindlus: 2
+  kirjeldus: Tollid, ekspordikontrollid ja sanktsioonid jagavad maailmakaubandust blokkideks.
+  moju_eestile: Väikese avatud majanduse eksport on tundlik; usaldusväärse partnerina võib saada uusi tellimusi.
+  valdkond: Kaubandus, eksport
+  paringud:
+    openalex: '"geoeconomic fragmentation" OR "trade fragmentation" OR "deglobalization"'
+    gdelt: '(tariffs "trade war")'
+    wiki: Deglobalization
+    markesonad: [fragmentation, tariff, tariffs, tollid, trade war, kaubandussõda, sanctions, sanktsioonid]
+
+- id: p3
+  nimi: Hübriidrünnakud merealusele taristule
+  sektor: Poliitiline
+  tyyp: wildcard
+  horisont: 0
+  moju: 3
+  ebakindlus: 3
+  kirjeldus: Läänemere andme- ja energiakaablite kahjustused on näidanud taristu haavatavust.
+  moju_eestile: Elektri- ja andmeühenduse katkestused võivad tabada tööstust ja e-teenuseid; varuühenduste vajadus kasvab.
+  valdkond: Energia, side, varustuskindlus
+  paringud:
+    openalex: '"undersea cable" OR "submarine cable" OR "critical infrastructure protection"'
+    gdelt: '("undersea cable" OR "subsea cable")'
+    wiki: Submarine_communications_cable
+    markesonad: [undersea cable, subsea cable, merekaabel, critical infrastructure, kriitiline taristu, hybrid]
+
+- id: p4
+  nimi: Ühine Euroopa kaitse- ja tööstusrahastus
+  sektor: Poliitiline
+  tyyp: signaal
+  horisont: 1
+  moju: 2
+  ebakindlus: 3
+  kirjeldus: Arutelu ELi ühisvõla või uute fondide üle kaitse ja strateegiliste tööstusharude rahastamiseks.
+  moju_eestile: Võimalik lisarahastus kaitse- ja kaksikkasutusega tööstusele.
+  valdkond: Tööstuspoliitika, ELi vahendid
+  paringud:
+    gdelt: '("European Defence Fund" OR "defence bonds" OR "ReArm Europe")'
+    wiki: European_Defence_Fund
+    markesonad: [European Defence Fund, ReArm, defence bonds, joint borrowing, ühisvõlg, dual-use, kaksikkasutus]
+
+- id: v1
+  nimi: Digitaalne suveräänsus
+  sektor: Väärtused
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 2
+  kirjeldus: Avalik sektor ja ettevõtted eelistavad üha enam Euroopas paiknevaid pilve- ja andmeteenuseid.
+  moju_eestile: Võimalus Eesti andmekeskustele ja pilveteenustele; ümberkolimise kulud.
+  valdkond: Digimajandus, digiriik
+  paringud:
+    openalex: '"digital sovereignty" OR "data sovereignty"'
+    gdelt: '("digital sovereignty" OR "sovereign cloud")'
+    wiki: Digital_sovereignty
+    hn: digital sovereignty
+    markesonad: [digital sovereignty, data sovereignty, sovereign cloud, digitaalne suveräänsus, andmekeskus]
+
+- id: v2
+  nimi: Usalduse langus institutsioonide vastu
+  sektor: Väärtused
+  tyyp: trend
+  horisont: 1
+  moju: 2
+  ebakindlus: 3
+  kirjeldus: Paljudes riikides on usaldus valitsuse, meedia ja ekspertide vastu langenud.
+  moju_eestile: Reformide elluviimine muutub raskemaks; läbipaistva andmepõhise suhtluse väärtus kasvab.
+  valdkond: Poliitikakujundus
+  paringud:
+    openalex: '"trust in government" OR "institutional trust" OR "political trust"'
+    gdelt: '("trust in government" OR "trust in institutions")'
+    markesonad: [trust in government, institutional trust, usaldus, disinformation, desinformatsioon]
+
+- id: v3
+  nimi: Jätkusuutlikkuse ootus ja hinnatundlikkus
+  sektor: Väärtused
+  tyyp: trend
+  horisont: 1
+  moju: 1
+  ebakindlus: 2
+  kirjeldus: Tarbijad väärtustavad keskkonnasõbralikkust, kuid kõrgete hindade juures otsustab sageli hind.
+  moju_eestile: Rohetoodete hinnapreemia on piiratud; mõjutab kaubanduse ja tootjate strateegiaid.
+  valdkond: Kaubandus, tarbimine
+  paringud:
+    openalex: '"sustainable consumption" OR "green premium"'
+    gdelt: '("sustainable consumption" OR "green premium")'
+    wiki: Sustainable_consumption
+    markesonad: [sustainable consumption, green premium, jätkusuutlik tarbimine, consumer]
+
+- id: v4
+  nimi: Neljapäevane töönädal
+  sektor: Väärtused
+  tyyp: signaal
+  horisont: 2
+  moju: 1
+  ebakindlus: 3
+  kirjeldus: Mitmes riigis katsetatakse lühemat töönädalat sama palga juures.
+  moju_eestile: Võib mõjutada töökohtade atraktiivsust; tööjõupuuduse tingimustes kiire levik ebatõenäoline.
+  valdkond: Tööturg
+  paringud:
+    openalex: '"four-day week" OR "four-day workweek" OR "4-day week"'
+    gdelt: '("four-day week" OR "four-day workweek")'
+    wiki: Four-day_workweek
+    hn: four-day week
+    markesonad: [four-day week, 4-day week, neljapäevane töönädal, working time, tööaeg]
