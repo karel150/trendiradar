@@ -32,7 +32,9 @@ Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniminist
 
 ## Käsitsi uuendamine
 
-Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud käivitus on esmaspäeviti hommikul. Täiskäivitus kestab umbes 8–12 minutit (GDELT lubab ühe päringu 5 sekundi kohta).
+Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud täiskäivitus on esmaspäeviti hommikul ja kestab umbes 25 minutit.
+
+**Meediakiht (GDELT)** uueneb eraldi töövoos **Uuenda meediaandmeid (GDELT)** iga öö väikeste osadena. GDELT piirab GitHubi jagatud IP-aadresside päringuid (HTTP 429), seega võtab iga käivitus ette kõige vanemate andmetega signaalid, kuni 15-minutiline ajaeelarve täis saab. Nädala jooksul jõuavad kõik signaalid ringiga läbi. Seni näitab vaade iga signaali juures viimast olemasolevat seisu.
 
 Valikulised saladused (Settings → Secrets and variables → Actions):
 - `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ jaoks (kiirem ja stabiilsem).

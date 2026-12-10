@@ -190,7 +190,7 @@ ${st.vaade === 'radar' ? `<div class="tr-lg">${D.horisondid.map(h => `<span><i>$
         peaChart.on('click', p => { const id = p.data && p.data.id; if (id && ok(D.signaalid.find(s => s.id === id))) vali(id); });
         joonistaPea();
       } else if (st.vaade === 'tabel') {
-        v.innerHTML = `<div class="tr-scroll"><table><thead><tr>${[['nr', 'Nr'], ['nimi', 'Signaal'], ['sektor', 'Sektor'], ['horisont', 'Horisont'], ['moju', 'Mõju'], ['hoog', 'Hoog'], ['openalex', 'Teadus'], ['gdelt', 'Meedia'], ['wiki', 'Wiki'], ['hn', 'HN']].map(([k, n]) => `<th data-k="${k}">${n}${st.sort[0] === k ? (st.sort[1] > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
+        v.innerHTML = `<div class="tr-scroll"><table><thead><tr>${[['nr', 'Nr'], ['nimi', 'Signaal'], ['horisont', 'Horisont'], ['moju', 'Mõju'], ['hoog', 'Hoog'], ['openalex', 'Teadus'], ['gdelt', 'Meedia'], ['wiki', 'Wiki'], ['hn', 'HN']].map(([k, n]) => `<th data-k="${k}">${n}${st.sort[0] === k ? (st.sort[1] > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
         v.querySelector('thead').addEventListener('click', e => { const th = e.target.closest('th'); if (!th) return; const k = th.dataset.k; st.sort = [k, st.sort[0] === k ? -st.sort[1] : (['hoog', 'moju', 'openalex', 'gdelt', 'wiki', 'hn'].includes(k) ? -1 : 1)]; joonistaVaade(); });
         v.querySelector('tbody').addEventListener('click', e => { const r = e.target.closest('tr[data-id]'); if (r) vali(r.dataset.id); });
         v.querySelector('tbody').addEventListener('keydown', e => { const r = e.target.closest('tr[data-id]'); if (r && e.key === 'Enter') vali(r.dataset.id); });
@@ -296,9 +296,9 @@ ${(r.signaalid || []).length ? `<div class="tr-chips">${r.signaalid.map(id => { 
       const tb = el.querySelector('.tr-view tbody'); if (!tb) return;
       const g = (s, k) => k === 'nr' ? nrMap[s.id] : ['openalex', 'gdelt', 'wiki', 'hn'].includes(k) ? (s.allikad[k] || {}).kasv ?? -1e9 : s[k] ?? -1;
       const list = D.signaalid.filter(ok).sort((a, b) => { const x = g(a, st.sort[0]), y = g(b, st.sort[0]); return (typeof x === 'string' ? x.localeCompare(y, 'et') : x - y) * st.sort[1]; });
-      tb.innerHTML = list.length ? list.map(s => `<tr data-id="${esc(s.id)}" tabindex="0" class="${s.id === st.sel ? 'sel' : ''}"><td><span class="tr-nr" style="background:var(--s${s.sektor})">${nrMap[s.id]}</span></td><td><b>${esc(s.nimi)}</b>${s.uus ? ' <span class="tr-badge" style="font-size:11px">uus</span>' : ''}</td><td>${esc(D.sektorid[s.sektor])}</td><td>${esc(D.horisondid[s.horisont][0])}</td><td>${TASE[s.moju]}</td>
+      tb.innerHTML = list.length ? list.map(s => `<tr data-id="${esc(s.id)}" tabindex="0" class="${s.id === st.sel ? 'sel' : ''}"><td><span class="tr-nr" style="background:var(--s${s.sektor})">${nrMap[s.id]}</span></td><td><b>${esc(s.nimi)}</b>${s.uus ? ' <span class="tr-badge" style="font-size:11px">uus</span>' : ''}</td><td>${esc(D.horisondid[s.horisont][0])}</td><td>${TASE[s.moju]}</td>
 <td class="n">${s.hoog ?? '—'}<span class="tr-bar"><b style="width:${s.hoog ?? 0}%;${s.suund === 'kiireneb' ? 'background:var(--amber)' : ''}"></b></span></td>${['openalex', 'gdelt', 'wiki', 'hn'].map(k => `<td class="n">${pct((s.allikad[k] || {}).kasv)}</td>`).join('')}</tr>`).join('')
-        : '<tr><td colspan="10" class="mut">Filtritele vastavaid signaale pole.</td></tr>';
+        : '<tr><td colspan="9" class="mut">Filtritele vastavaid signaale pole.</td></tr>';
     }
 
     const meter = (l, v) => `<div class="tr-mt"><span>${l}</span><i>${[1, 2, 3].map(k => `<b class="${k <= v ? 'on' : ''}"></b>`).join('')}</i><em>${TASE[v]}</em></div>`;

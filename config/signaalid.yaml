@@ -32,7 +32,7 @@
     gdelt: '("generative AI" OR "large language model")'
     wiki: Generative_artificial_intelligence
     hn: LLM
-    markesonad: [generative AI, large language model, tehisintellekt, artificial intelligence]
+    markesonad: [generative AI, large language model, LLM, tehisintellekt, keelemudel]
 
 - id: t2
   nimi: Tehisintellekti agendid tugitegevustes
@@ -67,7 +67,7 @@
     gdelt: '("humanoid robot" OR "humanoid robots")'
     wiki: Humanoid_robot
     hn: humanoid robot
-    markesonad: [humanoid, robotics, robotiseerimine, automatiseerimine]
+    markesonad: [humanoid, robotiseerimine, automatiseerimine, industrial robot]
 
 - id: t4
   nimi: Kvantarvutus ja krüptograafia
@@ -84,7 +84,7 @@
     gdelt: '("post-quantum" OR "quantum computing")'
     wiki: Post-quantum_cryptography
     hn: post-quantum
-    markesonad: [quantum, kvant, post-quantum]
+    markesonad: [post-quantum, quantum-safe, kvantarvut, quantum computing]
 
 - id: t5
   nimi: Tööstuse digitaalsed kaksikud
@@ -184,7 +184,7 @@
     openalex: '"nearshoring" OR "reshoring" OR "friend-shoring"'
     gdelt: '(nearshoring OR reshoring)'
     wiki: Nearshoring
-    markesonad: [nearshoring, reshoring, friend-shoring, supply chain, tarneahel]
+    markesonad: [nearshoring, reshoring, friend-shoring, supply chain resilience, tarneahel]
 
 - id: m3
   nimi: Tööjõupuudus ja vananev tööjõud
@@ -201,7 +201,7 @@
     openalex: '"labour shortage" OR "labor shortage" OR "labour shortages" OR "labor shortages"'
     gdelt: '("labour shortage" OR "labor shortage")'
     wiki: Labor_shortage
-    markesonad: [labour shortage, labor shortage, tööjõupuudus, tööjõu puudus, labour market, tööturg]
+    markesonad: [labour shortage, labor shortage, tööjõupuudus, tööjõu puudus, job vacancies]
 
 - id: m4
   nimi: Kriitiliste toorainete hinnakõikumised
@@ -343,7 +343,7 @@
     openalex: '"talent attraction" OR "skilled migration" OR "brain drain"'
     gdelt: '("talent shortage" OR "skilled workers visa")'
     wiki: Brain_drain
-    markesonad: [talent, skilled migration, talendid, brain drain, välistalent]
+    markesonad: [talent attraction, skilled migration, talendid, brain drain, välistalent, välisspetsialist]
 
 - id: s3
   nimi: Mikrokvalifikatsioonid ja elukestev õpe
@@ -360,7 +360,7 @@
     openalex: '"micro-credentials" OR "microcredentials" OR "upskilling"'
     gdelt: '(upskilling OR reskilling)'
     wiki: Lifelong_learning
-    markesonad: [micro-credential, upskilling, reskilling, ümberõpe, elukestev õpe, oskused, skills]
+    markesonad: [micro-credential, upskilling, reskilling, ümberõpe, elukestev õpe, täiskasvanuharidus]
 
 - id: s4
   nimi: Rahvastiku vananemine
@@ -426,7 +426,7 @@
     openalex: '"undersea cable" OR "submarine cable" OR "critical infrastructure protection"'
     gdelt: '("undersea cable" OR "subsea cable")'
     wiki: Submarine_communications_cable
-    markesonad: [undersea cable, subsea cable, merekaabel, critical infrastructure, kriitiline taristu, hybrid]
+    markesonad: [undersea cable, subsea cable, merekaabel, critical infrastructure, kriitiline taristu, hybrid threat]
 
 - id: p4
   nimi: Ühine Euroopa kaitse- ja tööstusrahastus
@@ -473,7 +473,7 @@
   paringud:
     openalex: '"trust in government" OR "institutional trust" OR "political trust"'
     gdelt: '("trust in government" OR "trust in institutions")'
-    markesonad: [trust in government, institutional trust, usaldus, disinformation, desinformatsioon]
+    markesonad: [trust in government, institutional trust, usaldus riigi, disinformation, desinformatsioon]
 
 - id: v3
   nimi: Jätkusuutlikkuse ootus ja hinnatundlikkus
@@ -489,7 +489,7 @@
     openalex: '"sustainable consumption" OR "green premium"'
     gdelt: '("sustainable consumption" OR "green premium")'
     wiki: Sustainable_consumption
-    markesonad: [sustainable consumption, green premium, jätkusuutlik tarbimine, consumer]
+    markesonad: [sustainable consumption, green premium, jätkusuutlik tarbimine]
 
 - id: v4
   nimi: Neljapäevane töönädal

@@ -1,0 +1,41 @@
+name: Uuenda meediaandmeid (GDELT)
+
+# GDELT piirab GitHubi jagatud IP-aadressidelt tulevaid päringuid (HTTP 429),
+# seega uuendatakse meediakihti iga päev väikeste osadena: igal käivitusel
+# kõige vanemate andmetega signaalid, kuni ajaeelarve täis saab.
+on:
+  schedule:
+    - cron: '41 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trendiradar-andmed
+  cancel-in-progress: false
+
+jobs:
+  gdelt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Kogu GDELT-i andmed
+        env:
+          GDELT_EELARVE_MIN: '15'
+        run: python scripts/kogu.py --allikad gdelt
+      - name: Salvesta andmed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then echo "Muudatusi pole"; exit 0; fi
+          git commit -m "Meediaandmed uuendatud $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -300,7 +300,9 @@ def loe_json(p):
 def eelmine_snapshot():
     if not AJALUGU.exists():
         return None
-    failid = sorted(f for f in AJALUGU.glob("*.json") if f.stem < TANA.isoformat())
+    # võrdlus vähemalt 6 päeva vanema ülevaatega (nädalane rütm)
+    piir = (TANA - dt.timedelta(days=6)).isoformat()
+    failid = sorted(f for f in AJALUGU.glob("*.json") if f.stem <= piir)
     return loe_json(failid[-1]) if failid else None
 
 
@@ -435,7 +437,8 @@ def main():
                 kirjuta_viga("rss", voog["nimi"], e)
     if not kirjed and eelmine.get("raportid"):
         kirjed = eelmine["raportid"]
-        staatus["rss"]["vana"] = 1
+        if "rss" in lubatud:
+            staatus["rss"]["vana"] = 1
     # duplikaadid välja, uuemad ette
     nahtud = set()
     kirjed = [k for k in sorted(kirjed, key=lambda k: k.get("kuupaev") or "", reverse=True)
@@ -496,7 +499,7 @@ def main():
         es = None
         if s.get("eurostat"):
             es = es_andmed.get(s["eurostat"]) or (eel_sig.get(s["id"]) or {}).get("eurostat")
-            if es and s["eurostat"] not in es_andmed and not a.naidis:
+            if es and s["eurostat"] not in es_andmed and not a.naidis and "eurostat" in lubatud:
                 es = {**es, "vananenud": True}
 
         tulemus.append({
@@ -566,8 +569,13 @@ def main():
         m = t["hoo_muutus"]
         t["suund"] = None if m is None else ("kiireneb" if m >= 8 else "aeglustub" if m <= -8 else "stabiilne")
 
+    # allikad, mida seekord ei käivitatud, säilitavad eelmise seisu kirjelduse
+    for k in staatus:
+        if k not in lubatud and k in (eelmine.get("allikad_staatus") or {}):
+            staatus[k] = eelmine["allikad_staatus"][k]
+
     vaarskeid = sum(v["ok"] for k, v in staatus.items() if k in HOO_ALLIKAD)
-    if not a.naidis and vaarskeid == 0 and any(k in lubatud for k in HOO_ALLIKAD):
+    if not a.naidis and vaarskeid == 0 and any(k in lubatud for k in HOO_ALLIKAD) and a.allikad != "gdelt":
         logi("VIGA: ükski hoo allikas ei vastanud. Faili ei kirjutata üle.")
         logi(json.dumps(staatus, ensure_ascii=False, indent=1))
         sys.exit(1)
@@ -584,7 +592,7 @@ def main():
     }
     Path(a.valjund).parent.mkdir(parents=True, exist_ok=True)
     Path(a.valjund).write_text(json.dumps(vastus, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    if not a.naidis and not a.ainult:
+    if not a.naidis and not a.ainult and not a.allikad:
         AJALUGU.mkdir(parents=True, exist_ok=True)
         (AJALUGU / f"{TANA.isoformat()}.json").write_text(json.dumps({
             "kuupaev": TANA.isoformat(),
