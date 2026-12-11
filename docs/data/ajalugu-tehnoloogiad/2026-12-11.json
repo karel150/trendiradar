@@ -3,31 +3,31 @@
  "signaalid": {
   "T01": {
    "hoog": 85,
-   "turuhoog": null,
+   "turuhoog": 59,
    "horisont": 0,
    "moju": 3
   },
   "T02": {
-   "hoog": 51,
-   "turuhoog": 52,
+   "hoog": 58,
+   "turuhoog": 53,
    "horisont": 1,
    "moju": 3
   },
   "T03": {
-   "hoog": 50,
-   "turuhoog": 65,
+   "hoog": 49,
+   "turuhoog": 38,
    "horisont": 0,
    "moju": 3
   },
   "T04": {
    "hoog": 55,
-   "turuhoog": 40,
+   "turuhoog": 45,
    "horisont": 2,
    "moju": 2
   },
   "T05": {
    "hoog": 76,
-   "turuhoog": null,
+   "turuhoog": 68,
    "horisont": 0,
    "moju": 3
   },
@@ -39,85 +39,85 @@
   },
   "T07": {
    "hoog": 61,
-   "turuhoog": 49,
+   "turuhoog": 38,
    "horisont": 1,
    "moju": 2
   },
   "T08": {
    "hoog": 43,
-   "turuhoog": 5,
+   "turuhoog": 51,
    "horisont": 1,
    "moju": 2
   },
   "T09": {
    "hoog": 47,
-   "turuhoog": null,
+   "turuhoog": 55,
    "horisont": 1,
    "moju": 2
   },
   "T10": {
    "hoog": 68,
-   "turuhoog": null,
+   "turuhoog": 41,
    "horisont": 1,
    "moju": 2
   },
   "T11": {
    "hoog": 36,
-   "turuhoog": 50,
+   "turuhoog": 42,
    "horisont": 1,
    "moju": 2
   },
   "T12": {
    "hoog": 44,
-   "turuhoog": null,
+   "turuhoog": 58,
    "horisont": 2,
    "moju": 1
   },
   "T13": {
    "hoog": 48,
-   "turuhoog": 60,
+   "turuhoog": 66,
    "horisont": 0,
    "moju": 3
   },
   "T14": {
    "hoog": 25,
-   "turuhoog": null,
+   "turuhoog": 52,
    "horisont": 0,
    "moju": 3
   },
   "T15": {
    "hoog": 60,
-   "turuhoog": null,
+   "turuhoog": 50,
    "horisont": 1,
    "moju": 2
   },
   "T16": {
    "hoog": 44,
-   "turuhoog": null,
+   "turuhoog": 64,
    "horisont": 2,
    "moju": 3
   },
   "T17": {
    "hoog": 26,
-   "turuhoog": 35,
+   "turuhoog": 42,
    "horisont": 0,
    "moju": 2
   },
   "T18": {
-   "hoog": 50,
-   "turuhoog": null,
+   "hoog": 51,
+   "turuhoog": 26,
    "horisont": 1,
    "moju": 2
   },
   "T19": {
    "hoog": 47,
-   "turuhoog": null,
+   "turuhoog": 38,
    "horisont": 2,
    "moju": 2
   },
   "T20": {
-   "hoog": 48,
-   "turuhoog": null,
+   "hoog": 47,
+   "turuhoog": 52,
    "horisont": 0,
    "moju": 2
   }
