@@ -1,0 +1,15 @@
+name: Proovi SEC (ajutine)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt
+      - env:
+          KONTAKT_EPOST: ${{ secrets.KONTAKT_EPOST }}
+        run: |
+          python scripts/kogu.py --radar tehnoloogiad --ainult T01,T03,T13 --allikad sec
+          python -c "import json;d=json.load(open('docs/data/tehnoloogiad_test.json'));[print(s['id'],s['allikad'].get('sec',{}).get('rida'),[u['pealkiri'] for u in s['allikad'].get('sec',{}).get('uued',[])][:3]) for s in d['signaalid']]"
