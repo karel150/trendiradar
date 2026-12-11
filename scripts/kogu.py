@@ -380,7 +380,8 @@ def comext(koodid):
         raise ValueError("kaubandusandmeid ei leitud")
     mln = lambda x: round(x / 1e6, 2)
     rida = [[y, mln(eksport.get(y, 0) + imp.get(y, 0))] for y in aastad]
-    k, g = openalex_kasv(rida, None)
+    # kasv tuhandetes eurodes (openalex_kasv nõuab baasaastal vähemalt 5 ühikut)
+    k, g = openalex_kasv([[y, (eksport.get(y, 0) + imp.get(y, 0)) / 1e3] for y in aastad], None)
     return {"rida": rida, "eksport": [[y, mln(eksport.get(y, 0))] for y in aastad],
             "import": [[y, mln(imp.get(y, 0))] for y in aastad], "kasv": k, "g": g, "koodid": [str(x) for x in koodid]}
 
@@ -425,7 +426,9 @@ def _ted_tekst(x, keeled=("est", "eng")):
 
 
 def ted(q):
-    ft = f"FT~({q})"
+    # NB! TED-i otsingus käitub OR ühe FT~( ) sulgude sees nagu AND, seega iga fraas saab oma FT-tingimuse
+    fraasid = re.findall(r'"([^"]+)"', q) or [q.strip()]
+    ft = "(" + " OR ".join(f'FT~("{f}")' for f in fraasid) + ")"
     rida, ee = [], []
     for y in range(TANA.year - 5, TANA.year):
         per = f"publication-date>={y}0101 AND publication-date<={y}1231"
