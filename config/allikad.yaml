@@ -8,6 +8,11 @@ kaalud:
   wiki: 0.8         # avalik tähelepanu
   gdelt: 1.0        # meedia, 0–18 kuud
   hn: 0.6           # tehnoloogiakogukond
+  cordis: 0.8       # ELi teadus- ja innovatsiooniprojektid (Horisont 2020, Horisont Euroopa)
+  # turuhoog (eraldi näitaja): turg ja kasutuselevõtt
+  comext: 1.0       # Eesti väliskaubandus tehnoloogiaga seotud HS-koodides
+  ted: 0.8          # ELi riigihangete teated (TED)
+  sec: 1.0          # USA börsiettevõtete 10-K aastaaruanded, mis tehnoloogiat mainivad
 
 # Mõttekodade, asutuste ja eeltrükkide RSS/Atom-vood.
 # Märkus: Bruegeli ja OECD vood on Cloudflare'i taga ega ava GitHub Actionsist.

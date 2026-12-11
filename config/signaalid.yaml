@@ -15,6 +15,11 @@
 #   wiki:       ingliskeelse Wikipedia artikli pealkiri (alakriipsudega), vaatamiste dünaamika
 #   hn:         Hacker Newsi otsingusõna (ainult tehnoloogiateemadele)
 #   markesonad: märksõnad mõttekodade ja asutuste RSS-voogude sobitamiseks (eesti ja inglise keeles)
+# ted:         ELi riigihangete (TED) täistekstipäring, nt '"drone" OR "droon"' (lisa eestikeelsed terminid, Eesti teated on eesti keeles)
+# sec:         USA 10-K aastaaruannete täistekstipäring, üks fraas jutumärkides, nt '"generative AI"'
+# cordis:      (valikuline) fraasid ELi projektide sobitamiseks; vaikimisi võetakse openalex-päringu jutumärkides fraasid
+# hs:          (signaali tasemel) Eesti väliskaubanduse HS-koodid (2, 4 või 6 kohta), nt ['850760']
+# trl, trl_allikas: (valikuline) tehnoloogia valmidustase IEA Clean Energy Technology Guide'ist või muust allikast
 # eurostat:     viide failis allikad.yaml defineeritud Eesti majandusnäitajale (kontrollkiht)
 
 - id: t1
@@ -29,6 +34,8 @@
   valdkond: Digimajandus, tootlikkus
   eurostat: ai_ettevotted
   paringud:
+    ted: '"artificial intelligence" OR "tehisintellekt"'
+    sec: '"generative AI"'
     patendid: 'ta="large language model" or ta="generative artificial intelligence"'
     openalex: '"generative AI" OR "large language model" OR "large language models"'
     gdelt: '("generative AI" OR "large language model")'
@@ -65,7 +72,10 @@
   moju_eestile: Pikemas plaanis võib leevendada tööjõupuudust töötlevas tööstuses; Eesti ettevõtete investeerimisvõime on piiratud.
   valdkond: Tööstus, automatiseerimine
   eurostat: toostus
+  hs: ['847950']
   paringud:
+    ted: '"robot" OR "robootika"'
+    sec: '"humanoid robot"'
     patendid: 'ta="humanoid robot"'
     openalex: '"humanoid robot" OR "humanoid robots"'
     gdelt: '("humanoid robot" OR "humanoid robots")'
@@ -84,6 +94,7 @@
   moju_eestile: Digiriigi ja e-teenuste usaldusväärsus eeldab õigeaegset üleminekut kvantkindlale krüptograafiale.
   valdkond: Digiriik, küberturvalisus
   paringud:
+    sec: '"post-quantum"'
     patendid: 'ta="post-quantum" or ta="quantum key distribution"'
     openalex: '"post-quantum cryptography" OR "quantum-safe"'
     gdelt: '("post-quantum" OR "quantum computing")'
@@ -103,6 +114,8 @@
   valdkond: Tööstus, innovatsioon
   eurostat: tootlikkus
   paringud:
+    ted: '"digital twin" OR "digitaalne kaksik"'
+    sec: '"digital twin"'
     patendid: 'ta="digital twin"'
     openalex: '"digital twin" OR "digital twins"'
     gdelt: '"digital twin"'
@@ -120,7 +133,10 @@
   kirjeldus: Väikeste moodulreaktorite arendus on mitmes riigis litsentsimisjärgus; esimesed kommertsjaamad on alles ehitamisel.
   moju_eestile: Võimalik stabiilne süsinikuneutraalne elektriallikas tööstusele; suur kulude ja ajakava ebakindlus.
   valdkond: Energia, tööstuse konkurentsivõime
+  hs: ['8401']
   paringud:
+    ted: '"small modular reactor" OR "tuumajaam"'
+    sec: '"small modular reactor"'
     patendid: 'ta="small modular reactor"'
     openalex: '"small modular reactor" OR "small modular reactors"'
     gdelt: '("small modular reactor" OR "small modular reactors")'
@@ -172,7 +188,9 @@
   moju_eestile: Uued tellimused Eesti metalli-, elektroonika- ja tarkvaraettevõtetele; konkurents tööjõu ja kapitali pärast.
   valdkond: Tööstus, kaitsetööstus, eksport
   eurostat: toostus
+  hs: ['93']
   paringud:
+    ted: '"ammunition" OR "laskemoon" OR "defence equipment"'
     openalex: '"defence industry" OR "defense industry" OR "defence industrial base"'
     gdelt: '("defence industry" OR "defense industry")'
     wiki: Arms_industry
@@ -189,6 +207,7 @@
   moju_eestile: Võimalus tõusta Põhjamaade allhankijana; eeldab konkurentsivõimelist energiahinda ja tööjõudu.
   valdkond: Eksport, välisinvesteeringud
   paringud:
+    sec: '"nearshoring"'
     openalex: '"nearshoring" OR "reshoring" OR "friend-shoring"'
     gdelt: '(nearshoring OR reshoring)'
     wiki: Nearshoring
@@ -221,7 +240,10 @@
   kirjeldus: Akumetallide ja haruldaste muldmetallide tarne on koondunud vähestesse riikidesse ning ekspordipiirangud sagenevad.
   moju_eestile: Mõjutab elektroonika- ja akutööstust; haruldaste muldmetallide töötlemine Ida-Virumaal võib saada strateegilise tähenduse.
   valdkond: Tööstus, tarneahelad
+  hs: ['2846', '280530', '850511']
   paringud:
+    ted: '"rare earth" OR "critical raw materials"'
+    sec: '"critical minerals"'
     patendid: 'ta="rare earth magnet" or ta="rare earth recycling"'
     openalex: '"critical raw materials" OR "critical minerals" OR "rare earth supply"'
     gdelt: '("critical minerals" OR "rare earths")'
@@ -269,6 +291,7 @@
   moju_eestile: Mõjutab terase, alumiiniumi, väetiste ja tsemendi importijaid; võib muuta tarneahelaid.
   valdkond: Tööstus, kaubandus
   paringud:
+    sec: '"carbon border adjustment"'
     openalex: '"carbon border adjustment"'
     gdelt: '("carbon border adjustment" OR CBAM)'
     wiki: Carbon_Border_Adjustment_Mechanism
@@ -285,7 +308,10 @@
   moju_eestile: Võimalik odavam roheline elekter tööstusele ja tööd saarte sadamatele; sõltub vähempakkumistest.
   valdkond: Energia, regionaalareng
   eurostat: taastuv_elekter
+  hs: ['850231']
   paringud:
+    ted: '"offshore wind" OR "meretuulepark"'
+    sec: '"offshore wind"'
     patendid: 'ta="offshore wind turbine"'
     openalex: '"offshore wind" AND (Baltic OR "Baltic Sea")'
     gdelt: '"offshore wind"'
@@ -318,6 +344,8 @@
   moju_eestile: Eksportijatele lisandub andmekoormus; Eesti IT-ettevõtetele avaneb lahenduste turg.
   valdkond: Ringmajandus, eksport, digimajandus
   paringud:
+    ted: '"product passport" OR "tootepass"'
+    sec: '"digital product passport"'
     patendid: 'ta="digital product passport"'
     openalex: '"digital product passport"'
     gdelt: '"digital product passport"'
@@ -434,6 +462,8 @@
   moju_eestile: Elektri- ja andmeühenduse katkestused võivad tabada tööstust ja e-teenuseid; varuühenduste vajadus kasvab.
   valdkond: Energia, side, varustuskindlus
   paringud:
+    ted: '"subsea cable" OR "submarine cable" OR "merekaabel"'
+    sec: '"subsea cable"'
     patendid: 'ta="subsea cable" or ta="submarine cable"'
     openalex: '"undersea cable" OR "submarine cable" OR "critical infrastructure protection"'
     gdelt: '("undersea cable" OR "subsea cable")'
@@ -466,6 +496,8 @@
   moju_eestile: Võimalus Eesti andmekeskustele ja pilveteenustele; ümberkolimise kulud.
   valdkond: Digimajandus, digiriik
   paringud:
+    ted: '"sovereign cloud" OR "riigipilv"'
+    sec: '"data sovereignty"'
     patendid: 'ta="sovereign cloud" or ta="data sovereignty"'
     openalex: '"digital sovereignty" OR "data sovereignty"'
     gdelt: '("digital sovereignty" OR "sovereign cloud")'
@@ -515,6 +547,7 @@
   moju_eestile: Võib mõjutada töökohtade atraktiivsust; tööjõupuuduse tingimustes kiire levik ebatõenäoline.
   valdkond: Tööturg
   paringud:
+    sec: '"four-day work week"'
     openalex: '"four-day week" OR "four-day workweek" OR "4-day week"'
     gdelt: '("four-day week" OR "four-day workweek")'
     wiki: Four-day_workweek

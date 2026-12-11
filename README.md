@@ -21,14 +21,22 @@ Uue radari lisamiseks loo `config/<nimi>.yaml` (vt `tehnoloogiad.yaml` struktuur
 | Kiht | Ajahorisont | Allikas | Mida mõõdetakse |
 |---|---|---|---|
 | Teadus | 3–7 a | [OpenAlex](https://openalex.org) | teadustööde arv aastas, 3 a aastakasv võrreldes kogu teaduskirjanduse kasvuga; viimase aasta enimviidatud tööd |
+| ELi projektid | 2–5 a | [CORDIS](https://cordis.europa.eu/projects) (Horisont 2020, Horisont Euroopa) | alustatud projektide arv aastas (pealkiri, eesmärk, märksõnad), ELi rahastus, Eesti osalus; uusimad projektid |
 | Patendid | 2–5 a | [EPO Open Patent Services](https://www.epo.org/en/searching-for-patents/data/web-services/ops) | avaldatud patendidokumentide arv aastas (pealkiri ja kokkuvõte), 3 a aastakasv; viimase 6 kuu patendid Espaceneti linkidega |
 | Meedia | 0–18 kuud | [GDELT 2.0 DOC API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | teema osakaal globaalsest meediakajastusest, viimased 30 p vs eelnevad 60 p; värsked artiklid |
 | Avalik tähelepanu | 0–12 kuud | [Wikimedia pageviews](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/) | ingliskeelse Wikipedia artikli vaatamised, viimased 3 kuud vs eelnevad 12 |
 | Tehnoloogiakogukond | 0–24 kuud | [Hacker News (Algolia)](https://hn.algolia.com/api) | lugude arv kvartalis, viimased 4 vs eelnevad 4 kvartalit |
+| **Turg:** Eesti väliskaubandus | turuhoog | [Eurostat Comext](https://ec.europa.eu/eurostat/comext/newxtweb/) | Eesti eksport + import tehnoloogiaga seotud HS-koodides (nt akud 850760, droonid 8806) |
+| **Turg:** ELi riigihanked | turuhoog | [TED Search API](https://docs.ted.europa.eu/api/latest/search.html) | hanketeadete arv aastas kogu ELis ja Eesti hankijatelt; Eesti viimase 12 kuu hanked |
+| **Turg:** ettevõtete aruanded | turuhoog | [SEC EDGAR täistekstiotsing](https://efts.sec.gov/LATEST/search-index) | USA börsiettevõtete 10-K aastaaruannete arv, mis tehnoloogiat mainivad; viimased aruanded |
 | Poliitika ja mõttekojad | 1–3 a | RSS: Arenguseire Keskus, Bruegel, EPRS, EKP, IMF, OECD, arXiv | uued raportid, sobitatud signaalide märksõnadega |
 | Eesti majandus | kontrollkiht | [Eurostat](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction) | signaaliga seotud Eesti näitaja (tööstustoodang, vabad ametikohad, tootlikkus jne) |
 
 **Hoog (0–100)**: iga allika kasvumõõdik (logaritmiline kasv) standardiseeritakse signaalide vahel robustse z-skooriga (mediaan ja MAD), kaalutakse (`config/allikad.yaml` → `kaalud`) ning teisendatakse skaalale `50 + 15 × z`. 50 tähendab signaalide mediaani, üle 50 kasvab tähelepanu teistest kiiremini. Hoog on suhteline, mitte absoluutne mõõdik.
+
+**Turuhoog (0–100)** arvutatakse samamoodi, aga ainult turu kihi allikatest (Comext, TED, SEC). Kahe näitaja võrdlus vaates **Hoog × turuhoog** näitab, kas tähelepanu on jõudnud turule: palju tähelepanu, aga vähe turgu viitab pigem kaugemale horisondile.
+
+**Tehnoloogia valmidustase (TRL)**: väljad `trl` ja `trl_allikas` kuvatakse detailvaates. IEA Clean Energy Technology Guide'il pole stabiilset avalikku allalaadimisaadressi, seega sisesta energiatehnoloogiate TRL sealt käsitsi (IEA uuendab seda kord aastas).
 
 **Analüütiku hinnang**: sektor, tüüp, horisont, mõju ja ebakindlus on käsitsi määratud failis `config/signaalid.yaml`. Andmed ei määra horisonti, need näitavad, kas tähelepanu kasvab.
 
@@ -50,7 +58,7 @@ Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud täiskäivitus 
 **Meediakiht (GDELT)** uueneb eraldi töövoos **Uuenda meediaandmeid (GDELT)** iga öö väikeste osadena. GDELT piirab GitHubi jagatud IP-aadresside päringuid (HTTP 429), seega võtab iga käivitus ette kõige vanemate andmetega signaalid, kuni 15-minutiline ajaeelarve täis saab. Nädala jooksul jõuavad kõik signaalid ringiga läbi. Seni näitab vaade iga signaali juures viimast olemasolevat seisu.
 
 Valikulised saladused (Settings → Secrets and variables → Actions):
-- `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ jaoks (kiirem ja stabiilsem).
+- `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ ja SEC EDGARi jaoks (SEC nõuab päringutes kontaktandmeid).
 - `OPENALEX_API_KEY`: tasuta OpenAlexi API võti suurema päevamahu jaoks.
 - `EPO_KEY` ja `EPO_SECRET`: EPO OPS rakenduse Consumer Key ja Consumer Secret (patendikiht). Ilma nendeta jäetakse patendid vahele.
 

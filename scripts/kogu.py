@@ -46,8 +46,10 @@ SEKTORID = ["Sotsiaalne", "Tehnoloogiline", "Majanduslik", "Keskkond", "Poliitil
 HORISONDID = [["0–2 a", "Tegutse"], ["2–5 a", "Valmistu"], ["5–10 a", "Jälgi"], ["10+ a", "Skanni"]]
 TYYBID = {"megatrend", "trend", "signaal", "wildcard"}
 TUNTUD_VALJAD = {"id", "nimi", "sektor", "tyyp", "horisont", "moju", "ebakindlus", "kirjeldus", "moju_eestile", "valdkond",
-                 "paringud", "eurostat"}
-HOO_ALLIKAD = ["openalex", "epo", "wiki", "gdelt", "hn"]
+                 "paringud", "eurostat", "hs"}
+HOO_ALLIKAD = ["openalex", "epo", "cordis", "wiki", "gdelt", "hn"]   # tähelepanu ja teadmus
+TURU_ALLIKAD = ["comext", "ted", "sec"]                                # turg ja kasutuselevõtt
+KOIK_ALLIKAD = HOO_ALLIKAD + TURU_ALLIKAD + ["eurostat", "rss"]
 
 KONTAKT = os.environ.get("KONTAKT_EPOST", "").strip()
 OA_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
@@ -337,7 +339,10 @@ def eurostat(s):
     p = {"format": "JSON", "lang": "EN", **{k: str(v) for k, v in s["filtrid"].items()}}
     if s.get("alates"):
         p["sinceTimePeriod"] = str(s["alates"])
-    d = hangi(ES_URL + s["tabel"], p)
+    return jsonstat_rida(hangi(ES_URL + s["tabel"], p))
+
+
+def jsonstat_rida(d):
     ids, size = d["id"], d["size"]
     if "time" not in ids:
         raise ValueError("ajamõõde puudub")
@@ -352,6 +357,203 @@ def eurostat(s):
     if not rida:
         raise ValueError("andmed puuduvad")
     return rida
+
+
+# ---------------------------------------------------------------- Comext (Eesti väliskaubandus HS-koodide kaupa)
+CX_URL = "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409"
+
+
+def comext(koodid):
+    eksport, imp = {}, {}
+    for kood in koodid:
+        for voog, siht in (("2", eksport), ("1", imp)):
+            d = hangi(CX_URL, {"format": "JSON", "reporter": "EE", "partner": "WORLD", "product": str(kood), "flow": voog,
+                               "indicators": "VALUE_IN_EUROS", "freq": "A", "sinceTimePeriod": str(TANA.year - 9)})
+            try:
+                rida = jsonstat_rida(d)
+            except ValueError:
+                rida = []  # andmed puuduvad (nt kood uus või kaubandust pole)
+            for per, v in rida:
+                siht[int(per)] = siht.get(int(per), 0) + v
+    aastad = sorted(set(eksport) | set(imp))
+    if not aastad:
+        raise ValueError("kaubandusandmeid ei leitud")
+    mln = lambda x: round(x / 1e6, 2)
+    rida = [[y, mln(eksport.get(y, 0) + imp.get(y, 0))] for y in aastad]
+    k, g = openalex_kasv(rida, None)
+    return {"rida": rida, "eksport": [[y, mln(eksport.get(y, 0))] for y in aastad],
+            "import": [[y, mln(imp.get(y, 0))] for y in aastad], "kasv": k, "g": g, "koodid": [str(x) for x in koodid]}
+
+
+# ---------------------------------------------------------------- TED (ELi riigihanked)
+TED_URL = "https://api.ted.europa.eu/v3/notices/search"
+_ted = [0.0]
+
+
+def ted_post(paring, valjad=None, limit=1, leht=1):
+    viga = None
+    for k in range(3):
+        oodata = 0.6 - (time.time() - _ted[0])
+        if oodata > 0:
+            time.sleep(oodata)
+        _ted[0] = time.time()
+        try:
+            r = SESS.post(TED_URL, json={"query": paring, "fields": valjad or ["publication-number"], "limit": limit, "page": leht}, timeout=60)
+        except requests.RequestException as e:
+            viga = e
+            time.sleep(5 * (k + 1))
+            continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (429, 500, 502, 503, 504):
+            viga = f"HTTP {r.status_code}"
+            time.sleep(10 * (k + 1))
+            continue
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+    raise RuntimeError(f"TED ei vastanud ({viga})")
+
+
+def _ted_tekst(x, keeled=("est", "eng")):
+    if isinstance(x, dict):
+        for k in keeled:
+            if x.get(k):
+                v = x[k]
+                return v[0] if isinstance(v, list) else v
+        v = next(iter(x.values()), "")
+        return v[0] if isinstance(v, list) and v else v
+    return x[0] if isinstance(x, list) and x else (x or "")
+
+
+def ted(q):
+    ft = f"FT~({q})"
+    rida, ee = [], []
+    for y in range(TANA.year - 5, TANA.year):
+        per = f"publication-date>={y}0101 AND publication-date<={y}1231"
+        rida.append([y, int(ted_post(f"{ft} AND {per}").get("totalNoticeCount", 0))])
+        ee.append([y, int(ted_post(f"{ft} AND buyer-country=EST AND {per}").get("totalNoticeCount", 0))])
+    k, g = openalex_kasv(rida, None)
+    q2 = f"{ft} AND buyer-country=EST AND publication-date>={(TANA - dt.timedelta(days=365)):%Y%m%d}"
+    n = int(ted_post(q2).get("totalNoticeCount", 0))
+    uued = []
+    if n:
+        d = ted_post(q2, ["publication-number", "notice-title", "buyer-name", "publication-date"], limit=5, leht=max(1, math.ceil(n / 5)))
+        for t in reversed(d.get("notices", [])):
+            pealk = str(_ted_tekst(t.get("notice-title"), ("est", "eng")))
+            osad = pealk.split(" – ")
+            uued.append({"pealkiri": osad[-1] if len(osad) >= 3 else pealk, "url": f"https://ted.europa.eu/et/notice/-/detail/{t.get('publication-number')}",
+                         "kuupaev": str(t.get("publication-date", ""))[:10], "allikas": str(_ted_tekst(t.get("buyer-name")))})
+    return {"rida": rida, "ee": ee, "kasv": k, "g": g, "ee_12k": n, "uued": uued}
+
+
+# ---------------------------------------------------------------- SEC EDGAR (USA börsiettevõtete 10-K aastaaruanded)
+_sec = [0.0]
+
+
+def sec_get(params):
+    ua = f"MKM-trendiradar {KONTAKT}" if KONTAKT else "MKM-trendiradar https://github.com/karel150/trendiradar"
+    viga = None
+    for k in range(3):
+        oodata = 0.25 - (time.time() - _sec[0])
+        if oodata > 0:
+            time.sleep(oodata)
+        _sec[0] = time.time()
+        try:
+            r = SESS.get("https://efts.sec.gov/LATEST/search-index", params=params, headers={"User-Agent": ua}, timeout=45)
+        except requests.RequestException as e:
+            viga = e
+            time.sleep(5 * (k + 1))
+            continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (429, 500, 502, 503):
+            viga = f"HTTP {r.status_code}"
+            time.sleep(10 * (k + 1))
+            continue
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:150]}")
+    raise RuntimeError(f"SEC ei vastanud ({viga})")
+
+
+def sec(q):
+    rida = []
+    for y in range(TANA.year - 6, TANA.year):
+        d = sec_get({"q": q, "forms": "10-K", "dateRange": "custom", "startdt": f"{y}-01-01", "enddt": f"{y}-12-31"})
+        rida.append([y, int(((d.get("hits") or {}).get("total") or {}).get("value", 0))])
+    k, g = openalex_kasv(rida, None)
+    d = sec_get({"q": q, "forms": "10-K", "dateRange": "custom", "startdt": (TANA - dt.timedelta(days=365)).isoformat(), "enddt": TANA.isoformat()})
+    hits = sorted((d.get("hits") or {}).get("hits", []), key=lambda h: (h.get("_source") or {}).get("file_date", ""), reverse=True)
+    uued, nahtud = [], set()
+    for h in hits:
+        s_ = h.get("_source") or {}
+        if not s_.get("ciks") or s_.get("adsh") in nahtud or ":" not in h.get("_id", ""):
+            continue
+        nahtud.add(s_.get("adsh"))
+        nimi = re.sub(r"\s*\(CIK[^)]*\)\s*$", "", (s_.get("display_names") or ["?"])[0]).strip()
+        uued.append({"pealkiri": nimi, "url": f"https://www.sec.gov/Archives/edgar/data/{int(s_['ciks'][0])}/{s_['adsh'].replace('-', '')}/{h['_id'].split(':', 1)[1]}",
+                     "kuupaev": s_.get("file_date"), "allikas": "10-K aastaaruanne"})
+        if len(uued) >= 5:
+            break
+    return {"rida": rida, "kasv": k, "g": g, "uued": uued}
+
+
+# ---------------------------------------------------------------- CORDIS (Horisont 2020 ja Horisont Euroopa projektid)
+CORDIS_URLID = {"H2020": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+                "Horisont Euroopa": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip"}
+
+
+def cordis_projektid():
+    import csv
+    import io
+    import tempfile
+    import zipfile
+    csv.field_size_limit(10 ** 8)
+    out = []
+    for prog, u in CORDIS_URLID.items():
+        vahem = Path(tempfile.gettempdir()) / f"cordis-{prog.replace(' ', '_')}.zip"
+        if not vahem.exists() or time.time() - vahem.stat().st_mtime > 86400:
+            r = SESS.get(u, timeout=600)
+            r.raise_for_status()
+            vahem.write_bytes(r.content)
+        z = zipfile.ZipFile(vahem)
+        ee = set()
+        with z.open("organization.csv") as f:
+            for row in csv.DictReader(io.TextIOWrapper(f, encoding="utf-8-sig", errors="replace"), delimiter=";"):
+                if row.get("country") == "EE":
+                    ee.add(row.get("projectID"))
+        with z.open("project.csv") as f:
+            for row in csv.DictReader(io.TextIOWrapper(f, encoding="utf-8-sig", errors="replace"), delimiter=";"):
+                try:
+                    raha = float((row.get("ecMaxContribution") or "0").replace(",", "."))
+                except ValueError:
+                    raha = 0.0
+                out.append({"id": row.get("id"), "akronuum": row.get("acronym") or "", "pealkiri": row.get("title") or "",
+                            "tekst": " ".join(row.get(k) or "" for k in ("title", "objective", "keywords")).lower(),
+                            "algus": (row.get("startDate") or "")[:10], "raha": raha, "ee": row.get("id") in ee, "programm": prog})
+    logi(f"CORDIS: {len(out)} projekti")
+    return out
+
+
+def cordis_signaal(projektid, fraasid):
+    fr = [f.lower() for f in fraasid if len(f) >= 4]
+    if not fr:
+        raise ValueError("päringust ei leitud fraase (lisa paringud.cordis)")
+    leitud = [p_ for p_ in projektid if any(f in p_["tekst"] for f in fr)]
+    aastad = list(range(2014, TANA.year + 1))
+    arv, raha = {y: 0 for y in aastad}, {y: 0.0 for y in aastad}
+    for p_ in leitud:
+        try:
+            y = int(p_["algus"][:4])
+        except ValueError:
+            continue
+        if y in arv:
+            arv[y] += 1
+            raha[y] += p_["raha"]
+    rida = [[y, arv[y]] for y in aastad]
+    k, g = openalex_kasv(rida, None)
+    uued = sorted(leitud, key=lambda p_: p_["algus"], reverse=True)[:5]
+    return {"rida": rida, "kasv": k, "g": g, "raha_mln": [[y, round(raha[y] / 1e6, 1)] for y in aastad],
+            "projekte": len(leitud), "ee_projekte": sum(1 for p_ in leitud if p_["ee"]),
+            "uued": [{"pealkiri": p_["pealkiri"], "url": f"https://cordis.europa.eu/project/id/{p_['id']}", "kuupaev": p_["algus"],
+                      "allikas": f"{p_['akronuum']} · {p_['programm']}" + (" · Eesti osaleb" if p_["ee"] else "")} for p_ in uued]}
 
 
 # ---------------------------------------------------------------- RSS
@@ -450,6 +652,22 @@ def naidis_allikad(s):
         rida = [[TANA.year - 8 + i, int(b * math.exp(tr * i) * r.uniform(0.9, 1.1))] for i in range(8)]
         k, g = openalex_kasv(rida, None)
         out["epo"] = {"rida": rida, "kasv": k, "g": g, "uued": []}
+    if re.findall(r'"([^"]+)"', p.get("openalex", "")):
+        rida = [[2014 + i, int(r.uniform(2, 60) * math.exp(tr * i / 2))] for i in range(TANA.year - 2013)]
+        k, g = openalex_kasv(rida, None)
+        out["cordis"] = {"rida": rida, "kasv": k, "g": g, "projekte": sum(v for _, v in rida), "ee_projekte": int(r.uniform(0, 20)), "uued": []}
+    if s.get("hs"):
+        rida = [[TANA.year - 9 + i, round(r.uniform(5, 200) * math.exp(tr * i / 3), 2)] for i in range(9)]
+        k, g = openalex_kasv(rida, None)
+        out["comext"] = {"rida": rida, "eksport": [[y, round(v * 0.4, 2)] for y, v in rida], "import": [[y, round(v * 0.6, 2)] for y, v in rida], "kasv": k, "g": g, "koodid": s["hs"]}
+    if p.get("ted"):
+        rida = [[TANA.year - 5 + i, int(r.uniform(20, 900) * math.exp(tr * i / 3))] for i in range(5)]
+        k, g = openalex_kasv(rida, None)
+        out["ted"] = {"rida": rida, "ee": [[y, int(v * 0.02)] for y, v in rida], "kasv": k, "g": g, "ee_12k": 3, "uued": []}
+    if p.get("sec"):
+        rida = [[TANA.year - 6 + i, int(r.uniform(5, 400) * math.exp(tr * i / 2))] for i in range(6)]
+        k, g = openalex_kasv(rida, None)
+        out["sec"] = {"rida": rida, "kasv": k, "g": g, "uued": []}
     if p.get("gdelt"):
         b = r.uniform(0.002, 0.08)
         rida = [[(TANA - dt.timedelta(weeks=12 - i)).isoformat(), round(b * math.exp(tr * i / 6) * r.uniform(0.8, 1.2), 5)] for i in range(13)]
@@ -471,7 +689,7 @@ def naidis_allikad(s):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ainult", help="komaga eraldatud signaalide id-d")
-    ap.add_argument("--allikad", help="komaga eraldatud allikad: openalex,epo,gdelt,wiki,hn,eurostat,rss")
+    ap.add_argument("--allikad", help="komaga eraldatud allikad: openalex,epo,cordis,gdelt,wiki,hn,comext,ted,sec,eurostat,rss")
     ap.add_argument("--naidis", action="store_true", help="sünteetilised näidisandmed, võrku ei kasutata")
     ap.add_argument("--radar", default="signaalid", help="radari seadistus failist config/<radar>.yaml (vaikimisi signaalid)")
     ap.add_argument("--valjund", help="väljundfail (vaikimisi docs/data/radar.json või docs/data/<radar>.json)")
@@ -496,17 +714,17 @@ def main():
         valik = set(a.ainult.split(","))
         sig = [s for s in sig if s["id"] in valik]
     # EPO (patendid) ja GDELT on aeglased ning uuenevad ka oma töövoogudes; EPO käib ainult siis, kui see on eraldi nimetatud
-    lubatud = set(a.allikad.split(",")) if a.allikad else {"openalex", "gdelt", "wiki", "hn", "eurostat", "rss"}
+    lubatud = set(a.allikad.split(",")) if a.allikad else set(KOIK_ALLIKAD) - {"epo"}
     if "epo" in lubatud and not (EPO_KEY and EPO_SECRET) and not a.naidis:
         lubatud.discard("epo")
         logi("EPO_KEY/EPO_SECRET puuduvad – patendikiht jäetakse vahele")
-    kaalud = {**{k: 1.0 for k in HOO_ALLIKAD}, **(cfg.get("kaalud") or {})}
+    kaalud = {**{k: 1.0 for k in HOO_ALLIKAD + TURU_ALLIKAD}, **(cfg.get("kaalud") or {})}
 
     eelmine = loe_json(a.valjund) or loe_json(VALJUND / f"{tyvi}.json") or {}
     if eelmine.get("naidisandmed"):
         eelmine = {}  # näidisandmeid ei kasutata kunagi päris andmete varuvariandina
     eel_sig = {s["id"]: s for s in eelmine.get("signaalid", [])}
-    staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in ["openalex", "epo", "gdelt", "wiki", "hn", "eurostat", "rss"]}
+    staatus = {k: {"ok": 0, "vana": 0, "viga": 0, "vead": []} for k in KOIK_ALLIKAD}
 
     jarjest = {k: 0 for k in staatus}
     keelatud = set()
@@ -531,6 +749,14 @@ def main():
             oa_kogu = openalex_aastad(None)
         except Exception as e:  # noqa: BLE001
             kirjuta_viga("openalex", "kogumaht", e)
+
+    # CORDIS: kaks suurt CSV-arhiivi laaditakse üks kord ja sobitatakse kõigi signaalidega
+    cordis_proj = None
+    if "cordis" in lubatud and not a.naidis:
+        try:
+            cordis_proj = cordis_projektid()
+        except Exception as e:  # noqa: BLE001
+            kirjuta_viga("cordis", "allalaadimine", e)
 
     # Eurostat seeriad (üks kord, mitu signaali võivad sama kasutada)
     es_andmed = {}
@@ -626,6 +852,20 @@ def main():
                 return {"rida": rida, "kasv": k, "g": g}
             kasuta("hn", _hn)
 
+        fraasid = p.get("cordis") or re.findall(r'"([^"]+)"', p.get("openalex", ""))
+        if fraasid:
+            def _co():
+                if cordis_proj is None:
+                    raise RuntimeError("CORDIS andmed puuduvad")
+                return cordis_signaal(cordis_proj, fraasid if isinstance(fraasid, list) else [fraasid])
+            kasuta("cordis", _co)
+        if s.get("hs"):
+            kasuta("comext", lambda: comext(s["hs"]))
+        if p.get("ted"):
+            kasuta("ted", lambda: ted(p["ted"]))
+        if p.get("sec"):
+            kasuta("sec", lambda: sec(p["sec"]))
+
         rx = markesona_regex(p.get("markesonad"))
         seotud = [k for k in kirjed if rx and rx.search(f"{k['pealkiri']} {k.get('kokkuvote', '')}")][:6] if rx else []
 
@@ -682,16 +922,23 @@ def main():
         if time.time() - gd0 > eelarve:
             staatus["gdelt"]["vead"].append(f"ajaeelarve ({eelarve / 60:.0f} min) täis; ülejäänud signaalid uuenevad järgmisel korral")
 
-    # hoo skoor: iga allika kasvumõõdik standardiseeritakse signaalide vahel (robustne z), kaalutud keskmine
-    z = {src: robust_z({t["id"]: (t["allikad"].get(src) or {}).get("g") for t in tulemus}) for src in HOO_ALLIKAD}
-    for t in tulemus:
-        osad = {src: round(z[src][t["id"]], 2) for src in HOO_ALLIKAD if t["id"] in z[src] and kaalud.get(src, 0) > 0}
-        if osad:
-            kesk = sum(osad[k] * kaalud[k] for k in osad) / sum(kaalud[k] for k in osad)
-            t["hoog"] = int(round(max(0, min(100, 50 + 15 * kesk))))
-        else:
-            t["hoog"] = None
-        t["hoo_osad"] = osad
+    # hoo skoor: iga allika kasvumõõdik standardiseeritakse signaalide vahel (robustne z), kaalutud keskmine.
+    # "hoog" = tähelepanu ja teadmus (teadus, patendid, ELi projektid, meedia, Wikipedia, HN),
+    # "turuhoog" = turg ja kasutuselevõtt (Eesti väliskaubandus, ELi hanked, USA ettevõtete aastaaruanded).
+    def skoor(allikad_):
+        z = {src: robust_z({t["id"]: (t["allikad"].get(src) or {}).get("g") for t in tulemus}) for src in allikad_}
+        for t in tulemus:
+            osad = {src: round(z[src][t["id"]], 2) for src in allikad_ if t["id"] in z[src] and kaalud.get(src, 0) > 0}
+            vaartus = None
+            if osad:
+                kesk = sum(osad[k] * kaalud[k] for k in osad) / sum(kaalud[k] for k in osad)
+                vaartus = int(round(max(0, min(100, 50 + 15 * kesk))))
+            yield t, vaartus, osad
+
+    for t, v, osad in list(skoor(HOO_ALLIKAD)):
+        t["hoog"], t["hoo_osad"] = v, osad
+    for t, v, osad in list(skoor(TURU_ALLIKAD)):
+        t["turuhoog"], t["turu_osad"] = v, osad
 
     # muutus võrreldes eelmise ülevaatega
     snap = eelmine_snapshot()
@@ -731,7 +978,7 @@ def main():
         AJALUGU.mkdir(parents=True, exist_ok=True)
         (AJALUGU / f"{TANA.isoformat()}.json").write_text(json.dumps({
             "kuupaev": TANA.isoformat(),
-            "signaalid": {t["id"]: {"hoog": t["hoog"], "horisont": t["horisont"], "moju": t["moju"]} for t in tulemus},
+            "signaalid": {t["id"]: {"hoog": t["hoog"], "turuhoog": t["turuhoog"], "horisont": t["horisont"], "moju": t["moju"]} for t in tulemus},
         }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     logi("\nAllikate seis:")

@@ -9,9 +9,16 @@
 #   moju       = oodatav mõju Eesti majandusele (1–3)
 #   ebakindlus = kui ebakindel on tehnoloogia areng ja mõju (1–3)
 #   tyyp       = trend (laialt kasutusele jõudmas) või signaal (varajane, tekkiv)
+#
+# Turu kihi väljad (turuhoog):
+#   hs           = Eesti väliskaubanduse HS-koodid (Eurostat Comext), signaali tasemel
+#   paringud.ted = ELi riigihangete täistekstipäring (lisa eestikeelsed terminid)
+#   paringud.sec = USA börsiettevõtete 10-K aastaaruannete fraas
+# CORDIS (ELi projektid) kasutab vaikimisi openalex-päringu jutumärkides fraase.
+# trl, trl_allikas = (valikuline) valmidustase, nt IEA Clean Energy Technology Guide'ist; kuvatakse detailvaates.
 
 pealkiri: Tehnoloogiaradar
-kirjeldus: 20 tehnoloogiagruppi, mida rahvusvahelised ülevaated (JRC, McKinsey, Stanford, WEF) peavad kriitiliseks. Valdkond, horisont ja mõju on analüütiku hinnang; hoog arvutatakse teadustööde, patentide, meedia, avaliku tähelepanu ja tehnoloogiakogukonna andmetest.
+kirjeldus: 20 tehnoloogiagruppi, mida rahvusvahelised ülevaated (JRC, McKinsey, Stanford, WEF) peavad kriitiliseks. Valdkond, horisont ja mõju on analüütiku hinnang. Hoog näitab tähelepanu ja teadmuse kasvu (teadustööd, patendid, ELi projektid, meedia, Wikipedia, Hacker News), turuhoog kasutuselevõttu (Eesti väliskaubandus, ELi hanked, USA ettevõtete aruanded).
 yksus: tehnoloogiat
 sektorid: [Digitehnoloogiad, Bio- ja tervisetehnoloogiad, Energiatehnoloogiad, Materjalid ja tootmine]
 
@@ -32,6 +39,8 @@ signaalid:
   moju_eestile: Tootlikkuse kasv teenustes ja avalikus sektoris; eeldab andmeid, oskusi ja arvutusvõimsust.
   eurostat: ai_ettevotted
   paringud:
+    ted: '"artificial intelligence" OR "tehisintellekt" OR "machine learning"'
+    sec: '"generative AI"'
     openalex: '"large language model" OR "foundation model" OR "generative AI"'
     patendid: 'ta="large language model" or ta="generative artificial intelligence" or ta="foundation model"'
     gdelt: '("generative AI" OR "large language model")'
@@ -52,7 +61,10 @@ signaalid:
   kirjeldus: Robotid, mis õpivad ja tegutsevad füüsilises keskkonnas, sh humanoidrobotid ja koostöörobotid.
   moju_eestile: Leevendab tööjõupuudust tööstuses ja logistikas; investeerimisvõime ja oskused on piiravad tegurid.
   eurostat: toostus
+  hs: ['847950']
   paringud:
+    ted: '"robot" OR "robotics" OR "robootika"'
+    sec: '"robotics"'
     openalex: '"embodied AI" OR "humanoid robot" OR "robot learning"'
     patendid: 'ta="humanoid robot" or ta="robot learning" or ta="collaborative robot"'
     gdelt: '("humanoid robot" OR "embodied AI")'
@@ -72,7 +84,10 @@ signaalid:
   taie: [digi1]
   kirjeldus: Droonid, isejuhtivad sõidukid ja autonoomsed süsteemid nii tsiviil- kui ka kaitsekasutuses.
   moju_eestile: Kiiresti kasvav kaitse- ja kaksikkasutusega tööstus; võimalused logistikas ja seires.
+  hs: ['8806']
   paringud:
+    ted: '"drone" OR "droon" OR "unmanned aerial" OR "mehitamata"'
+    sec: '"unmanned aerial"'
     openalex: '"unmanned aerial vehicle" OR "autonomous vehicle" OR "drone swarm"'
     patendid: 'ta="unmanned aerial vehicle" or ta="drone"'
     gdelt: '(drones OR "autonomous vehicle")'
@@ -93,6 +108,8 @@ signaalid:
   kirjeldus: Kvantarvutus, kvantside ja kvantsensorid.
   moju_eestile: Pikaajaline mõju krüptograafiale ja arvutusmahukatele valdkondadele; lähiajal teadus- ja testtaristu.
   paringud:
+    ted: '"quantum" OR "kvant"'
+    sec: '"quantum computing"'
     openalex: '"quantum computing" OR "quantum sensing" OR "quantum communication"'
     patendid: 'ta="quantum computer" or ta="quantum sensor" or ta="quantum key distribution"'
     gdelt: '("quantum computing" OR "quantum computer")'
@@ -114,6 +131,8 @@ signaalid:
   kirjeldus: Küberkaitse, kvantkindel krüptograafia, digitaalne identiteet ja usaldusteenused.
   moju_eestile: Digiriigi alus ja Eesti tugev ekspordivaldkond.
   paringud:
+    ted: '"cybersecurity" OR "cyber security" OR "küberturve" OR "küberturbe"'
+    sec: '"zero trust"'
     openalex: '"cybersecurity" OR "post-quantum cryptography" OR "zero trust"'
     patendid: 'ta="cybersecurity" or ta="post-quantum" or ta="zero trust"'
     gdelt: '(cybersecurity OR ransomware)'
@@ -135,7 +154,10 @@ signaalid:
   kirjeldus: Kiibid, chiplet'id, integreeritud fotoonika ja muud elektroonikakomponendid.
   moju_eestile: Euroopa kiibimääruse mõjul tekkivad tarneahelad; Eesti elektroonikatööstus on pigem koostes.
   eurostat: toostus
+  hs: ['8541', '8542']
   paringud:
+    ted: '"semiconductor" OR "photonics" OR "pooljuht"'
+    sec: '"silicon photonics"'
     openalex: '"integrated photonics" OR "semiconductor manufacturing" OR "chiplet"'
     patendid: 'ta="photonic integrated circuit" or ta="chiplet"'
     gdelt: '(semiconductor OR "chip manufacturing")'
@@ -156,7 +178,10 @@ signaalid:
   taie: [digi1]
   kirjeldus: 6G, satelliitinternet ning side ja sensorite ühendamine.
   moju_eestile: Hajutatud tööstuse ja saarte ühenduvus; sensorandmed seire ja kaitse jaoks.
+  hs: ['851762']
   paringud:
+    ted: '"5G" OR "6G"'
+    sec: '"6G"'
     openalex: '"6G" OR "satellite internet" OR "integrated sensing and communication"'
     patendid: 'ta="6G" or ta="integrated sensing and communication"'
     gdelt: '("6G network" OR "satellite internet")'
@@ -176,7 +201,10 @@ signaalid:
   taie: []
   kirjeldus: Väikesatelliidid, satelliidikonstellatsioonid ja Maa seire andmed.
   moju_eestile: Satelliidiandmete teenused ja kosmose-alased idufirmad; kaitse ja seire.
+  hs: ['880260']
   paringud:
+    ted: '"satellite" OR "satelliit"'
+    sec: '"satellite constellation"'
     openalex: '"small satellite" OR "satellite constellation" OR "earth observation"'
     patendid: 'ta="satellite constellation" or ta="small satellite"'
     gdelt: '("satellite constellation" OR "space industry")'
@@ -197,6 +225,8 @@ signaalid:
   kirjeldus: Geenitoimetamine, sünteetiline bioloogia ja genoomiandmete kasutamine.
   moju_eestile: Geenivaramu andmed loovad eelise personaalmeditsiinis; rakendused toidus ja põllumajanduses.
   paringud:
+    ted: '"genome sequencing" OR "genotyping" OR "genoom"'
+    sec: '"gene editing"'
     openalex: '"synthetic biology" OR "CRISPR" OR "genome editing"'
     patendid: 'ta="CRISPR" or ta="synthetic biology" or ta="genome editing"'
     gdelt: '(CRISPR OR "gene editing")'
@@ -216,7 +246,10 @@ signaalid:
   taie: [rv_toit3, rv_toit2, rv_puit1, tervis1]
   kirjeldus: Mikroorganismide abil toodetud valgud, kemikaalid ja materjalid.
   moju_eestile: Väärindab toidu- ja puidutööstuse kõrvalvooge; Eestis on tegevaid ettevõtteid.
+  hs: ['3507']
   paringud:
+    ted: '"fermentation" OR "fermentatsioon" OR "bioreactor"'
+    sec: '"precision fermentation"'
     openalex: '"precision fermentation" OR "biomanufacturing"'
     patendid: 'ta="precision fermentation" or ta="biomanufacturing"'
     gdelt: '("precision fermentation" OR biomanufacturing)'
@@ -235,7 +268,10 @@ signaalid:
   taie: [tervis1, tervis2]
   kirjeldus: Geeni- ja rakuteraapiad, mRNA-ravimid ning täppisdiagnostika.
   moju_eestile: Tervisetehnoloogia ettevõtete kasv; geenivaramu ja e-tervise andmete kasutus.
+  hs: ['3002', '3822']
   paringud:
+    ted: '"gene therapy" OR "cell therapy" OR "precision medicine" OR "personaalmeditsiin"'
+    sec: '"gene therapy"'
     openalex: '"cell therapy" OR "gene therapy" OR "mRNA therapeutics" OR "precision medicine"'
     patendid: 'ta="gene therapy" or ta="cell therapy" or ta="precision medicine"'
     gdelt: '("gene therapy" OR "precision medicine")'
@@ -255,6 +291,8 @@ signaalid:
   kirjeldus: Aju-arvuti liidesed, neurostimulatsioon ja ajutegevuse mõõtmine.
   moju_eestile: Pikemas plaanis meditsiiniseadmed ja taastusravi; eetika ja andmekaitse küsimused.
   paringud:
+    ted: '"neurostimulation" OR "brain-computer"'
+    sec: '"brain-computer interface"'
     openalex: '"brain-computer interface" OR "neurotechnology"'
     patendid: 'ta="brain-computer interface" or ta="brain computer interface"'
     gdelt: '("brain-computer interface" OR neurotechnology)'
@@ -275,7 +313,10 @@ signaalid:
   kirjeldus: Võrgusalvestid, uue põlvkonna akukeemiad (naatriumioon, tahkis) ja pikaajaline salvestus.
   moju_eestile: Taastuvenergia tasakaalustamine ja varustuskindlus; võimalused akukomponentide tootmises.
   eurostat: taastuv_elekter
+  hs: ['850760']
   paringud:
+    ted: '"battery energy storage" OR "energiasalvesti" OR "akusalvesti"'
+    sec: '"energy storage"'
     openalex: '"energy storage" OR "sodium-ion battery" OR "solid-state battery"'
     patendid: 'ta="solid-state battery" or ta="sodium-ion battery" or ta="battery energy storage"'
     gdelt: '("battery storage" OR "energy storage")'
@@ -296,7 +337,10 @@ signaalid:
   kirjeldus: Tarbimise juhtimine, virtuaalsed elektrijaamad ja võrgu digitaliseerimine.
   moju_eestile: Sünkroniseeritud võrgus kasvab paindlikkuse väärtus; võimalus Eesti tarkvaraettevõtetele.
   eurostat: taastuv_elekter
+  hs: ['902830']
   paringud:
+    ted: '"smart grid" OR "smart meter" OR "nutiarvesti" OR "demand response"'
+    sec: '"virtual power plant"'
     openalex: '"smart grid" OR "demand response" OR "virtual power plant"'
     patendid: 'ta="smart grid" or ta="virtual power plant" or ta="demand response"'
     gdelt: '("smart grid" OR "grid flexibility")'
@@ -315,7 +359,10 @@ signaalid:
   taie: [energia1]
   kirjeldus: Roheline vesinik, elektrolüüserid ja vesinikust toodetud sünteetilised kütused.
   moju_eestile: Sõltub odavast taastuvelektrist; võimalik roll tööstuses, transpordis ja eksportkütustes.
+  hs: ['280410']
   paringud:
+    ted: '"hydrogen" OR "vesinik" OR "electrolyser" OR "electrolyzer"'
+    sec: '"green hydrogen"'
     openalex: '"green hydrogen" OR "electrolyzer" OR "e-fuels"'
     patendid: 'ta="electrolyzer" or ta="electrolyser" or ta="e-fuel"'
     gdelt: '("green hydrogen" OR "e-fuels")'
@@ -334,7 +381,10 @@ signaalid:
   taie: [energia1, rv_maapou6]
   kirjeldus: Väikesed moodulreaktorid, tuumasüntees ja süvageotermia.
   moju_eestile: Võimalik stabiilne süsinikuneutraalne elektriallikas; pikk ettevalmistus ja suur kulude ebakindlus.
+  hs: ['8401']
   paringud:
+    ted: '"nuclear" OR "tuumaenergia" OR "geothermal"'
+    sec: '"small modular reactor"'
     openalex: '"small modular reactor" OR "fusion energy" OR "deep geothermal"'
     patendid: 'ta="small modular reactor" or ta="fusion reactor"'
     gdelt: '("small modular reactor" OR "nuclear power")'
@@ -354,7 +404,10 @@ signaalid:
   taie: [rv_maapou4, rv_jaatmed1]
   kirjeldus: Kriitiliste toorainete kaevandamine, töötlemine, asendamine ja ringlussevõtt.
   moju_eestile: Haruldaste muldmetallide töötlemine ja magnetitootmine Ida-Virumaal; maavarade uuringud.
+  hs: ['2846', '280530', '850511']
   paringud:
+    ted: '"rare earth" OR "critical raw materials" OR "haruldaste muldmetallide"'
+    sec: '"rare earth"'
     openalex: '"critical raw materials" OR "critical minerals" OR "rare earth"'
     patendid: 'ta="rare earth magnet" or ta="rare earth recycling" or ta="lithium extraction"'
     gdelt: '("critical minerals" OR "rare earths")'
@@ -374,6 +427,8 @@ signaalid:
   kirjeldus: Nanomaterjalid, metamaterjalid, grafeen ja biopõhised materjalid.
   moju_eestile: Puidu- ja keemiatööstuse väärindamine; Eesti materjaliteaduse tugevused.
   paringud:
+    ted: '"nanomaterial" OR "graphene" OR "advanced materials"'
+    sec: '"graphene"'
     openalex: '"advanced materials" OR "metamaterial" OR "graphene" OR "nanomaterials"'
     patendid: 'ta="graphene" or ta="metamaterial" or ta="nanomaterial"'
     gdelt: '("advanced materials" OR graphene)'
@@ -394,6 +449,8 @@ signaalid:
   kirjeldus: Süsinikdioksiidi püüdmine tööstusest ja õhust, selle ladustamine ja kasutamine.
   moju_eestile: Põlevkivi- ja tsemenditööstuse heite vähendamine; sõltub süsinikuhinnast.
   paringud:
+    ted: '"carbon capture" OR "CO2 capture" OR "süsinikuhõive"'
+    sec: '"carbon capture"'
     openalex: '"carbon capture" OR "direct air capture" OR "CCUS"'
     patendid: 'ta="carbon capture" or ta="direct air capture"'
     gdelt: '("carbon capture" OR "direct air capture")'
@@ -414,7 +471,10 @@ signaalid:
   kirjeldus: 3D-printimine tööstuses ning tootmisprotsesside virtuaalsed mudelid.
   moju_eestile: Väikeseeriate ja varuosade kohalik tootmine; efektiivsuse kasv tööstuses.
   eurostat: tootlikkus
+  hs: ['8485']
   paringud:
+    ted: '"3D printing" OR "additive manufacturing" OR "digital twin" OR "3D-print"'
+    sec: '"additive manufacturing"'
     openalex: '"additive manufacturing" OR "3D printing" OR "digital twin"'
     patendid: 'ta="additive manufacturing" or ta="digital twin"'
     gdelt: '("3D printing" OR "digital twin")'
