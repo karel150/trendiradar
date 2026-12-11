@@ -1,10 +1,6 @@
-import requests
+import requests,time
 S=requests.Session(); S.headers["User-Agent"]="MKM-trendiradar/1.0"
 P=' AND publication-date>=20250101 AND publication-date<=20251231'
-qs=['FT~("artificial intelligence")','FT~("artificial intelligence" OR "machine learning")','FT~("artificial intelligence" OR "tehisintellekt" OR "machine learning")',
-    'FT~"artificial intelligence"','FT~(artificial intelligence)','FT~("drone" OR "unmanned aerial")','FT~("drone" OR "droon" OR "unmanned aerial" OR "mehitamata")','FT~("drone")','FT~("droon")']
-for q in qs:
-    for extra in [{}, {"scope":"ALL"}]:
-        b={"query":q+P,"fields":["publication-number"],"limit":1,"page":1,**extra}
-        r=S.post("https://api.ted.europa.eu/v3/notices/search",json=b,timeout=60)
-        print(q, extra, r.status_code, r.json().get("totalNoticeCount") if r.ok else r.text[:200])
+for q in ['(FT~("drone") OR FT~("droon") OR FT~("unmanned aerial") OR FT~("mehitamata"))','(FT~("artificial intelligence") OR FT~("tehisintellekt") OR FT~("machine learning"))','(FT~("drone") OR FT~("droon") OR FT~("unmanned aerial") OR FT~("mehitamata")) AND buyer-country=EST']:
+    r=S.post("https://api.ted.europa.eu/v3/notices/search",json={"query":q+P,"fields":["publication-number"],"limit":1,"page":1},timeout=60)
+    print(q, r.status_code, r.json().get("totalNoticeCount") if r.ok else r.text[:200]); time.sleep(2)
