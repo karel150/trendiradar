@@ -1,0 +1,125 @@
+{
+ "kuupaev": "2026-12-14",
+ "signaalid": {
+  "T01": {
+   "hoog": 80,
+   "turuhoog": 79,
+   "horisont": 0,
+   "moju": 3
+  },
+  "T02": {
+   "hoog": 58,
+   "turuhoog": 51,
+   "horisont": 1,
+   "moju": 3
+  },
+  "T03": {
+   "hoog": 42,
+   "turuhoog": 42,
+   "horisont": 0,
+   "moju": 3
+  },
+  "T04": {
+   "hoog": 64,
+   "turuhoog": 73,
+   "horisont": 2,
+   "moju": 2
+  },
+  "T05": {
+   "hoog": 71,
+   "turuhoog": 79,
+   "horisont": 0,
+   "moju": 3
+  },
+  "T06": {
+   "hoog": 55,
+   "turuhoog": 47,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T07": {
+   "hoog": 66,
+   "turuhoog": 46,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T08": {
+   "hoog": 43,
+   "turuhoog": 46,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T09": {
+   "hoog": 44,
+   "turuhoog": 45,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T10": {
+   "hoog": 59,
+   "turuhoog": 41,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T11": {
+   "hoog": 35,
+   "turuhoog": 42,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T12": {
+   "hoog": 44,
+   "turuhoog": 58,
+   "horisont": 2,
+   "moju": 1
+  },
+  "T13": {
+   "hoog": 50,
+   "turuhoog": 59,
+   "horisont": 0,
+   "moju": 3
+  },
+  "T14": {
+   "hoog": 34,
+   "turuhoog": 67,
+   "horisont": 0,
+   "moju": 3
+  },
+  "T15": {
+   "hoog": 57,
+   "turuhoog": 48,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T16": {
+   "hoog": 48,
+   "turuhoog": 64,
+   "horisont": 2,
+   "moju": 3
+  },
+  "T17": {
+   "hoog": 35,
+   "turuhoog": 47,
+   "horisont": 0,
+   "moju": 2
+  },
+  "T18": {
+   "hoog": 41,
+   "turuhoog": 34,
+   "horisont": 1,
+   "moju": 2
+  },
+  "T19": {
+   "hoog": 51,
+   "turuhoog": 58,
+   "horisont": 2,
+   "moju": 2
+  },
+  "T20": {
+   "hoog": 47,
+   "turuhoog": 45,
+   "horisont": 0,
+   "moju": 2
+  }
+ }
+}
