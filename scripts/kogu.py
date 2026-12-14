@@ -889,11 +889,20 @@ def main():
 
     # GDELT eraldi ja ajaeelarvega: GitHubi jagatud IP-aadressid saavad GDELT-ilt sageli vastuse 429.
     # Mis eelarvesse ei mahu, kasutab eelmist seisu ja jõuab järgmisel käivitusel uuesti järjekorda.
+    # Viimase katse kuupäev (ka ebaõnnestunud) signaali kohta: muidu proovitakse igal käivitusel samu
+    # andmeteta signaale, need saavad 429 ja ülejäänud ei jõua kunagi järjekorda.
+    gdelt_proovitud = {k: v for k, v in (eelmine.get("gdelt_proovitud") or {}).items() if k in {s["id"] for s in sig}}
     if not a.naidis:
         eelarve = float(os.environ.get("GDELT_EELARVE_MIN", "18")) * 60
         gd0 = time.time()
-        # alusta signaalidest, mille GDELT-i andmed on kõige vanemad
-        jarjekord = sorted(zip(tulemus, sig), key=lambda ts: ((eel_sig.get(ts[1]["id"]) or {}).get("allikad", {}).get("gdelt") or {}).get("seisuga") or "")
+
+        def gdelt_jrk(ts):
+            sid = ts[1]["id"]
+            seis = ((eel_sig.get(sid) or {}).get("allikad", {}).get("gdelt") or {}).get("seisuga") or ""
+            return max(seis, gdelt_proovitud.get(sid) or "")
+
+        # alusta signaalidest, mida GDELT-ist on kõige kauem proovitud (andmete seis või viimane katse)
+        jarjekord = sorted(zip(tulemus, sig), key=gdelt_jrk)
         for t, s in jarjekord:
             q = (s.get("paringud") or {}).get("gdelt")
             if not q:
@@ -904,6 +913,7 @@ def main():
                     t["allikad"]["gdelt"] = {**eel, "vananenud": True}
                     staatus["gdelt"]["vana"] += 1
                 continue
+            gdelt_proovitud[s["id"]] = TANA.isoformat()
             try:
                 t1 = time.time()
                 rida, k, g = gdelt_ajarida(q)
@@ -971,6 +981,7 @@ def main():
         "sektorid": SEKTORID, "horisondid": HORISONDID, "kaalud": kaalud,
         "eelmine_ylevaade": (snap or {}).get("kuupaev"),
         "allikad_staatus": staatus,
+        "gdelt_proovitud": gdelt_proovitud,
         "signaalid": tulemus,
         "raportid": [{**k, "signaalid": [t["id"] for t in tulemus if any(r["url"] == k["url"] for r in t["raportid"])]}
                      for k in kirjed[:80]],
