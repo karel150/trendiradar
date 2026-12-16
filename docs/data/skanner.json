@@ -1,0 +1,391 @@
+{
+ "uuendatud": "2026-12-16T13:34:41+00:00",
+ "lavi": 7,
+ "taksonoomiad": {
+  "steepv": [
+   "Sotsiaalne",
+   "Tehnoloogiline",
+   "Majanduslik",
+   "Keskkond",
+   "Poliitiline",
+   "Väärtused"
+  ],
+  "tehnoloogiad": [
+   {
+    "id": "T01",
+    "nimi": "Tehisintellekti mudelid ja TI-põhised lahendused",
+    "kirjeldus": "Alusmudelid, keelemudelid ja nende peale ehitatud TI-põhised tooted ning tööprotsessid."
+   },
+   {
+    "id": "T02",
+    "nimi": "Robootika ja kehastatud tehisintellekt",
+    "kirjeldus": "Robotid, mis õpivad ja tegutsevad füüsilises keskkonnas, sh humanoidrobotid ja koostöörobotid."
+   },
+   {
+    "id": "T03",
+    "nimi": "Autonoomsed süsteemid ja droonid",
+    "kirjeldus": "Droonid, isejuhtivad sõidukid ja autonoomsed süsteemid nii tsiviil- kui ka kaitsekasutuses."
+   },
+   {
+    "id": "T04",
+    "nimi": "Kvanttehnoloogiad",
+    "kirjeldus": "Kvantarvutus, kvantside ja kvantsensorid."
+   },
+   {
+    "id": "T05",
+    "nimi": "Küberturve, krüptograafia ja digitaalne usaldus",
+    "kirjeldus": "Küberkaitse, kvantkindel krüptograafia, digitaalne identiteet ja usaldusteenused."
+   },
+   {
+    "id": "T06",
+    "nimi": "Pooljuhid, fotoonika ja elektroonikakomponendid",
+    "kirjeldus": "Kiibid, chiplet'id, integreeritud fotoonika ja muud elektroonikakomponendid."
+   },
+   {
+    "id": "T07",
+    "nimi": "Täiustatud side- ja sensortehnoloogiad",
+    "kirjeldus": "6G, satelliitinternet ning side ja sensorite ühendamine."
+   },
+   {
+    "id": "T08",
+    "nimi": "Kosmosetehnoloogia",
+    "kirjeldus": "Väikesatelliidid, satelliidikonstellatsioonid ja Maa seire andmed."
+   },
+   {
+    "id": "T09",
+    "nimi": "Sünteetiline bioloogia, geenitehnoloogia ja genoomika",
+    "kirjeldus": "Geenitoimetamine, sünteetiline bioloogia ja genoomiandmete kasutamine."
+   },
+   {
+    "id": "T10",
+    "nimi": "Biotootmine ja täppisfermentatsioon",
+    "kirjeldus": "Mikroorganismide abil toodetud valgud, kemikaalid ja materjalid."
+   },
+   {
+    "id": "T11",
+    "nimi": "Uue põlvkonna ravimid ja täppismeditsiin",
+    "kirjeldus": "Geeni- ja rakuteraapiad, mRNA-ravimid ning täppisdiagnostika."
+   },
+   {
+    "id": "T12",
+    "nimi": "Neurotehnoloogia",
+    "kirjeldus": "Aju-arvuti liidesed, neurostimulatsioon ja ajutegevuse mõõtmine."
+   },
+   {
+    "id": "T13",
+    "nimi": "Energiasalvestus ja akud",
+    "kirjeldus": "Võrgusalvestid, uue põlvkonna akukeemiad (naatriumioon, tahkis) ja pikaajaline salvestus."
+   },
+   {
+    "id": "T14",
+    "nimi": "Nutivõrgud ja energiasüsteemi paindlikkus",
+    "kirjeldus": "Tarbimise juhtimine, virtuaalsed elektrijaamad ja võrgu digitaliseerimine."
+   },
+   {
+    "id": "T15",
+    "nimi": "Vesinik ja sünteetilised kütused",
+    "kirjeldus": "Roheline vesinik, elektrolüüserid ja vesinikust toodetud sünteetilised kütused."
+   },
+   {
+    "id": "T16",
+    "nimi": "Tuumaenergia ja uue põlvkonna energiatootmine",
+    "kirjeldus": "Väikesed moodulreaktorid, tuumasüntees ja süvageotermia."
+   },
+   {
+    "id": "T17",
+    "nimi": "Kriitilised toorained",
+    "kirjeldus": "Kriitiliste toorainete kaevandamine, töötlemine, asendamine ja ringlussevõtt."
+   },
+   {
+    "id": "T18",
+    "nimi": "Uudsed materjalid ja nanotehnoloogia",
+    "kirjeldus": "Nanomaterjalid, metamaterjalid, grafeen ja biopõhised materjalid."
+   },
+   {
+    "id": "T19",
+    "nimi": "Süsinikuhõive ja saasteainete kõrvaldamine",
+    "kirjeldus": "Süsinikdioksiidi püüdmine tööstusest ja õhust, selle ladustamine ja kasutamine."
+   },
+   {
+    "id": "T20",
+    "nimi": "Kihtlisandustootmine ja digitaalsed kaksikud",
+    "kirjeldus": "3D-printimine tööstuses ning tootmisprotsesside virtuaalsed mudelid."
+   }
+  ],
+  "kriitilised_valdkonnad": [
+   "Täiustatud pooljuhid",
+   "Tehisintellekt",
+   "Kvanttehnoloogiad",
+   "Biotehnoloogiad",
+   "Täiustatud side, navigatsioon ja digitehnoloogiad",
+   "Täiustatud sensortehnoloogiad",
+   "Kosmose- ja jõuseadmete tehnoloogiad",
+   "Energiatehnoloogiad",
+   "Robootika ja autonoomsed süsteemid",
+   "Täiustatud materjalid, tootmine ja ringlussevõtt"
+  ],
+  "radarisignaalid": [
+   {
+    "id": "t1",
+    "nimi": "Generatiivne tehisintellekt teenustes"
+   },
+   {
+    "id": "t2",
+    "nimi": "Tehisintellekti agendid tugitegevustes"
+   },
+   {
+    "id": "t3",
+    "nimi": "Humanoidrobotid tootmises"
+   },
+   {
+    "id": "t4",
+    "nimi": "Kvantarvutus ja krüptograafia"
+   },
+   {
+    "id": "t5",
+    "nimi": "Tööstuse digitaalsed kaksikud"
+   },
+   {
+    "id": "t6",
+    "nimi": "Väikesed moodulreaktorid"
+   },
+   {
+    "id": "w1",
+    "nimi": "Pikaajaline elektrikatkestus Baltikumis"
+   },
+   {
+    "id": "w2",
+    "nimi": "Läbimurre tuumasünteesis"
+   },
+   {
+    "id": "m1",
+    "nimi": "Euroopa kaitsetööstuse kasv"
+   },
+   {
+    "id": "m2",
+    "nimi": "Tarneahelate lähistamine"
+   },
+   {
+    "id": "m3",
+    "nimi": "Tööjõupuudus ja vananev tööjõud"
+   },
+   {
+    "id": "m4",
+    "nimi": "Kriitiliste toorainete hinnakõikumised"
+   },
+   {
+    "id": "m5",
+    "nimi": "Teenuste eksport kaugtööna"
+   },
+   {
+    "id": "w3",
+    "nimi": "Ülemaailmne tarneahela šokk"
+   },
+   {
+    "id": "k1",
+    "nimi": "CBAM süsiniku piirimeede"
+   },
+   {
+    "id": "k2",
+    "nimi": "Avamere tuuleenergia Läänemerel"
+   },
+   {
+    "id": "k3",
+    "nimi": "Kliimamuutuse mõju metsandusele"
+   },
+   {
+    "id": "k4",
+    "nimi": "Digitaalne tootepass"
+   },
+   {
+    "id": "s1",
+    "nimi": "Kaugtöö ja regionaalne hajumine"
+   },
+   {
+    "id": "s2",
+    "nimi": "Globaalne talendikonkurents"
+   },
+   {
+    "id": "s3",
+    "nimi": "Mikrokvalifikatsioonid ja elukestev õpe"
+   },
+   {
+    "id": "s4",
+    "nimi": "Rahvastiku vananemine"
+   },
+   {
+    "id": "p1",
+    "nimi": "ELi tehisintellekti määruse rakendamine"
+   },
+   {
+    "id": "p2",
+    "nimi": "Geopoliitiline killustumine"
+   },
+   {
+    "id": "p3",
+    "nimi": "Hübriidrünnakud merealusele taristule"
+   },
+   {
+    "id": "p4",
+    "nimi": "Ühine Euroopa kaitse- ja tööstusrahastus"
+   },
+   {
+    "id": "v1",
+    "nimi": "Digitaalne suveräänsus"
+   },
+   {
+    "id": "v2",
+    "nimi": "Usalduse langus institutsioonide vastu"
+   },
+   {
+    "id": "v3",
+    "nimi": "Jätkusuutlikkuse ootus ja hinnatundlikkus"
+   },
+   {
+    "id": "v4",
+    "nimi": "Neljapäevane töönädal"
+   }
+  ]
+ },
+ "viimane_kaivitus": {
+  "hinnatud": 5,
+  "signaale": 2,
+  "vigu": 0,
+  "kasutus": {
+   "sisend": 5273,
+   "valjund": 4313,
+   "vahemalust": 8342,
+   "paringuid": 7
+  }
+ },
+ "vood_staatus": {
+  "ScienceDaily – tehnoloogia": {
+   "ok": true,
+   "uusi": 12
+  },
+  "ScienceDaily – teadus": {
+   "ok": true,
+   "uusi": 8
+  },
+  "Phys.org – tehnoloogia": {
+   "ok": true,
+   "uusi": 10
+  },
+  "TechXplore": {
+   "ok": true,
+   "uusi": 10
+  },
+  "Nature": {
+   "ok": true,
+   "uusi": 8
+  },
+  "MIT News – teadus": {
+   "ok": true,
+   "uusi": 8
+  },
+  "MIT Technology Review": {
+   "ok": true,
+   "uusi": 5
+  },
+  "IEEE Spectrum": {
+   "ok": true,
+   "uusi": 8
+  },
+  "Innovation News Network": {
+   "ok": true,
+   "uusi": 5
+  },
+  "Sifted (Euroopa idufirmad)": {
+   "ok": true,
+   "uusi": 5
+  },
+  "ERR Novaator": {
+   "ok": true,
+   "uusi": 8
+  },
+  "Riigikogu Arenguseire Keskus": {
+   "ok": true,
+   "uusi": 3
+  }
+ },
+ "signaalid": [
+  {
+   "id": "5ce6b624df29",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "allika_pealkiri": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-16",
+   "staatus": "ootel",
+   "issue": 1,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Romani teleskoobi koronagraaf on demonstreerinud enam kui 99,9999% tähevalguse blokeerimist, mis on selge tehnoloogiline läbimurre optikas ja kosmoseinstrumentides ning loob aluse Maa-sarnaste eksoplaneetide otsepildistamiseks. Otsene mõju Eesti majandusele on piiratud, kuid kosmosetehnoloogia ja täppisoptika arengu jälgimiseks on see oluline signaal.",
+   "pealkiri": "Romani kosmoseteleskoobi koronograaf summutab tähevalgust üle 99,9999% abil – esimene reguleeritav koronograaf kosmoses",
+   "alapealkiri": "Deformeeruvate peeglitega optika avab tee vanade ja külmade eksoplaneetide otsepildistamisele",
+   "kokkuvote": "NASA Nancy Grace Romani kosmoseteleskoobi koronograaf summutas tähe Beta Carinae valgust üle 99,9999%. Tegu on esimese kosmoses kasutatava reguleeritava koronograafiga, mille deformeeruvaid peegleid juhitakse umbes 10 pikomeetri täpsusega. See on tehnoloogiademonstratsioon, mis valmistab ette Maa-sarnaste planeetide otsepildistamist tulevaste missioonidega, näiteks kavandatava Habitable Worlds Observatoryga.",
+   "kirjeldus": {
+    "ylevaade": "NASA Romani kosmoseteleskoop, mis saadeti orbiidile 30. augustil, näitas oma koronograafiinstrumendiga (Coronagraph Instrument), et suudab lähedase tähe Beta Carinae valgust summutada üle 99,9999%. Tähed võivad olla neid tiirlevatest planeetidest sadu miljoneid kordi heledamad. Seetõttu on peaaegu kõik teadaolevad eksoplaneedid avastatud kaudsete meetoditega.",
+    "uudsus": "Roman kannab esimest kosmosesse viidud reguleeritavat koronograafi. Tuhandete täituritega deformeeruvate peeglite pinda juhitakse umbes 10 pikomeetri täpsusega, mis on kümnendik vesinikuaatomi läbimõõdust. Valgust summutatakse iteratiivselt meetodil „pimeda augu kaevamine“ (digging the dark hole): tehakse kümneid tunnipikkusi tsükleid. Korrektsioonid arvutatakse Maal, sest pardaarvutite võimsus selleks ei piisa; arvutus võtab umbes minuti.",
+    "rakendused": "Teleskoop alustab täismahus teadustööd hiljemalt 1. jaanuaril 2027. Esmalt on eesmärk otse pildistada Päikese-sarnaste tähtede ümber Jupiteri-kaugusel tiirlevaid Jupiteri-suuruseid, kuni mõne miljardi aasta vanuseid planeete ning tähtede ümber paiknevaid tolmu- ja gaasikettaid. Laia vaateväljaga instrument (Wide Field Instrument) teeb samal ajal süvavälja vaatlusi naaberpiirkonnas.",
+    "voimalused": "Tehnoloogia loob aluse tulevastele lipulaevmissioonidele, mille eesmärk on leida eluks sobivas vööndis Maa-sarnaseid planeete ja elu märke. Projektis osalevad ka ESA (Euroopa Kosmoseagentuur), CNES ja Max Plancki Astronoomia Instituut. See näitab, et Euroopal on võimalus panustada. Eesti jaoks võib seos avalduda ESA koostöö ning täppisoptika ja andmetöötluse teadusvõimekuse kaudu; allikas Eestit otseselt ei maini.",
+    "valjakutsed": "Koronograaf on tehnoloogiademonstratsioon. Ametliku edukuse kriteeriumina peab see tuvastama objekte, mis on oma tähest 10 miljonit korda nõrgemad, ning signaali, mis on mürast vähemalt viis korda tugevam. Beta Carinael teadaolevaid planeete ei ole, seega teaduslik tulemus planeetide puhul on veel tõestamata. Maa-sarnaste planeetide pildistamiseks on vaja veelgi tundlikumat tehnoloogiat."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T08"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kosmose- ja jõuseadmete tehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "7",
+   "kategooriate_pohjendus": "T08 ja „Kosmose- ja jõuseadmete tehnoloogiad“ on valitud, sest tegu on kosmoseteleskoobi instrumendiga, mis on orbiidil ja käivitatud 30. augustil. „Täiustatud sensortehnoloogiad“ on valitud, sest tekstis kirjeldatakse deformeeruvaid peegleid, mida juhitakse umbes 10 pikomeetri täpsusega, ning detektori valguse summutamist. TRL on 7, sest süsteemi prototüüpi demonstreeritakse kosmoses tehnoloogiademonstratsioonina. Radari olemasolevatest signaalidest ükski ei puuduta uudist otseselt. Mõju on hinnatud madalaks, sest rakendus on peamiselt teaduslik ja otsene majanduslik mõju Eestile on piiratud.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "839693541fc5",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+   "allika_pealkiri": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-16",
+   "staatus": "ootel",
+   "issue": 2,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Transistor, mis töötab 600 °C juures, on teaduslik läbimurre ekstreemtemperatuuri elektroonikas ja võib avada uusi rakendusi näiteks kosmoses, energeetikas ja tööstuses. Tekst on siiski lühike ning valmidustase ja materjal jäävad täpsustamata.",
+   "pealkiri": "Ränikarbiidist põhjavärava-transistor töötab 600 °C juures",
+   "alapealkiri": "Kyoto ülikooli teadlased näitasid, et tööstuses levinud tootmisvõtetega valmistatud SiC väljatransistor (JFET) töötab äärmuslikul temperatuuril ja selle lekkevool on teoreetilise miinimumi lähedal",
+   "kokkuvote": "Kyoto ülikooli teadlased töötasid välja ränikarbiidist (SiC) siirde-väljatransistori (JFET), mis töötab kuni 600 °C juures. Põhjavärava (bottom-gate) ülesehitus ja süvendipõhine elektriline isolatsioon parandavad lävipinge juhitavust ning vähendavad lekkevoolu. Tulemus avab tee kõrgtemperatuurseteni integraallülitusteni, kuid keerukamad lülitused, plaaditasandi tootmine ja kuumakindel korpus on alles ees.",
+   "kirjeldus": {
+    "ylevaade": "Ränikarbiidi (SiC) on üle 20 aasta peetud paljulubavaks materjaliks elektroonikale, mis peab töötama äärmuslikes tingimustes. Praktilisi seadmeid pole seni siiski valminud. Kyoto ülikooli meeskond (Kaneko, Shibata, Kimoto) avaldas ajakirjas APL Electronic Devices tulemuse, mille järgi ioonimplanteerimisel põhinev SiC põhjavärava-JFET (junction field-effect transistor) töötab üle 600 °C juures.",
+    "uudsus": "Varasematel lahendustel oli pealmine värav (top-gate) ja pooleldi isoleeriv SiC-alus. Sellise ülesehituse tõttu oli transistori tööd raske juhtida ning kõrgel temperatuuril lekkis liiga palju voolu. Uues lahenduses kasutatakse põhjaväravat, mis võimaldab lävipinget täpsemalt juhtida, ning süvendipõhist isolatsiooni (well-based isolation), mis vähendab lekkevoolu. Lekkevool lähenes SiC füüsikaliste omaduste põhjal arvutatud teoreetilisele miinimumile. Uut tootmisprotsessi ei loodud, vaid kasutati tööstuses juba levinud võtteid. Seade töötas esimesel katsel.",
+    "rakendused": "Tehnoloogia sobib madala energiatarbega komplementaarsetele integraallülitustele, mis peavad töötama tavaliste ränikiipide jaoks liiga kuumas keskkonnas. Konkreetseid kasutusvaldkondi allikas ei nimeta.",
+    "voimalused": "Kuna lahendus tugineb olemasolevatele tööstuslikele tootmisvõtetele, võib see jõuda tootmiseni kiiremini kui täiesti uued protsessid. Eesti pooljuhi- ja elektroonikavaldkonna teadusrühmadele ning ettevõtetele on see võimalus jälgida laia keelutsooniga pooljuhtide arengut ja osaleda Euroopa koostööprojektides, näiteks kõrgtemperatuursete andurite ja juhtelektroonika arendamisel.",
+    "valjakutsed": "Praegu on tegemist üksiktransistori demonstratsiooniga. Teadlaste järgmised sammud on keerukamate lülituste arendamine, tootmise laiendamine plaaditasandile (wafer level) ning terve seadme korpuse kuumakindluse tagamine. Seadme pikaajalist töökindlust äärmuslikel temperatuuridel pole veel näidatud."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“ on valitud, sest tekst kirjeldab ränikarbiidist transistori ja selle põhjal ehitatavaid integraallülitusi („reliable integrated circuits capable of operating at extreme temperatures“). STEEPV-sektoriks on Tehnoloogiline, sest tegemist on laboris saavutatud seadme arhitektuuri läbimurdega. TRL 3 tähendab, et kontseptsioon on katseliselt tõendatud üksiktransistori tasemel, kuid lülitused, plaaditasandi tootmine ja korpus on veel arendamata. Radari olemasolevaid signaale tekst otseselt ei puuduta.",
+   "uudsus": 4,
+   "moju": 3
+  }
+ ],
+ "nahtud": {
+  "bcdb4f8c6ec8": "2026-12-16",
+  "5ce6b624df29": "2026-12-16",
+  "839693541fc5": "2026-12-16",
+  "4cd2acf01a12": "2026-12-16",
+  "7e00d8fcc9ee": "2026-12-16"
+ }
+}
