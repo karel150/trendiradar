@@ -1,0 +1,63 @@
+# Signaaliskanner (horizon scanning): uute nõrkade signaalide otsimine uudistest ja teadusvoogudest.
+# Töövoog: RSS -> tehisaru olulisuse hinne (1–10) -> kirjeldus ja kategooriad -> GitHub Issue analüütiku
+# ülevaatuseks -> kinnitatud signaalid vaates docs/skanner.html.
+# Põhineb JRC EU Policy Labi "AI-enhanced horizon scanning for RDI" töövool (2026).
+# ---------------------------------------------------------------
+
+# Claude'i mudelid. Hinne tehakse iga uudise kohta, kirjeldus ainult läve ületanutele.
+# Odavam variant olulisuse hindeks: claude-haiku-5-5 (kontrolli enne, kas hinded jäävad samaks).
+mudel_hinne: claude-opus-5-5
+mudel_kirjeldus: claude-opus-5-5
+effort_hinne: low
+effort_kirjeldus: medium
+
+lavi: 7                 # olulisuse hinne (1–10), millest alates luuakse kirjeldus ja ülevaatuse Issue
+max_hinnata: 80         # kõige rohkem uudiseid ühe käivituse kohta (kulu piir)
+max_signaale: 15        # kõige rohkem uusi signaale (Issue'sid) ühe käivituse kohta
+nahtud_paevi: 120       # kui kaua meeles pidada juba hinnatud uudiseid
+
+# Uudiste- ja teadusvood. max = mitu uusimat kirjet voost ühe käivituse kohta.
+vood:
+  - {nimi: ScienceDaily – tehnoloogia, url: 'https://www.sciencedaily.com/rss/top/technology.xml', max: 12}
+  - {nimi: ScienceDaily – teadus, url: 'https://www.sciencedaily.com/rss/top/science.xml', max: 8}
+  - {nimi: Phys.org – tehnoloogia, url: 'https://phys.org/rss-feed/technology-news/', max: 10}
+  - {nimi: TechXplore, url: 'https://techxplore.com/rss-feed/', max: 10}
+  - {nimi: Nature, url: 'https://www.nature.com/nature.rss', max: 8}
+  - {nimi: MIT News – teadus, url: 'https://news.mit.edu/rss/research', max: 8}
+  - {nimi: MIT Technology Review, url: 'https://www.technologyreview.com/feed/', max: 5}
+  - {nimi: IEEE Spectrum, url: 'https://spectrum.ieee.org/feeds/feed.rss', max: 8}
+  - {nimi: Innovation News Network, url: 'https://www.innovationnewsnetwork.com/feed/', max: 5}
+  - {nimi: Sifted (Euroopa idufirmad), url: 'https://sifted.eu/feed', max: 5}
+  - {nimi: ERR Novaator, url: 'https://novaator.err.ee/rss', max: 8}
+  - {nimi: Riigikogu Arenguseire Keskus, url: 'https://arenguseire.ee/feed/', max: 3}
+
+# ELi 10 kriitilist tehnoloogiavaldkonda (Komisjoni soovitus 2023)
+kriitilised_valdkonnad:
+  - Täiustatud pooljuhid
+  - Tehisintellekt
+  - Kvanttehnoloogiad
+  - Biotehnoloogiad
+  - Täiustatud side, navigatsioon ja digitehnoloogiad
+  - Täiustatud sensortehnoloogiad
+  - Kosmose- ja jõuseadmete tehnoloogiad
+  - Energiatehnoloogiad
+  - Robootika ja autonoomsed süsteemid
+  - Täiustatud materjalid, tootmine ja ringlussevõtt
+
+# Olulisuse hinde kriteeriumid (JRC töövoo samm 1.3)
+hinde_kriteeriumid:
+  oluline:
+    - uudne või murranguline tehnoloogiline areng
+    - teaduslik läbimurre
+    - poliitika- või regulatsioonimuutus, mis mõjutab tehnoloogia arengut
+    - uus tööstuslik või tootmisvõimekus
+    - innovatsioon mis tahes valmidustasemel, varajasest teadusest turuvalmiduseni
+    - tuntud tehnoloogiate uus kombinatsioon või olemasoleva tehnoloogia rakendus uues valdkonnas
+    - võimalik strateegiline, ühiskondlik või süsteemne mõju, eriti Eesti majandusele
+  ebaoluline:
+    - puhtalt äriuudised (tootelansseeringud, rahastusvoorud, turunduskampaaniad)
+    - laialt levinud tehnoloogiad (tavalised TI-tööriistad, asjade internet, elektriautod, tavalised taastuvenergia projektid)
+    - tõenditeta spekulatsioon ja kauge tuleviku visioonid
+    - organisatsiooni- ja elustiiliuudised (ametisse nimetamised, turuprognoosid, tarbijakäitumine)
+    - tarbeelektroonika (nutitelefonid, sülearvutid, kantavad seadmed)
+    - meedia-, meelelahutus- ja sotsiaalmeediaplatvormide uuendused
