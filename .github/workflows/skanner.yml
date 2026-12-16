@@ -1,0 +1,59 @@
+name: Signaaliskanner
+
+# Iga päev: uued uudised -> Claude'i hinne ja kirjeldus -> ülevaatuse Issue'd (silt "skanner").
+# Skanneri Issue sulgemisel uuendatakse ainult staatust (kinnitatud / tagasi), tehisaru ei kasutata.
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'Kõige rohkem hinnatavaid uudiseid (tühi = config/skanner.yaml)'
+        required: false
+        default: ''
+  issues:
+    types: [closed, reopened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: trendiradar-andmed
+  cancel-in-progress: false
+
+jobs:
+  skanner:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'skanner')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Skanni
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          MAX: ${{ github.event.inputs.max }}
+        run: |
+          if [ "${{ github.event_name }}" = "issues" ]; then
+            python scripts/skanner.py --ainult-sync
+          elif [ -n "$MAX" ]; then
+            [[ "$MAX" =~ ^[0-9]+$ ]] || { echo "max peab olema arv"; exit 1; }
+            python scripts/skanner.py --max "$MAX"
+          else
+            python scripts/skanner.py
+          fi
+      - name: Salvesta andmed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/skanner.json
+          if git diff --cached --quiet; then echo "Muudatusi pole"; exit 0; fi
+          git commit -m "Skanner uuendatud $(date -u +%F)"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
