@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MKM signaaliskanner</title>
+<meta name="description" content="Majandus- ja Kommunikatsiooniministeeriumi signaaliskanner: tehisaru abil leitud ja analüütiku kinnitatud uued tehnoloogiasignaalid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light dark;--bg:#f4f6fa;--kaart:#fff;--tekst:#1a2238;--hall:#5b6782;--joon:#dde2ec;--aktsent:#1d5fd1;--silt:#eef2f9;--ootel:#b26b00}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1422;--kaart:#151e30;--tekst:#e6ebf5;--hall:#9aa6c0;--joon:#26314a;--aktsent:#6ea2ff;--silt:#1e2a42;--ootel:#f0a43a}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;background:var(--bg);color:var(--tekst);line-height:1.45}
+  main{max-width:1280px;margin:0 auto;padding:clamp(16px,3vw,40px) max(3vw,14px)}
+  nav a{display:inline-block;margin:0 6px 14px 0;padding:6px 14px;border-radius:999px;background:var(--kaart);border:1px solid var(--joon);color:var(--tekst);text-decoration:none;font-weight:600;font-size:15px}
+  nav a.aktiivne{background:var(--tekst);color:var(--bg);border-color:var(--tekst)}
+  h1{font-size:clamp(28px,4vw,42px);margin:4px 0 8px;font-weight:800}
+  .juhend{color:var(--hall);max-width:820px;margin:0 0 18px}
+  .numbrid{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .numbrid div{background:var(--kaart);border:1px solid var(--joon);border-radius:10px;padding:10px 16px;min-width:130px}
+  .numbrid b{display:block;font-size:26px}
+  .numbrid span{color:var(--hall);font-size:14px}
+  .paigutus{display:grid;grid-template-columns:270px 1fr;gap:20px;align-items:start}
+  @media (max-width:860px){.paigutus{grid-template-columns:1fr}}
+  aside{background:var(--kaart);border:1px solid var(--joon);border-radius:12px;padding:16px;position:sticky;top:12px}
+  aside label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+  aside select,aside input[type=search]{width:100%;padding:7px 8px;border-radius:7px;border:1px solid var(--joon);background:var(--bg);color:var(--tekst);font:inherit}
+  aside .kast{font-weight:400;display:flex;gap:6px;align-items:center}
+  aside .loend{color:var(--hall);font-size:14px;margin-top:14px}
+  .kaart{background:var(--kaart);border:1px solid var(--joon);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+  .kaart h2{font-size:20px;margin:0 0 2px}
+  .kaart .ala{color:var(--hall);margin:0 0 8px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+  .silt{background:var(--silt);border-radius:6px;padding:2px 8px;font-size:13px}
+  .silt.ootel{color:var(--ootel);font-weight:700}
+  .hinne{font-weight:700}
+  details{margin-top:8px}
+  summary{cursor:pointer;color:var(--aktsent);font-weight:600}
+  details h3{font-size:15px;margin:12px 0 2px}
+  details p{margin:0 0 6px}
+  a{color:var(--aktsent)}
+  .allikas{font-size:14px;color:var(--hall)}
+  footer{color:var(--hall);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="./">Tulevikuseire signaalid</a>
+    <a href="./?radar=tehnoloogiad">Tehnoloogiaradar</a>
+    <a href="skanner.html" class="aktiivne">Signaaliskanner</a>
+  </nav>
+  <h1>Signaaliskanner</h1>
+  <p class="juhend">Uued tehnoloogia- ja innovatsioonisignaalid uudiste- ja teadusvoogudest. Tehisaru (Claude) hindab iga uudise olulisust, kirjutab läve ületanutele kirjelduse ja kategooriad; analüütik kinnitab või lükkab tagasi. <b>Kirjeldused ja kategooriad on tehisaru loodud</b>, kontrolli olulisi fakte algallikast.</p>
+  <div class="numbrid" id="numbrid"></div>
+  <div class="paigutus">
+    <aside>
+      <strong>Filtrid</strong>
+      <label for="otsi">Otsi</label>
+      <input type="search" id="otsi" placeholder="Pealkiri, kokkuvõte, allikas">
+      <label for="f-steepv">STEEPV-sektor</label><select id="f-steepv"></select>
+      <label for="f-tehn">Tehnoloogiaradari grupp</label><select id="f-tehn"></select>
+      <label for="f-kriit">ELi kriitiline valdkond</label><select id="f-kriit"></select>
+      <label for="f-trl">TRL</label><select id="f-trl"></select>
+      <label for="f-sort">Järjesta</label>
+      <select id="f-sort"><option value="leitud">Uuemad ees</option><option value="hinne">Olulisus</option><option value="moju">Mõju</option><option value="uudsus">Uudsus</option></select>
+      <label class="kast"><input type="checkbox" id="f-ootel"> Näita ka ülevaatamata</label>
+      <div class="loend" id="loend"></div>
+    </aside>
+    <section id="signaalid"><p class="juhend">Laadin signaale…</p></section>
+  </div>
+  <footer id="jalus"></footer>
+</main>
+<script>
+(async function () {
+  const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const turvaline = u => /^https?:\/\//i.test(u || '') ? u : '#';
+  const kp = d => d ? new Date(d).toLocaleDateString('et-EE') : '';
+  const $ = id => document.getElementById(id);
+  let andmed;
+  try {
+    const r = await fetch('data/skanner.json?' + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    andmed = await r.json();
+  } catch (err) {
+    $('signaalid').innerHTML = '<p class="juhend">Skanneri andmeid veel pole. Need tekivad pärast töövoo „Signaaliskanner“ esimest käivitust.</p>';
+    return;
+  }
+  const t = andmed.taksonoomiad || {};
+  const tehnNimi = Object.fromEntries((t.tehnoloogiad || []).map(x => [x.id, x.nimi]));
+  const radarNimi = Object.fromEntries((t.radarisignaalid || []).map(x => [x.id, x.nimi]));
+  const valik = (id, nimi, vaartused) => {
+    $(id).innerHTML = `<option value="">Kõik</option>` + vaartused.map(([v, n]) => `<option value="${e(v)}">${e(n)}</option>`).join('');
+  };
+  valik('f-steepv', 'STEEPV', (t.steepv || []).map(x => [x, x]));
+  valik('f-tehn', 'Tehnoloogia', (t.tehnoloogiad || []).map(x => [x.id, `${x.id} ${x.nimi}`]));
+  valik('f-kriit', 'Kriitiline', (t.kriitilised_valdkonnad || []).map(x => [x, x]));
+  valik('f-trl', 'TRL', ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'teadmata'].map(x => [x, x === 'teadmata' ? 'teadmata' : 'TRL ' + x]));
+
+  const koik = andmed.signaalid || [];
+  const kinnitatud = koik.filter(s => s.staatus === 'kinnitatud');
+  const ootel = koik.filter(s => s.staatus === 'ootel');
+  const viimane = andmed.viimane_kaivitus || {};
+  $('numbrid').innerHTML = [
+    [kinnitatud.length, 'kinnitatud signaali'],
+    [ootel.length, 'ootab ülevaatust'],
+    [viimane.hinnatud ?? '–', 'uudist hinnatud viimati'],
+    [kp(andmed.uuendatud), 'uuendatud']
+  ].map(([n, s]) => `<div><b>${e(n)}</b><span>${e(s)}</span></div>`).join('');
+
+  const kaart = s => {
+    const k = s.kirjeldus || {};
+    const sildid = [
+      s.staatus === 'ootel' ? `<span class="silt ootel">Ootab ülevaatust</span>` : '',
+      `<span class="silt hinne" title="Olulisus 1–10">Olulisus ${e(s.hinne)}/10</span>`,
+      s.uudsus ? `<span class="silt" title="Uudsus 1–5">Uudsus ${e(s.uudsus)}/5</span>` : '',
+      s.moju ? `<span class="silt" title="Mõju 1–5">Mõju ${e(s.moju)}/5</span>` : '',
+      `<span class="silt">TRL ${e(s.trl)}</span>`,
+      `<span class="silt">${e(s.steepv)}</span>`,
+      ...(s.tehnoloogiad || []).map(x => `<span class="silt" title="${e(tehnNimi[x])}">${e(x)} ${e(tehnNimi[x] || '')}</span>`),
+      ...(s.kriitilised_valdkonnad || []).map(x => `<span class="silt">${e(x)}</span>`),
+      ...(s.seotud_signaalid || []).map(x => `<span class="silt" title="Radarisignaal">↔ ${e(radarNimi[x] || x)}</span>`)
+    ].join('');
+    const osa = (p, v) => v ? `<h3>${p}</h3><p>${e(v)}</p>` : '';
+    return `<article class="kaart">
+      <h2>${e(s.pealkiri)}</h2><p class="ala">${e(s.alapealkiri)}</p>
+      <p>${e(s.kokkuvote)}</p>
+      <div class="meta">${sildid}</div>
+      <div class="allikas"><a href="${e(turvaline(s.url))}" target="_blank" rel="noopener">${e(s.allika_pealkiri)}</a> · ${e(s.voog)} · ${e(kp(s.kuupaev))}</div>
+      <details><summary>Kirjeldus ja põhjendused</summary>
+        ${osa('Ülevaade', k.ylevaade)}${osa('Uudsus', k.uudsus)}${osa('Rakendused', k.rakendused)}${osa('Võimalused', k.voimalused)}${osa('Väljakutsed ja edasine areng', k.valjakutsed)}
+        ${osa('Miks see on signaal', s.hinde_pohjendus)}${osa('Kategooriate põhjendus', s.kategooriate_pohjendus)}
+      </details>
+    </article>`;
+  };
+
+  const joonista = () => {
+    const q = $('otsi').value.trim().toLowerCase();
+    const st = $('f-steepv').value, te = $('f-tehn').value, kr = $('f-kriit').value, trl = $('f-trl').value;
+    const sort = $('f-sort').value;
+    let loend = koik.filter(s => s.staatus === 'kinnitatud' || ($('f-ootel').checked && s.staatus === 'ootel'));
+    loend = loend.filter(s =>
+      (!st || s.steepv === st) && (!te || (s.tehnoloogiad || []).includes(te)) &&
+      (!kr || (s.kriitilised_valdkonnad || []).includes(kr)) && (!trl || s.trl === trl) &&
+      (!q || [s.pealkiri, s.alapealkiri, s.kokkuvote, s.voog, s.allika_pealkiri].join(' ').toLowerCase().includes(q)));
+    loend.sort((a, b) => sort === 'leitud' ? String(b.leitud).localeCompare(String(a.leitud)) : (b[sort] || 0) - (a[sort] || 0));
+    $('loend').textContent = `Näidatud ${loend.length} signaali`;
+    $('signaalid').innerHTML = loend.length ? loend.map(kaart).join('') :
+      `<p class="juhend">${kinnitatud.length ? 'Filtritele vastavaid signaale pole.' : 'Kinnitatud signaale veel pole. Märgi „Näita ka ülevaatamata“, et näha tehisaru leitud kandidaate.'}</p>`;
+  };
+  ['otsi', 'f-steepv', 'f-tehn', 'f-kriit', 'f-trl', 'f-sort', 'f-ootel'].forEach(id => $(id).addEventListener('input', joonista));
+  joonista();
+  $('jalus').textContent = `Allikad: ${Object.keys(andmed.vood_staatus || {}).join(', ')}. Olulisuse lävi ${andmed.lavi}/10. Uudiste pealkirjad ja lingid kuuluvad algallikatele.`;
+})();
+</script>
+</body>
+</html>
