@@ -34,7 +34,10 @@
     andmed: aktiivne.andmed,
     pealkiri: !embed,
     teema: q.get('teema') || 'auto',
-    radarid: q.has('ainult') ? [] : RADARID.map(r => ({ nimi: r.nimi, url: link(r), aktiivne: r === aktiivne }))
+    radarid: q.has('ainult') ? [] : [
+      ...RADARID.map(r => ({ nimi: r.nimi, url: link(r), aktiivne: r === aktiivne })),
+      ...(embed ? [] : [{ nimi: 'Signaaliskanner', url: 'skanner.html', aktiivne: false }])
+    ]
   });
 </script>
 </body>
