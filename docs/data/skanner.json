@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-16T13:34:41+00:00",
+ "uuendatud": "2026-12-16T13:41:20+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -316,7 +316,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-16",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 1,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -343,7 +343,8 @@
    "trl": "7",
    "kategooriate_pohjendus": "T08 ja „Kosmose- ja jõuseadmete tehnoloogiad“ on valitud, sest tegu on kosmoseteleskoobi instrumendiga, mis on orbiidil ja käivitatud 30. augustil. „Täiustatud sensortehnoloogiad“ on valitud, sest tekstis kirjeldatakse deformeeruvaid peegleid, mida juhitakse umbes 10 pikomeetri täpsusega, ning detektori valguse summutamist. TRL on 7, sest süsteemi prototüüpi demonstreeritakse kosmoses tehnoloogiademonstratsioonina. Radari olemasolevatest signaalidest ükski ei puuduta uudist otseselt. Mõju on hinnatud madalaks, sest rakendus on peamiselt teaduslik ja otsene majanduslik mõju Eestile on piiratud.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-16"
   },
   {
    "id": "839693541fc5",
@@ -352,7 +353,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-16",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 2,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -378,7 +379,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“ on valitud, sest tekst kirjeldab ränikarbiidist transistori ja selle põhjal ehitatavaid integraallülitusi („reliable integrated circuits capable of operating at extreme temperatures“). STEEPV-sektoriks on Tehnoloogiline, sest tegemist on laboris saavutatud seadme arhitektuuri läbimurdega. TRL 3 tähendab, et kontseptsioon on katseliselt tõendatud üksiktransistori tasemel, kuid lülitused, plaaditasandi tootmine ja korpus on veel arendamata. Radari olemasolevaid signaale tekst otseselt ei puuduta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-16"
   }
  ],
  "nahtud": {
