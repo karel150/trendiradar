@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-16T13:41:40+00:00",
+ "uuendatud": "2026-12-17T11:47:51+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 5,
-  "signaale": 2,
+  "hinnatud": 80,
+  "signaale": 9,
   "vigu": 0,
   "kasutus": {
-   "sisend": 5273,
-   "valjund": 4313,
-   "vahemalust": 8342,
-   "paringuid": 7
+   "sisend": 34429,
+   "valjund": 29543,
+   "vahemalust": 114958,
+   "paringuid": 89
   }
  },
  "vood_staatus": {
@@ -309,6 +309,335 @@
   }
  },
  "signaalid": [
+  {
+   "id": "de1a76516dae",
+   "url": "https://novaator.err.ee/1610227285/kolm-soltumatut-laborit-kinnitasid-vee-kulmumispunkti-lahedal-ulijuhtivust",
+   "allika_pealkiri": "Kolm sõltumatut laborit kinnitasid vee külmumispunkti lähedal ülijuhtivust",
+   "voog": "ERR Novaator",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 11,
+   "hinne": 8,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Kolme sõltumatu labori kinnitatud ülijuhtivus ligi 270 K juures on oluline teaduslik läbimurre, mis viib toatemperatuuril ülijuhtivuse sammu lähemale. Äärmusliku rõhu vajadus piirab siiski praktilist rakendatavust lähiajal, seega pole see veel murranguline.",
+   "pealkiri": "Vesiniku, lantaani ja skandiumi ühend on ülijuhtiv ligi 270 kelvini juures",
+   "alapealkiri": "Kolm sõltumatut laborit kinnitasid ülijuhtivuse vee külmumispunkti lähedal, kuid ainult äärmuslikul rõhul",
+   "kokkuvote": "Kolm sõltumatut teadusrühma Hiinast ja Saksamaalt kinnitasid ajakirjas Nature, et vesiniku, lantaani ja skandiumi ühend juhib elektrit takistuseta umbes 270 kelvini ehk ligikaudu 0 °C juures. Varasem rekord oli 260 kelvinit. Katsed nõuavad 240–260 gigapaskali rõhku, mistõttu on praktiline kasutus veel kauge. Materjali täpne kristallstruktuur on selgitamata.",
+   "kirjeldus": {
+    "ylevaade": "Ülijuhtivus on nähtus, kus materjali elektritakistus kaob täielikult ja materjal tõrjub magnetvälja. Jilini Ülikooli teoreetikud arvutasid 2024. aastal, et skandium tõstab vesiniku ja lantaani ühendi ülijuhtivuse temperatuuri. Katseline kinnitus saabus pärast ligi kolme aasta tööd ning seda kordasid Jilini ja Ningbo ülikoolide ühine töörühm ning Max Plancki Keemiainstituut.",
+    "uudsus": "Ülijuhtivuse temperatuuri piir tõusis 2019. aasta 260 kelvinilt umbes 270 kelvinile. Ühend moodustab uut tüüpi kolmeelemendilise kristallstruktuuri. Max Plancki töörühm töötas välja täppismeetodi, mis lõikab sulamist ksenoon-ioonkiirega (ion beam) mikromeetri täpsusega proove. Parim proov püsis ülijuhtivana üle 280 päeva. Mõõdeti ka hüstereesi ja Josephsoni kvantnähtustele viitavaid magnettakistuse võnkeid.",
+    "rakendused": "Praegu on tegemist alusuuringuga ja argiseadmetes materjali kasutada ei saa. Kõrgema temperatuuriga ülijuhid võiksid tulevikus vähendada jahutusvajadust magnetresonantstomograafides ja osakestekiirendites ning toetada energiakaota elektriülekannet. Josephsoni signaalide põhjal on võimalik ka kõrgema töötemperatuuriga kvantseadmete arendus.",
+    "voimalused": "Teooria ja arvutuste põhjal uute materjalide ennustamine ning täpsed sünteesimeetodid kiirendavad materjaliteadust. Eesti jaoks pakub suund võimalusi materjalifüüsika ja arvutusliku materjaliteaduse uurimisrühmadele, kes saavad osaleda rahvusvahelises koostöös. Otsest tööstuslikku rakendust Eestile allikas ei kirjelda.",
+    "valjakutsed": "Vajalik rõhk ületab merepinna õhurõhku üle kahe miljoni korra. Proov on mitmefaasiline ja sisaldab tundmatuid lisandeid, mistõttu pole selge, milline struktuur ülijuhtivuse tekitab. Neljas töörühm sarnast tulemust ei saavutanud ning valdkonda varjutab Ranga Diase andmepettuse skandaal. Edasi oodatakse magnetilise vastuvõtlikkuse ja keelutsooni mõõtmisi ning eesmärk on vähendada vajalikku rõhku kolmikühendite abil."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tekst kirjeldab uue ülijuhtiva ühendi sünteesi ja mõõtmisi. T18 ja kriitiline valdkond „Täiustatud materjalid“ valiti, kuna uudis käsitleb vesiniku, lantaani ja skandiumi uut kristallstruktuuriga ühendit ning ioonkiirega proovide valmistamist. Kvantseadmeid ja elektrivõrke mainitakse vaid kui kaugeid võimalusi, seetõttu T04 ja energiavaldkonda ei valitud. Radari signaalidega otsest seost pole. TRL 1 põhjus: nähtus on kinnitatud ainult laboris äärmuslikul rõhul. Mõju on lähiajal madal, sest praktiline kasutus puudub.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "45b5718dbe90",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "allika_pealkiri": "Scientists give robots glowing skin that lights up with every move",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-15",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 3,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uudne mehhanoluminestsentsil põhinev painduv kiud võimaldab pehmete robotite liikumist jälgida ilma patareide ja keeruka elektroonikata, mis on varajases teadusfaasis selge materjalitehnoloogia signaal. Rakenduspotentsiaal tehisnahas, meditsiini- ja päästerobootikas on laiem, kuid tekst ei esita veel tõendeid praktilise kasutuse kohta.",
+   "pealkiri": "Mehaanoluminestsentsed kiud muudavad pehmete robotite liikumise nähtavaks ilma toiteallikata",
+   "alapealkiri": "DGIST-i teadlased arendasid venivad helendavad kiud, mis toimivad patareita optilise andurina pehmetes robotites",
+   "kokkuvote": "Lõuna-Korea DGIST-i teadlased lõid painduva torukujulise kiu, mis helendab venitamisel, painutamisel või survel. Kiudvõrgustik pehme roboti pinnal näitab deformatsiooni kohta otse valgusena, ilma patareide ja keerulise elektroonikata. Kiud venisid üle 200% ja säilitasid helenduse pärast enam kui 1000 tsüklit. Rakendusi nähakse kantavates seadmetes ja tehisnahas.",
+   "kirjeldus": {
+    "ylevaade": "Pehmed robotid (soft robots) on valmistatud painduvatest materjalidest, nagu silikoon ja kumm, ning sobivad meditsiiniseadmetesse ja päästetöödele. Nende liikumise jälgimiseks on seni vaja jäiku andureid ja juhtmeid, mis piiravad paindlikkust. DGIST-i (Daegu Gyeongbuki teadus- ja tehnoloogiainstituut) professor Soon Moon Jeongi rühm kasutas lahendusena mehaanoluminestsentsi (mechanoluminescence) – nähtust, kus materjal kiirgab mehaanilise jõu mõjul valgust. Tulemused avaldati ajakirjas Small Structures (2026).",
+    "uudsus": "Meeskond valmistas torukujulise mehaanoluminestsentse kiu, segades valgust kiirgavad tsinksulfiidiosakesed painduva polümeeriga ja paigutades segu elastsesse silikoontorusse. Kiud venisid üle kahe korra algpikkusest (200%) ja säilitasid helendusvõime pärast enam kui 1000 venitus-lõdvestustsüklit. Roboti pinnale võrgustikuna paigutatud kiud helendasid deformeeruvates kohtades roheliselt, moodustades patareita optilise anduri (battery-free optical sensor), mis ei vaja välist toidet ega lisaandureid.",
+    "rakendused": "Allika järgi on peamised rakendused pehmete robotite liikumise visuaalne jälgimine meditsiini- ja päästerobootikas. Teadlased plaanivad laiendada tehnoloogiat painduvasse elektroonikasse, mis toetab inimese ja roboti koostoimet, sh kantavatesse seadmetesse (wearable devices) ja tehisnahka (artificial skin).",
+    "voimalused": "Toiteta andurlus võib lihtsustada pehmete robotite ehitust ning vähendada juhtmestiku ja elektroonika vajadust. Eesti jaoks võib signaal pakkuda huvi materjaliteaduse, painduva elektroonika ja robootika uurimisrühmadele, kes tegelevad pehmete ja nutikate materjalidega; samuti kantavate seadmete arendajatele.",
+    "valjakutsed": "Tegemist on laborikatsetusega; autorid ise rõhutavad vajadust parandada helenduse tugevust ja kiudude vastupidavust. Tekst ei käsitle, kuidas valgussignaali automaatselt mõõta ja tõlgendada, ega pikaajalist töökindlust reaalsetes tingimustes. Edasine areng sõltub materjalide täiustamisest ja rakenduste laiendamisest painduvasse elektroonikasse."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T02",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Robootika ja autonoomsed süsteemid",
+    "Täiustatud sensortehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue materjali- ja anduritehnoloogiaga. T02 ja „Robootika ja autonoomsed süsteemid“: tehnoloogia on mõeldud pehmete robotite liikumise jälgimiseks, nt meditsiini- ja päästerobotites. T18 ja „Täiustatud materjalid“: töötati välja tsinksulfiidi, polümeeri ja silikoontoru baasil mehaanoluminestsentsne kiud (ajakiri on spetsialiseerunud nanoteadusele ja täiustatud materjalidele). „Täiustatud sensortehnoloogiad“: tulemuseks on patareita optiline deformatsiooniandur. TRL 3: kontseptsiooni tõestus laboris pehme roboti demonstratsiooniga. Olemasolevaid radari signaale tekst otseselt ei puuduta.",
+   "uudsus": 3,
+   "moju": 2
+  },
+  {
+   "id": "b3f09f4bc251",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "allika_pealkiri": "Tiny wires that outperform copper could revolutionize computer chips",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-14",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 4,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Stanfordi teadlased näitasid, et nioobiumfosfiidi elektrijuhtivus paraneb mõõtmete vähenedes. See on teaduslik läbimurre materjalides, mis võib lahendada vase skaleerimispiirangud kiipide ühendustes ja mõjutada pooljuhtide arengut, ent tegemist on alles varajase uuringuga.",
+   "pealkiri": "Nioobiumfosfiidist nanojuhtmed, mille takistus kahaneb mõõtmete vähenedes",
+   "alapealkiri": "Topoloogiline poolmetall võib tulevikus asendada vase kiipide nanomõõtmelistes ühendustes",
+   "kokkuvote": "Stanfordi ülikooli juhitud meeskond näitas ajakirjas Nature, et nioobiumfosfiidi (NbP) nanoribade eritakistus väheneb nende kitsenedes, erinevalt vasest. Toatemperatuuril toimiv ja tööstuses kasutatavate meetoditega töödeldav materjal võib tulevikus aidata ehitada väiksemaid ja energiatõhusamaid kiipe, kuid enne kommertskasutust on vaja veel uuringuid.",
+   "kirjeldus": {
+    "ylevaade": "Kiibis võib olla kuni 100 km vaskjuhtmeid, mis ühendavad miljardeid transistore. Juhtmete kahanedes vase takistus kasvab, mis raiskab energiat ja takistab edasist miniaturiseerimist. Stanfordi, SLAC-i riikliku kiirendilabori, Penn State'i ülikooli, Weizmanni instituudi ja TSMC (Taiwan Semiconductor Manufacturing Company) teadlased uurisid topoloogilist poolmetalli (topological semimetal) nioobiumfosfiidi (NbP) ja valmistasid sellest nanoribad laiusega 5–6 nm ja paksusega umbes 1,5 nm.",
+    "uudsus": "Erinevalt vasest väheneb NbP eritakistus ribade kitsenedes. Põhjus on selles, et suurem osa voolust liigub mööda pindu ja servi, kus spinni ja impulsi lukustus (spin-momentum locking) vähendab elektronide tagasihajumist. Pinna- ja servajuhtivus osutus üllatavalt tundetuks valmistusvigade, näiteks kareduse ja oksüdeerumise suhtes. Varem oli materjali head juhtivust näidatud õhukeste kilede kujul; kiipide juhtmestikule sobivamad kitsad ribad on samm praktilise kasutuse suunas.",
+    "rakendused": "Peamine rakendus on kiipide sisemised ühendused (interconnects), mis seovad transistore ja teisi komponente. Materjal toimib toatemperatuuril ja seda saab töödelda pooljuhitööstuses juba kasutatavate meetoditega. Autorite sõnul võivad sarnased poolmetallid saada nanoelektroonika juhtmete ja ühenduste uueks platvormiks suure tihedusega kiipides, mille järele kasvab tehisintellekti tõttu nõudlus.",
+    "voimalused": "Väiksemad ühenduste kaod tähendavad energiatõhusamaid ja võimsamaid kiipe. Eesti jaoks on see eelkõige teadmiste ja jälgimise teema: materjaliteaduse ja nanoelektroonika uurimisrühmad saavad osaleda topoloogiliste materjalide uurimises ning Euroopa pooljuhialgatuste koostöös. Otsest tootmisseost Eestiga allikas ei maini.",
+    "valjakutsed": "Tegemist on alusuuringu tulemusega. Enne kommertskasutust tuleb uurida integreeritavust olemasolevatesse tootmisprotsessidesse, pikaajalist vastupidavust ja omaduste sõltuvust temperatuurist. Nii kitsaste ribade valmistamine on suur insenertehniline väljakutse. Meeskond otsib ka teisi poolmetalle, mis võiksid NbP-d ületada. Autorite sõnul ei ole see veel „parem vask”, vaid paljulubav materjaliklass."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid”: tekst käsitleb kiipide ühendusi (interconnects) ja vase asendamist pooljuhtkiipides. T18 ja „Täiustatud materjalid”: uudne topoloogiline poolmetall NbP ja selle nanoribad. TRL 3: laboris on näidatud põhimõtte toimimist nanoribadel, kuid integratsiooni ja vastupidavust alles uuritakse. Radari signaalidega otsest seost pole; tehisintellekti mainitakse vaid nõudluse taustana.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "caa922ea108a",
+   "url": "https://www.nature.com/articles/d41586-026-04072-1",
+   "allika_pealkiri": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+   "voog": "Nature",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 5,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature'is avaldatud teaduslik leid: looduslik peptiid vähendas rasvunud hiirtel söömist ja keharasva ilma GLP-1 ravimitele omase iivelduseta, mis viitab võimalikule uue põlvkonna rasvumisravimi suunale. Tulemus on siiski varajases prekliinilises (hiirte) faasis.",
+   "pealkiri": "Looduslik peptiid vähendas hiirtel kaalu ja söögiisu ilma GLP-1 ravimitele omaste kõrvaltoimeteta",
+   "alapealkiri": "Prekliiniline tulemus viitab võimalikule uuele rasvumisravi suunale, kuid tõendid piirduvad hiirkatsetega",
+   "kokkuvote": "Nature’i uudise järgi vähendasid rasvunud hiired, kellele manustati looduslikku molekuli (peptiidi), toidukogust ja kaotasid keharasva. Neil ei täheldatud iiveldusele viitavaid käitumismustreid, mis on GLP-1 (glükagoonitaolise peptiid-1) ravimite tuntud kõrvaltoime. Tulemus on varajases prekliinilises faasis ning selle ülekantavus inimestele on veel tõendamata.",
+   "kirjeldus": {
+    "ylevaade": "Nature’is 17. detsembril 2026 avaldatud uudise kohaselt said rasvunud hiired loodusliku molekuli, mida pealkirjas nimetatakse peptiidiks. Loomade toidukogus vähenes ja keharasv kahanes. Allikas ei nimeta peptiidi ega kirjelda selle toimemehhanismi, annuseid ega uuringu kestust.",
+    "uudsus": "Uudsus seisneb võrdluses GLP-1 ravimitega, mida kasutatakse laialdaselt kaalu langetamiseks, kuid millega kaasnevad kõrvaltoimed, eelkõige iiveldus. Uuritud hiirtel ei täheldatud käitumist, mida peetakse iivelduse tunnuseks. See viitab võimalusele saavutada isu ja kaalu vähenemine väiksema kõrvaltoimete koormusega.",
+    "rakendused": "Võimalik rakendus on rasvumise ja söögiisu reguleerimise ravi, mis võiks olla alternatiiv või täiendus GLP-1 ravimitele. Allikas konkreetseid kliinilisi rakendusi ega arendajaid ei nimeta.",
+    "voimalused": "Paremini talutav rasvumisravi võiks parandada ravist kinnipidamist ja laiendada patsientide hulka, kes ravi taluvad. Eesti jaoks on see eelkõige jälgimist vajav signaal peptiidravimite ja ainevahetushaiguste uurimise valdkonnas; allikas Eestit otseselt ei puuduta.",
+    "valjakutsed": "Tulemused pärinevad ainult hiirkatsetest ning iivelduse puudumist hinnati kaudselt, loomade käitumise põhjal. Enne rakendamist on vaja tõendada ohutus, tõhusus ja kõrvaltoimete profiil inimestel kliinilistes uuringutes. Allikas ei anna teavet pikaajalise toime ega võimalike muude kõrvaltoimete kohta."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T11"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T11 (uue põlvkonna ravimid) on valitud, sest tekst kirjeldab uut peptiidipõhist ravimikandidaati, mida võrreldakse GLP-1 ravimitega („without side effects of GLP-1 drugs”). Valdkond „Biotehnoloogiad” on valitud, sest tegu on loodusliku bioloogilise molekuli kasutamisega ravieesmärgil. STEEPV-sektor on tehnoloogiline, sest uudise keskmes on uus ravimkandidaat ja selle toime. TRL 3 tuleneb sellest, et tõendid piirduvad hiirkatsetega („Obese mice that were given a natural molecule”). Radari olemasolevatest signaalidest ükski ei puuduta teemat otseselt.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "6ffc5d1a28bd",
+   "url": "https://www.nature.com/articles/d41586-026-04137-1",
+   "allika_pealkiri": "Europe embarks on human spaceflight programme in ‘historic’ move",
+   "voog": "Nature",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 6,
+   "hinne": 7,
+   "liik": "kontekstitegur",
+   "hinde_pohjendus": "Euroopa otsus käivitada oma inimlendude programm ja lõpetada sõltuvus NASA-st on strateegiline poliitikamuutus, mis võib mõjutada Euroopa kosmosetööstuse ja tehnoloogia arengut ning ESA liikmesriikide, sh Eesti, osalusvõimalusi. Tekst ei kirjelda siiski konkreetset tehnoloogilist läbimurret, mistõttu on tegu pigem kontekstiteguriga.",
+   "pealkiri": "Euroopa käivitab oma inimestega kosmoselendude programmi",
+   "alapealkiri": "Otsus vähendada sõltuvust NASA-st astronautide kosmosesse viimisel",
+   "kokkuvote": "Nature’i 16. detsembri 2026 uudise järgi on Euroopa otsustanud alustada oma inimestega kosmoselendude (human spaceflight) programmi. Seni on Euroopa astronautide kosmosesse viimisel suuresti sõltunud USA kosmoseagentuurist NASA. Uudis kirjeldab otsust kui „ajaloolist“ sammu partneritest sõltuvuse lõpetamise suunas. Tehnilisi üksikasju, ajakava ega eelarvet lühitekst ei esita.",
+   "kirjeldus": {
+    "ylevaade": "Nature’i lühiuudise kohaselt on Euroopa otsustanud käivitada oma inimestega kosmoselendude programmi. Taustaks on tõdemus, et Euroopa sõltub astronautide kosmosesse viimisel tugevalt NASA-st (National Aeronautics and Space Administration, USA riiklik lennundus- ja kosmoseagentuur). Allikatekst ei nimeta programmi elluviijat, rahastust, ajakava ega kasutatavaid kanderakette ja kosmoseaparaate.",
+    "uudsus": "Uudsus seisneb eelkõige strateegilises ja poliitilises otsuses, mitte konkreetses tehnoloogilises läbimurdes. Euroopa liigub partneritele, eeskätt NASA-le, toetumiselt iseseisva võimekuse poole viia inimesi kosmosesse. Allikas nimetab sammu „ajalooliseks“. Tehnoloogilise uudsuse kohta tekst andmeid ei esita.",
+    "rakendused": "Otsene rakendus on Euroopa astronautide kosmosesse viimine ilma välispartneritele toetumata. Allikatekst muid rakendusi, näiteks teadusmissioone või kaubanduslikke teenuseid, ei kirjelda.",
+    "voimalused": "Iseseisev võimekus vähendaks Euroopa strateegilist sõltuvust ühest partnerist. Eesti jaoks võib suure Euroopa kosmoseprogrammi käivitumine tähendada võimalusi osaleda tarneahelates ja teadusprojektides. Allikas Eestit ega konkreetseid osalusvõimalusi ei maini, seega on see hinnang esialgne ja eeldab lisateavet programmi ülesehituse kohta.",
+    "valjakutsed": "Lühitekst ei käsitle kulusid, ohutusnõudeid, tehnilist valmisolekut ega ajakava. Need on edasise hindamise peamised küsimused. Signaali tähtsust saab täpsemalt hinnata alles siis, kui avaldatakse programmi eelarve, osalevad riigid ja arendusetapid. Edasist arengut tasub jälgida Euroopa kosmosepoliitika otsuste ja hankekavade kaudu."
+   },
+   "steepv": "Poliitiline",
+   "tehnoloogiad": [
+    "T08"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kosmose- ja jõuseadmete tehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "teadmata",
+   "kategooriate_pohjendus": "STEEPV-sektor on Poliitiline, sest tekst rõhutab Euroopa otsust lõpetada sõltuvus partneritest („decided to end reliance on partners“). See on strateegilise autonoomia otsus. T08 ja ELi valdkond „Kosmose- ja jõuseadmete tehnoloogiad“ valiti, sest uudise sisu on inimestega kosmoselendude programm („human spaceflight programme“). Radari signaale ei seotud: tekst ei puuduta otseselt digitaalset suveräänsust ega maini geopoliitilist killustumist. TRL on teadmata, sest tehnilisi andmeid ei esitata.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "59377106e8f8",
+   "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+   "allika_pealkiri": "From waste to walls: Growing buildings out of seaweed",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 7,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT Media Labi teadlased toodavad robotkiudketrusega vetikatest pärit nanokiududest ülikergeid ehitusmembraane, mis on uudne biomaterjalide ja robootika kombinatsioon jätkusuutlikus ehituses. Teema on Eestile asjakohane mere-biomassi ja puitehituse kogemuse tõttu, kuid tegemist on varajase uurimistööga.",
+   "pealkiri": "Merevetikatest elektroketramise teel kasvatatud ülikerged ehitusmembraanid",
+   "alapealkiri": "MIT Media Labi Electrospun Architecture projekt valmistab robotkäega alginaadist nanokiudmembraane arhitektuurses mõõtkavas",
+   "kokkuvote": "MIT Media Labi teadlased valmistavad pruunvetikates leiduvast alginaadist robotiseeritud elektroketramise (robotic electrospinning) abil ülikergeid ehitusmembraane. 3,25-meetrine kuppel kasutab umbes 2 grammi materjali ruutmeetri kohta, mis on ligikaudu 175 korda vähem kui ETFE-kile. Membraani saab veega lahustada ja uuesti kasutada. Praegu sobib lahendus siseruumidesse ja näitustele.",
+   "kirjeldus": {
+    "ylevaade": "MIT Media Labi Critical Matter rühm (juht dotsent Behnaz Farahi) arendab projekti Electrospun Architecture. Robotkäsi ketrab pruunvetikates leiduvast alginaadist nanokiude. Kõrgepinge laeb kiud ning elektriväli tõmbab need üle korduvkasutatava alumiiniumraami. Tulemuseks on õhukesed tõmbemembraanid (tensile membranes). Tulemused avaldati 2026. aasta ACADIA (Association for Computer Aided Design in Architecture) konverentsi materjalides.",
+    "uudsus": "Elektroketramine on viidud arhitektuursesse mõõtkavasse. Lähtena kasutatakse rannikule kuhjuvat jäätmevetikat. Digitaalset jooniskava ei ole: vorm kujuneb materjali valmistamise käigus. Electrospun Pavilion on 3,25-meetrine kuppel, mille materjalikulu on umbes 2 g/m², mis on ligikaudu 175 korda väiksem kui standardse kerge ehituskile ETFE (etüleentetrafluoroetüleen) puhul. Toiteallikas tarbib alla 1 vati.",
+    "rakendused": "Praegu sobivad membraanid siseruumidesse ja näitustele, näiteks ajutisteks paviljonideks ja ruumijaotuseks. Pärast kasutust saab membraani veega lahustada ja materjali raamil uuesti kasutada. Rannikukogukonnad saavad jäätmevetika muuta tooraineks.",
+    "voimalused": "Allikas toob esile, et ehitussektor tekitab 37% ülemaailmsetest heitmetest ja ligi poole materjalide kaevandamisest. Seega võib väikese materjali- ja energiakuluga ringmudel aidata mõlemat vähendada. Eestile võib see pakkuda huvi rannikul leiduva vetikabiomassi väärindamise ning biopõhiste materjalide ja ringehituse uurimise vaatenurgast. Seda konkreetset seost allikas ise ei käsitle.",
+    "valjakutsed": "Membraanid on praegu haprad ja vees lahustuvad, mistõttu ei sobi need välistingimustesse ega püsivateks konstruktsioonideks. Meeskond töötab vastupidavuse parandamise ja kiiremate tööriistade kallal. Tegemist on ühe paviljoni tasemel demonstratsiooniga ning tööstusliku mastaabi ja kulude kohta andmed puuduvad."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18",
+    "T02"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Robootika ja autonoomsed süsteemid"
+   ],
+   "seotud_signaalid": [
+    "v3"
+   ],
+   "trl": "4",
+   "kategooriate_pohjendus": "T18 valiti, sest robotkäsi ketrab alginaadist nanokiude ja valmistab neist biopõhiseid membraane. T02 valiti, sest tekst kirjeldab robotkätt, mis ketrab kiude ning laseb vormil tekkida valmistamise käigus ilma jooniskavata. ELi valdkonnad on materjalid ja ringlussevõtt (veega lahustatav ja korduvkasutatav membraan, jäätmevetikas toorainena) ning robootika (robotiseeritud elektroketramine). Signaal v3 on seotud tekstis toodud heitmete ja materjalikasutuse vähendamise ning madala kuluga ringmudeliga. TRL 4 tuleneb sellest, et lahendust on demonstreeritud ühe laboripaviljoniga, kuid materjal on habras ega sobi välistingimustesse. Mõju hinnang on madal, sest rakendus piirdub praegu siseruumide ja näitustega.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "fff78b3596a3",
+   "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+   "allika_pealkiri": "A new protocol “purifies” qubits to preserve their fragile states",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-09",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 8,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT-i uus QPA-protokoll puhastab kubitte ja vähendab kvantvigu. See on teaduslik edasiminek kvantarvutite praktilise kasutatavuse suunas, kuid lühikese teksti põhjal on mõju ulatust ja valmidustaset raske hinnata.",
+   "pealkiri": "Kvantpuhtuse võimendamise protokoll vähendab kubittide müra ilma seda täpselt tundmata",
+   "alapealkiri": "MIT füüsikud demonstreerisid IBM-i 156-kubitistel protsessoritel meetodit, mis tõstis kahe kubiti oleku täpsust kuni ~10 protsendipunkti",
+   "kokkuvote": "MIT teadlased töötasid välja kvantpuhtuse võimendamise (quantum purity amplification, QPA) protokolli. See ühendab sama kvantoleku mitu mürarikast koopiat ja säilitab ainult nende ühise osa. Müra ega oleku täpset teadmist meetod ei eelda. IBM-i ülijuhtivatel protsessoritel tõstis see kahe kubiti oleku täpsust (fidelity) kuni umbes 10 protsendipunkti. Tulemus on esialgne, kuid täiendab kvantvigade parandamise tööriistu.",
+   "kirjeldus": {
+    "ylevaade": "Kubitid (kvantbitid) on väga tundlikud keskkonna ja teiste kubitidega suhtlemisest tekkiva müra suhtes. Kubiti otsene mõõtmine aga lõhub selle superpositsiooni. MIT füüsikud esitasid ajakirjas PRX Quantum protokolli, mis vähendab müra ja säilitab ühe või mitme kubiti kvantoleku. Meetod ei vaja üksikasjalikku teadmist müra ega aluseks oleva oleku kohta.",
+    "uudsus": "Kvantpuhtuse võimendamise idee pärineb 1990. aastatest, kuid enam kui ühe-kahe kubiti puhul polnud teada, kuidas seda optimaalselt teha. Uudne on tõhus matemaatiline kirjeldus, mis rakendub põhimõtteliselt suvalise suurusega süsteemidele. Protokoll valmistab sama oleku mitu korda, sümmetriseerib koopiad ja jätab alles ühise osa, säilitades kubitide kvantloomuse. Erinevalt kvantvigade parandusest (quantum error correction, QEC) ei nõua meetod kvantskeemi ümberkujundamist ega struktureeritud koode.",
+    "rakendused": "Meetodit katsetati pilve kaudu IBM-i Marrakeshi ja Bostoni ülijuhtivatel protsessoritel, kus on 156 transmon-kubitti. Protokolli rakendati kuni viiele kahe kubiti oleku koopiale, lisades kontrollitult ka müra. Tulemus vastas teooriale. Rakendusala on müra vähendamine praktilistes kvantarvutustes koos teiste meetoditega, sh QEC-ga.",
+    "voimalused": "Meetod on platvormist sõltumatu, mistõttu saab seda katsetada ka neutraalaatomite ja ioonlõksude süsteemidel. Kuna eksperiment tehti pilves kättesaadaval riistvaral, saavad sarnaseid algoritmilisi ja teoreetilisi töid teha ka ilma oma kvantarvutita teadusrühmad, sh Eesti omad. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tulemused on esialgsed ja väikesemahulised: kaks kubitti ja kuni viis koopiat. Meetod nõuab sama oleku korduvat ettevalmistamist, mis suurendab ressursivajadust. Tuhandete kubitide korreleeritud müra jääb keeruliseks. Järgmine samm on testimine teistel platvormidel ja kombineerimine teiste müravähendusmeetoditega."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T04 ja kvanttehnoloogiad: tekst käsitleb kvantarvutite kubitide müra vähendamist ja katset IBM-i kvantprotsessoritel. Signaali t4 (kvantarvutus ja krüptograafia) ei seota, sest krüptograafiat tekstis ei mainita. TRL 3: tegu on eksperimentaalse kontseptsioonitõestusega väikesemahulisel katsel (kaks kubitti, viis koopiat), mida autorid ise nimetavad esialgseks.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "2466cfc30e40",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "allika_pealkiri": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-09",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 9,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT CSAIL-i TI-mudel tuvastab kontaktivabalt une ajal hingamise põhjal antidepressantide kasutamise. See on olemasolevate tehnoloogiate (raadiosageduslik sensorika ja TI) uudne rakendus vaimse tervise ravi jälgimisel, millel on potentsiaalne mõju digitervisele.",
+   "pealkiri": "Kontaktivaba raadiosensor ja tehisintellekt tuvastavad antidepressantide kasutamist une ajal hingamise järgi",
+   "alapealkiri": "MIT CSAILi mudel tuletab hingamisest ajutegevuse mustrid ja eristab antidepressandiga ning ilma selleta öid umbes 84–87% täpsusega",
+   "kokkuvote": "MIT arvutiteaduse ja tehisintellekti labori (CSAIL) teadlased töötasid välja tehisintellekti mudeli, mis tuvastab magamistoas paikneva kontaktivaba raadiosensori abil mõõdetud hingamisest antidepressantide kasutamise märke. Mudelit testiti 62 606 ööl. See võib aidata jälgida ravist kinnipidamist ilma patsiendi lisapingutuseta, kuid vajab veel prospektiivset kinnitamist.",
+   "kirjeldus": {
+    "ylevaade": "Umbes pooled raske depressiooniga inimestest ei võta kuue kuu möödudes ravimeid ettenähtud viisil. Ravi katkemise märkamine sõltub praegu peamiselt patsiendi enda teatamisest. CSAILi meeskond avaldas ajakirjas Nature Biomedical Engineering süsteemi, mis mõõdab raadiolainete abil rindkere liikumist une ajal ja hindab selle põhjal antidepressandi kasutamist.",
+    "uudsus": "Antidepressandid muudavad und, sh ajutegevust ja kiirete silmaliigutuste (REM) faasi algust. Tavaliselt mõõdetakse neid muutusi elektroentsefalograafiaga (EEG). Mudel õppis samaaegsetest hingamis- ja EEG-andmetest tuletama ajutegevust ainult hingamise põhjal. Teine komponent kasutab seda teadmist ravimi tuvastamiseks. Kahe öö eristamise täpsus oli umbes 84% ja treeningus kasutamata andmestikul 87%. Selektiivsete serotoniini tagasihaarde inhibiitorite (SSRI) puhul ulatus täpsus umbes 90%-ni ja serotoniini ning noradrenaliini tagasihaarde inhibiitorite (SNRI) puhul umbes 95%-ni. Teised psühhiaatrilised ravimid, uneapnoe, kehakaal ega depressioon ise mudelit ei eksitanud.",
+    "rakendused": "Lähiaja rakendustena nähakse psühhiaatri varajast hoiatust võimaliku ravi katkemise kohta ning objektiivset kontrolli kliinilistes uuringutes, kus ravimi vaikne lõpetamine moonutab tõhususe hinnangut. Pikemas plaanis võiks süsteem aidata hinnata ravimi mõju tugevust ja lühendada sobiva antidepressandi leidmiseks kuluvat katse-eksituse perioodi.",
+    "voimalused": "Passiivsed kodused sensorid koos masinõppega pakuvad mitteinvasiivset ja odavamat alternatiivi vereanalüüsidele ning sagedastele kliinikuvisiitidele. Eestile võib see olla huvipakkuv digitervise, kaugseire ja kliiniliste uuringute arendamisel. Seda tuleks hinnata koos andmekaitse ja tervishoiusüsteemi vajadustega.",
+    "valjakutsed": "Uuring oli retrospektiivne ja ravimikasutus põhines andmestikes suures osas patsientide enda teatel. Põhjusliku seose kinnitamiseks on vaja prospektiivset uuringut. Tricükliliste ja atüüpiliste antidepressantide (nt bupropioon) puhul oli täpsus madalam. Süsteem tuletab tundlikku terviseteavet, mistõttu nõuab see patsiendi selgesõnalist teadlikku nõusolekut ja kaitset väärkasutuse eest. Sõltumatu ekspert peab lahendust veel reaalseks kasutuseks mitte valmis olevaks."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01",
+    "T07",
+    "T12"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T01 ja „Tehisintellekt“: tekst kirjeldab tehisintellekti mudelit (AI model), mis õpib hingamisest tuvastama antidepressantide kasutamist. T07 ja „Täiustatud sensortehnoloogiad“: andmeid kogub kontaktivaba sensor, mis mõõdab raadiolainete (wireless signals) abil hingamist. T12: mudel rekonstrueerib hingamisest EEG-ga mõõdetavaid ajutegevuse mustreid ehk tegemist on ajutegevuse mõõtmise asendusmeetodiga. Radari olemasolevaid signaale tekst otseselt ei puuduta. TRL 4: süsteemi on valideeritud suurtel retrospektiivsetel andmestikel ja kodustes tingimustes, kuid prospektiivne uuring puudub ning sõltumatu eksperdi hinnangul pole lahendus reaalseks kasutuseks valmis.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "c9066cbdc016",
+   "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "allika_pealkiri": "New Data Center Demos an Energy-Saving Mode",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-09",
+   "leitud": "2026-12-17",
+   "staatus": "ootel",
+   "issue": 10,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nvidia ja Emerald AI 96 MW andmekeskus vähendab võrgu koormuse ajal energiatarbimist arvutustööde aeglustamise ja edasilükkamise teel, mitte varutoitele lülitudes. See on uudne viis muuta TI-andmekeskused paindlikuks koormuseks ning puudutab otseselt andmekeskuste ja elektrivõrgu integratsiooni, mis on oluline ka Eesti energiasüsteemi ja andmekeskuste arengu jaoks.",
+   "pealkiri": "Energiapaindlik andmekeskus: tehisintellekti arvutuskoormuse juhtimine elektrivõrgu toetamiseks",
+   "alapealkiri": "Nvidia ja Emerald AI 96 MW andmekeskus Aurora vähendab võrgu koormuse tipul tarbimist kuni 20% arvutustööde aeglustamise, peatamise ja edasilükkamise abil",
+   "kokkuvote": "Nvidia ja idufirma Emerald AI ehitavad Põhja-Virginiasse 96-megavatise andmekeskuse Aurora, mis vähendab võrguoperaatori signaali peale elektritarbimist umbes 20%. Varutoite asemel juhib tarkvara Conductor tehisintellekti arvutustöid: paindlikke töid (treenimine, partiipõhine järeldamine) aeglustatakse või lükatakse edasi. Täismahus katsetused algavad 2027. aastal, eesmärk on kiirem võrguühendus ja väiksem taristuvajadus.",
+   "kirjeldus": {
+    "ylevaade": "Tehisintellekti (TI) andmekeskused on muutumas elektrivõrgu suurimaks ja kõige jäigemaks koormuseks. EPRI (Electric Power Research Institute) hinnangul tarbivad andmekeskused USAs umbes 5% elektrist, 2030. aastaks võib see osakaal tõusta 17%-ni. Virginias on osakaal juba üle 20%. Võrguühendust tuleb oodata kuni kümme aastat. Nvidia ja Emerald AI 96 MW andmekeskus Aurora Manassases, mis kuulub PJM Interconnectioni võrgupiirkonda, peaks tööle hakkama 2027. aasta alguses.",
+    "uudsus": "Erinevalt tavapärasest lähenemisest, kus koormuse tipul lülitutakse kohapealsetele diiselgeneraatoritele, vähendab Aurora tarbimist arvutustöö orkestreerimisega. Tarkvara Conductor liigitab ja modelleerib töökoormuste võimsuse ja jõudluse seoseid ning valib, milliseid töid peatada, edasi lükata või aeglustada graafikaprotsessorite (GPU) võimsuspiiranguga. Kiireloomuline interaktiivne järeldamine, näiteks vestlusrobot, jääb puutumata. Seni on tehnoloogiat katsetatud väikeklastritel, sh koos Ühendkuningriigi National Gridiga. Aurora on esimene terve andmekeskuse tasemel demonstratsioon, mis põhineb Nvidia DSX Flex arhitektuuril.",
+    "rakendused": "Rakendused on tarbimise juhtimine võrgu tipukoormuse ajal, kohaliku võrgu ülekoormuse leevendamine ning andmekeskuste kiirem liitmine võrguga ilma uut tootmisvõimsust ootamata. Kaudselt võib see aidata vältida ka võrgu hädaolukorra protseduure.",
+    "voimalused": "PG&E hinnangul võivad paindlikud andmekeskused alandada elektrihindu 1–2% iga lisanduva gigavati kohta, sest olemasolevat võimsust, mis on USAs keskmiselt kasutuses vaid umbes 53%, saab paremini ära kasutada. Eesti jaoks on lähenemine asjakohane, kui kaalutakse andmekeskuste rajamist piiratud võrguvõimsuse tingimustes. Tarbimise paindlikkuse nõue võimaldaks uusi suurtarbijaid liita ilma ulatusliku võrgu laiendamiseta ja vähendada diiselvarutoite kasutamist. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tehnoloogiat ei ole veel suures mahus tõestatud. PJM ootab tegelikke tulemusi. Katsetusi alustatakse 8 MW kaupa märtsis. Ärilise tasuvuse küsimus jääb lahtiseks, sest arvutuse aeglustamine on tavaliselt majanduslikult ebasoodne. Kogukondade vastuseis andmekeskustele püsib: keskkonnaorganisatsioonid nõuavad osariigis andmekeskuste rajamise peatamist. Laiem kasutuselevõtt sõltub Aurora katse tulemustest ning regulatsioonist, näiteks Virginia 2026. aasta energiakavast."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T14",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "7",
+   "kategooriate_pohjendus": "T14 ja energiatehnoloogiad: tekst kirjeldab tarbimise juhtimist võrguoperaatori signaali peale (demand response), mille eesmärk on vähendada tarbimist tipukoormuse ajal 20% ja leevendada võrgu ülekoormust. T01 ja tehisintellekt: juhitakse TI töökoormusi (treenimine, peenhäälestus, järeldamine), mida Conductor modelleerib ja ennustab. TRL 7: väikeklastrite pilootprojektid, sh National Gridiga, on tehtud ning käimas on esimene täismahus demonstratsioon reaalses keskkonnas. Olemasolevaid signaale tekst otseselt ei puuduta; w1 käsitleb elektrikatkestust Baltikumis, mitte andmekeskuste paindlikkust.",
+   "uudsus": 4,
+   "moju": 4
+  },
   {
    "id": "5ce6b624df29",
    "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
@@ -388,6 +717,86 @@
   "5ce6b624df29": "2026-12-16",
   "839693541fc5": "2026-12-16",
   "4cd2acf01a12": "2026-12-16",
-  "7e00d8fcc9ee": "2026-12-16"
+  "7e00d8fcc9ee": "2026-12-16",
+  "da996a3d37b5": "2026-12-17",
+  "9e857ab641c0": "2026-12-17",
+  "45b5718dbe90": "2026-12-17",
+  "de9356a0ebd6": "2026-12-17",
+  "b3c539a98946": "2026-12-17",
+  "b3f09f4bc251": "2026-12-17",
+  "31462bf01d5e": "2026-12-17",
+  "d9435b160c23": "2026-12-17",
+  "1187cc5eb53d": "2026-12-17",
+  "37ea5d43a887": "2026-12-17",
+  "2fc80589fd40": "2026-12-17",
+  "7323f8f46344": "2026-12-17",
+  "416c45f61a52": "2026-12-17",
+  "eafd6274c553": "2026-12-17",
+  "c06be567955a": "2026-12-17",
+  "fdf766723054": "2026-12-17",
+  "aca6f42cda02": "2026-12-17",
+  "78760fa9c9f9": "2026-12-17",
+  "1532c3452ffa": "2026-12-17",
+  "d5e370baf8ec": "2026-12-17",
+  "a7024e454028": "2026-12-17",
+  "71d6c10efa40": "2026-12-17",
+  "3143f3dd24f8": "2026-12-17",
+  "f40ea63fbc83": "2026-12-17",
+  "a7c964b8f40e": "2026-12-17",
+  "1784245402b0": "2026-12-17",
+  "5e0fc4a30a33": "2026-12-17",
+  "a143bbb88021": "2026-12-17",
+  "f7aba161416e": "2026-12-17",
+  "a41c631f72ad": "2026-12-17",
+  "caa922ea108a": "2026-12-17",
+  "c9b987eaec1e": "2026-12-17",
+  "6b37329986e9": "2026-12-17",
+  "9fe1bf636fca": "2026-12-17",
+  "bd311e11d0dd": "2026-12-17",
+  "6ffc5d1a28bd": "2026-12-17",
+  "386c183fcb09": "2026-12-17",
+  "18c7109a7c8e": "2026-12-17",
+  "59377106e8f8": "2026-12-17",
+  "41e3afcc1220": "2026-12-17",
+  "9f07415c960d": "2026-12-17",
+  "2443fe47d4ad": "2026-12-17",
+  "013c5d8f4340": "2026-12-17",
+  "3362af64c316": "2026-12-17",
+  "fff78b3596a3": "2026-12-17",
+  "2466cfc30e40": "2026-12-17",
+  "024c88b8d64d": "2026-12-17",
+  "ae85e8ca46ca": "2026-12-17",
+  "a37920c92225": "2026-12-17",
+  "c2431685fe9b": "2026-12-17",
+  "e5d3209b7348": "2026-12-17",
+  "0a53828ac41d": "2026-12-17",
+  "8d47848fd503": "2026-12-17",
+  "915b17b95162": "2026-12-17",
+  "28ca923624da": "2026-12-17",
+  "704abe9d6f54": "2026-12-17",
+  "5648f03632c8": "2026-12-17",
+  "c9066cbdc016": "2026-12-17",
+  "7bee32cfa5b2": "2026-12-17",
+  "50ad20682c9e": "2026-12-17",
+  "160ab1a8ee20": "2026-12-17",
+  "4732950d7284": "2026-12-17",
+  "56244a10ec31": "2026-12-17",
+  "f2b7b65c5809": "2026-12-17",
+  "1d5afa08b0fa": "2026-12-17",
+  "75e853ec3abb": "2026-12-17",
+  "a0a8d242f167": "2026-12-17",
+  "8041f2c322a2": "2026-12-17",
+  "4975ab8f5aa4": "2026-12-17",
+  "de1a76516dae": "2026-12-17",
+  "141962e5f5f6": "2026-12-17",
+  "edeeb5c7d070": "2026-12-17",
+  "6467767246b4": "2026-12-17",
+  "27d63f779c7a": "2026-12-17",
+  "37527ab1d38f": "2026-12-17",
+  "3746f4b3b7a8": "2026-12-17",
+  "0a011e943999": "2026-12-17",
+  "bb02a3c8bf0a": "2026-12-17",
+  "08cbd36b9d46": "2026-12-17",
+  "559b0dd3b70d": "2026-12-17"
  }
 }
