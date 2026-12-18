@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-17T11:47:51+00:00",
+ "uuendatud": "2026-12-18T11:22:51+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 80,
-  "signaale": 9,
+  "hinnatud": 67,
+  "signaale": 5,
   "vigu": 0,
   "kasutus": {
-   "sisend": 34429,
-   "valjund": 29543,
-   "vahemalust": 114958,
-   "paringuid": 89
+   "sisend": 25731,
+   "valjund": 19564,
+   "vahemalust": 84668,
+   "paringuid": 72
   }
  },
  "vood_staatus": {
@@ -268,12 +268,12 @@
    "uusi": 8
   },
   "Phys.org – tehnoloogia": {
-   "ok": true,
-   "uusi": 10
+   "ok": false,
+   "viga": "HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai"
   },
   "TechXplore": {
-   "ok": true,
-   "uusi": 10
+   "ok": false,
+   "viga": "HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai"
   },
   "Nature": {
    "ok": true,
@@ -309,6 +309,186 @@
   }
  },
  "signaalid": [
+  {
+   "id": "b520a24ca34e",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "allika_pealkiri": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-18",
+   "staatus": "ootel",
+   "issue": 12,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Bakterite abil kasvatatud biolagunev materjal, mis on tugevuselt metallidega võrreldav ning samas painduv ja läbipaistev, on teaduslik läbimurre biomaterjalide valdkonnas ja võimalik plastiku asendaja. Tegu on varajase teadusarendusega ning tööstusliku mastaabi kohta tekstis tõendeid pole, mistõttu on hinnang mõõdukas.",
+   "pealkiri": "Bakterite kasvatatud joondatud tselluloos: dünaamiline biosüntees loob metalliga võrreldava tugevusega biolagunevaid lehti",
+   "alapealkiri": "Pöörlev bioreaktor suunab bakterite liikumist ja võimaldab lisada nanomaterjale juba kasvufaasis",
+   "kokkuvote": "Rice'i ja Houstoni ülikooli teadlased töötasid välja dünaamilise biosünteesi (dynamic biosynthesis) meetodi, millega bakterid kasvatavad joondatud tselluloosikiududest lehti tõmbetugevusega kuni 436 MPa. Boornitriidi nanolehtede lisamisel tõusis tugevus ligikaudu 553 MPa-ni ja soojusjuhtivus kolmekordistus. Materjal on painduv, läbipaistev ja biolagunev ning võib asendada plaste.",
+   "kirjeldus": {
+    "ylevaade": "Uuring avaldati ajakirjas Nature Communications. Bakteriaalne tselluloos on taastuv ja biolagunev materjal, kuid selle kiud kasvavad tavaliselt juhuslikes suundades, mis piirab tugevust. Teadlased lahendasid selle pöörleva bioreaktoriga, mis vedeliku liikumise kaudu suunab tselluloosi tootvate bakterite liikumist ja seeläbi kiudude ladestumise suunda.",
+    "uudsus": "Erinevalt materjali järeltöötlusest kontrollitakse kiudude joondumist kasvu ajal. Joondatud tselluloosi nanofibrillidest lehtede tõmbetugevus ulatus 436 megapaskalini (MPa). Boornitriidi nanolehtede lisamine kasvu ajal andis hübriidmaterjali tugevusega umbes 553 MPa (ligi 27% enam) ja kolm korda kiirema soojuse hajutamisega. Joondamine ja omaduste kohandamine toimuvad ühes etapis, mistõttu autorid peavad meetodit skaleeritavaks platvormiks.",
+    "rakendused": "Autorid näevad kasutust pakendites, tekstiilides, konstruktsioonielementides, keskkonnasõbralikus elektroonikas, energiasalvestussüsteemides ja soojushaldustehnoloogiates. Soojust hajutav hübriid sobiks eriti elektroonikasse.",
+    "voimalused": "Meetod võib vähendada sõltuvust naftapõhistest plastidest ning seotud mikroplasti ja ohtlike lisaainete (nt BPA, ftalaadid) probleeme. Eesti jaoks võib see pakkuda huvi materjaliteaduse, biotehnoloogia ja pakenditööstuse ühisarenduseks ning sobituda jätkusuutlike materjalide ja biomajanduse suundadega; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tulemused on laboritasemel; artikkel rõhutab, et kasu sõltub sellest, kas tootmistehnikat õnnestub tööstuslikult rakendada. Tekst ei esita andmeid tootmiskulude, kasvukiiruse, lehtede suuruse ega pikaajalise vastupidavuse kohta. Edasine areng eeldab bioreaktori skaleerimist ja rakenduspõhist katsetamist."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T10",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T10 ja Biotehnoloogiad: tekst kirjeldab bakterite kasutamist materjali tootmiseks bioreaktoris („bacteria could become microscopic factories“). T18 ja Täiustatud materjalid: tselluloosi nanofibrillid, boornitriidi nanolehed ja biopõhine plastialternatiiv. STEEPV Tehnoloogiline, sest fookus on uuel tootmismeetodil. TRL 3: laboris tõestatud omadused, tööstuslik rakendamine on veel tingimuslik („If the manufacturing technique can be successfully adopted on an industrial scale“). Radari signaalidega otsest seost pole.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "64911532ff46",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+   "allika_pealkiri": "A clever physics trick could capture the sunlight that solar panels miss",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-18",
+   "staatus": "ootel",
+   "issue": 13,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teaduslik lähenemine, mis muudab grafeeni magnetvälja ja pinge abil tõhusamaks valgust koguvaks materjaliks ning võimaldaks kasutada infrapunavalgust, mida räni-päikesepaneelid ei muunda. Tegu on varajase faasi uudse teadustulemusega, mille praktiline rakendatavus on veel tõendamata.",
+   "pealkiri": "Grafeenil põhinev infrapunavalguse muundamine elektriks: magnetväli ja elektrilised potentsiaalibarjäärid füüsiliste servade asemel",
+   "alapealkiri": "HZDR teoreetiline lahendus võiks võimaldada kasutada päikesespektri osa, mida ränipõhised päikesepatareid ei muunda",
+   "kokkuvote": "Helmholtz-Zentrum Dresden-Rossendorfi teadlased pakuvad teoreetiliselt välja grafeenil põhineva valguse muundamise meetodi. Selles eraldavad magnetväli ja reguleeritavad elektrilised barjäärid valguse neeldumisel tekkivad laengukandjad. Lähenemine võiks võimaldada muundada elektriks infrapunavalgust, mida ränipõhised päikeseelemendid ei kasuta. Seda võiks rakendada ka sensorites ja ümberseadistatavas elektroonikas. Eksperimentaalne kontrollimine on alles kavandamisel.",
+   "kirjeldus": {
+    "ylevaade": "Grafeen on ühe süsinikuaatomi paksune kiht, mis juhib elektrit väga hästi. Valguse muundamine elektriks on sellel materjalil siiski keeruline, sest grafeenil puudub keelutsoon (bandgap). Ilma selleta on valguse neeldumisel tekkivaid elektrone ja auke raske eraldada. HZDR uurijad avaldasid ajakirjas Physical Review Applied teoreetilise lahenduse. Selles kasutatakse grafeeniga risti olevat magnetvälja ja kitsaid metallelektroode isolatsioonikihi peal või all. Elektroodidele rakendatud pinge tekitab potentsiaalibarjäärid, mis suunavad elektronid ja augud eri kontaktidele.",
+    "uudsus": "Varasemad katsed põhinesid grafeeni lõikamisel või voltimisel, et tekitada füüsilised servad. Neid on keeruline valmistada ja suurtele pindadele laiendada. Uues lahenduses asendavad füüsilisi servi reguleeritavad elektrilised „piirded“. Süsteemi saab pinge muutmise või üksikute elektroodide aktiveerimisega kohandada eri valgusenergiatele ilma grafeeni ennast muutmata. Elektroodimassiivid võiksid võimaldada laiendamist suurematele grafeenilehtedele.",
+    "rakendused": "Peamine kavandatav rakendus on päikeseelemendid, mis muundavad elektriks madalaenergilist infrapunakiirgust. Lisaks on võimalikud nähtava ja infrapunavalguse sensorid ning ümberseadistatavate laengukanalitega grafeenielektroonika.",
+    "voimalused": "Tekstis märgitakse, et vajalikud komponendid on juba olemas. Magnetvälja tugevusest umbes 0,1 teslat piisaks ja selle saab tekitada püsimagnetitega, pingeid on vaja mõne voldi ulatuses. Neeldumist saaks parandada mitme grafeenikihi virnastamise ja peeglite lisamisega. Eesti jaoks võib signaal pakkuda huvi materjaliteaduse, fotoonika ja sensoritehnoloogia uurimisrühmadele kui võimalik koostöö- või jälgimisvaldkond. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Lahendus on praegu ainult teoreetiline ja arvutustel põhinev. Barjäärid peavad olema piisavalt laiad ja kõrged ning elektroodide vahekaugus peab vastama laengukandjate ringtrajektooride suurusele mikromeetri skaalal. Tõhusust ja praktilist kasutatavust pole veel katseliselt näidatud. HZDR kavandab seadme ehitamist ja katsetamist. Positiivset ootust toetavad varasemad füüsiliste servadega katsed, mis kinnitasid teoreetilist ennustust."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18",
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Energiatehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T18 ja täiustatud materjalid: tehnoloogia keskmes on grafeen kui valgust koguv materjal. T06: tekstis mainitakse grafeenipõhist elektroonikat ja optilisi sensoreid ehk elektroonika- ja optoelektroonikakomponente. Energiatehnoloogiad: peamine rakendus on infrapunavalgust muundavad päikeseelemendid. Täiustatud sensortehnoloogiad: tekstis nimetatakse nähtava ja infrapunavalguse sensoreid. Radari signaalidega otsest seost ei ole. TRL 2: tegemist on teoreetiliselt sõnastatud kontseptsiooniga, mille katseline kontroll on alles kavandamisel.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "dcf3fbe2b999",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+   "allika_pealkiri": "New plastic uses atomic chaos to block heat without sacrificing strength",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-12",
+   "leitud": "2026-12-18",
+   "staatus": "ootel",
+   "issue": 14,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teaduslik läbimurre materjaliteaduses: aatomitasandi võnkumiste häirimisega saavutatakse plastides madal soojusjuhtivus ja tulekindlus ilma mehaanilisi omadusi ohverdamata. Võimalikud rakendused ulatuvad energiatõhusast ehitusest kosmosetehnikani, kuid tegemist on varajase uurimistulemusega.",
+   "pealkiri": "Vibratsioonitehnikaga poorivaba soojusisolatsiooniga plast: soojusjuhtivuse vähendamine aatomitasandi võnkumiste häirimise kaudu",
+   "alapealkiri": "UMass Amhersti teadlased vähendasid polümeerhübriidi soojusjuhtivust 17% ilma poore lisamata, säilitades materjali tugevuse, painduvuse ja leegikindluse",
+   "kokkuvote": "Massachusettsi Ülikooli Amhersti (UMass Amherst) teadlased näitasid, et polümeeri soojusjuhtivust saab vähendada aatomite koordineeritud võnkumisi häirides, ilma materjali poore lisamata. Polüuretaani ja tetrahüdroksüdeoksübensoiintriasooli hübriid juhtis soojust 17% vähem, jäi tihedaks ja painduvaks ning oli leegiaeglustav. Võimalikud rakendused ulatuvad skafandritest energiatõhusate hooneteni.",
+   "kirjeldus": {
+    "ylevaade": "Soojusjuhtivus näitab, kui kergesti soojus materjalis liigub. Tavaliselt parandatakse isolatsiooni õhutaskutega, kuid plastides nõrgendab see materjali ja raskendab tootmist. Yanfei Xu juhitud uurimisrühm uuris, kas isolatsiooni saab parandada poore loomata, mõjutades aatomite võnkumisi, mis soojust edasi kannavad. Tulemused avaldati ajakirjas Materials Horizons.",
+    "uudsus": "Uudne on vibratsioonitehnika (vibrational engineering) kasutamine: soojusülekandeks kättesaadavate võnkerežiimide tihedust vähendatakse, mistõttu energia edasikandumine muutub ebaefektiivseks. Katsetes polüuretaani ja tetrahüdroksüdeoksübensoiintriasooli polümeerhübriidiga vähenes soojusjuhtivus 17%. Materjal jäi tihedaks, mehaaniliselt painduvaks ja leegiaeglustavaks. Autorite sõnul on peamine tulemus uue soojusjuhtivuse kontrollimehhanismi tuvastamine, mitte vähenemise ulatus.",
+    "rakendused": "Allika järgi võimalikud rakendused on kerge isolatsioon skafandritele, kosmoselaevade termokaitsesüsteemid ning ehitusmaterjalid, mis vähendavad kütte- ja jahutuskadusid. Uuringut rahastas ka USA föderaalne lennuamet (FAA), mis viitab huvile lennunduse tuleohutuse vastu.",
+    "voimalused": "Mehhanism võib anda aluse uue põlvkonna isoleerivatele plastidele, mis ühendavad tuleohutuse ja tugevuse. Eesti jaoks võib see olla huvipakkuv materjaliteaduse ja polümeeriuuringute rühmadele ning ehitussektorile, kus hoonete energiatõhusus on oluline; seire on asjakohane ka kosmose- ja kaitsetööstuse materjalivajaduste kontekstis.",
+    "valjakutsed": "Saavutatud 17% vähenemine on autorite endi hinnangul tagasihoidlik ja tulemused on varajases laboristaadiumis. Teadmata on tootmise skaleeritavus, kulud, pikaajaline vastupidavus ja võrdlus olemasolevate isolatsioonimaterjalidega. Edasine areng sõltub sellest, kas mehhanismi abil õnnestub soojusjuhtivust oluliselt rohkem vähendada ja seda teistele polümeeridele laiendada."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T18 ja kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt“: tekst kirjeldab uudset polümeerhübriidmaterjali, mille soojusjuhtivust vähendati võnkerežiimide piiramise kaudu („Suppressing thermal transport in nonporous polymer hybrids“). STEEPV on tehnoloogiline, kuna tegemist on materjaliteadusliku avastusega. Kosmoserakendusi (skafandrid, kosmoselaevade termokaitse) mainitakse vaid võimaliku tulevase kasutusena, seetõttu kosmosekategooriat ei valitud. Olemasolevaid radari signaale tekst otseselt ei puuduta. TRL 3: mehhanism on katseliselt tõendatud laboris („initial experiments“), rakendusprototüüpe pole. Uudsus 3, kuna mehhanism on uus, kuid tulemus tagasihoidlik; mõju 2 varajase staadiumi ja 17% efekti tõttu.",
+   "uudsus": 3,
+   "moju": 2
+  },
+  {
+   "id": "6b4ab116e5c0",
+   "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+   "allika_pealkiri": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-07",
+   "leitud": "2026-12-18",
+   "staatus": "ootel",
+   "issue": 15,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teaduslik läbimurre: senini suurima objekti kvantoleku lähedale viimine (squeezing) on uus eksperimentaalne võimekus, mis võib edendada kvantsensoreid ja gravitatsiooni uurimist kvanttasandil. Tegemist on varajase alusteadusega ning otsene rakendusmõju on veel ebaselge.",
+   "pealkiri": "Tingimuslik kvantpigistamine (conditional squeezing) viis senisest suurima mehaanilise objekti peaaegu kvantolekusse",
+   "alapealkiri": "MIT ja partnerite katses viidi umbes 70 mikromeetri pikkune konsool mõõtmise teel kvantpõhioleku lähedale, mis loob eelduse uurida gravitatsiooni mõju kvantobjektidele",
+   "kokkuvote": "MIT, Louisiana osariigi ülikooli ja Arizona ülikooli teadlased teatasid ajakirjas Nature Physics, et viisid inimsilmaga eristatava suurusega mehaanilise konsooli peaaegu kvantpigistatud olekusse. Objekt on tuhat korda suurem varem kasutatud nanoosakestest. Meetod põhineb pideval optilisel mõõtmisel ja Wieneri filtreerimisel ning on mõeldud tulevasteks katseteks kvantgravitatsiooni uurimisel.",
+   "kirjeldus": {
+    "ylevaade": "Uurijad valmistasid peegeldavatest kihtidest umbes 70 mikromeetri pikkuse pulgakommi kujulise konsooli (cantilever), jahutasid selle umbes 50 kelvinini ja paigutasid optilisse resonaatorisse (optical cavity). Laservalgus peegeldus konsoolilt tuhandeid kordi, andes pideva andmevoo selle nihke kohta. Nihke müra vähendati peaaegu kvantpõhiolekuni: tuhandetest energiakvantidest jäi alles vaid mõni.",
+    "uudsus": "Tingimuslikku kvantpigistamist on varem rakendatud nanomõõtmeliste osakeste puhul; nüüd tehti seda mikromeetri mõõtkavas ehk umbes 1000 korda suurema objektiga. Uudne on, et mõõtmist ennast kasutatakse mehaanilise oleku ettevalmistamiseks, mitte ainult vaatlemiseks. Klassikaliste signaalide jaoks loodud Wieneri filtreerimine (Wiener filtering) laiendati kvantsignaalidele: kvanttagasimõju (back-action) suunati peamiselt impulsile, et vähendada nihke määramatust.",
+    "rakendused": "Allikas toob peamise rakendusena välja alusuuringud: massiivsete objektide viimine kvantolekusse, et katseliselt kontrollida, kas ja kuidas mõjutab gravitatsioon kvantobjekte ning kas gravitatsioon on kvantloomuga. Konkreetseid tööstuslikke rakendusi tekst ei nimeta.",
+    "voimalused": "Tulemus avab tee katseteks kvantmehaanika ja klassikalise füüsika piiri ning kvantmehaanika ja gravitatsiooni vahelise vastuolu uurimiseks. Eestile on see eelkõige kvantfüüsika ja optika alusuuringute suundumuse signaal, mida tasub jälgida kvanttehnoloogiate teadustöö ja rahvusvahelise koostöö kavandamisel; otsest majanduslikku rakendust allikas ei kirjelda.",
+    "valjakutsed": "Olek on alles „peaaegu“ kvantolek: autorite sõnul jäädi põhiolekust veel veidi kaugele. Katse nõuab spetsiaalset jahutust, optilist resonaatorit ja täpset materjalitootmist. Edasine plaan on rakendada meetodit veelgi suurematele objektidele ja saavutada tugevam pigistus; sõltumatu ekspert peab seda tõenäoliseks, kuid gravitatsiooni mõju mõõtmine kvantskaalal on veel tulevikukatsete küsimus."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T04 ja ELi valdkond „Kvanttehnoloogiad“ valiti, sest tekst kirjeldab objekti viimist kvantpigistatud olekusse kvanttagasimõju ja kvantmõõtmise abil („conditional quantum squeezing“, „quantum ground state“). STEEPV on tehnoloogiline, kuna tegemist on füüsikakatse ja mõõtemeetodi arendusega. Olemasolevaid radarisignaale ei seotud: t4 käsitleb kvantarvutust ja krüptograafiat, mida tekst ei puuduta. TRL 2, sest tegu on alusuuringuga, mille eesmärk on tulevased gravitatsioonikatsed, ilma kirjeldatud tehnoloogilise rakenduseta.",
+   "uudsus": 3,
+   "moju": 2
+  },
+  {
+   "id": "b77c9e3e0bb0",
+   "url": "https://novaator.err.ee/1610224726/openai-seljatas-vaidetavalt-mitu-matemaatika-kuulsat-probleemi",
+   "allika_pealkiri": "OpenAI seljatas väidetavalt mitu matemaatika kuulsat probleemi",
+   "voog": "ERR Novaator",
+   "kuupaev": "2026-12-15",
+   "leitud": "2026-12-18",
+   "staatus": "ootel",
+   "issue": 16,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Kui TI tõestused kuulsatele arvuteooria probleemidele (abc-hüpotees, laiendatud Riemanni hüpotees) peavad paika, oleks see murranguline samm tehisaru teadusliku võimekuse arengus. Tööd on aga alles eeltrükid, mida teised matemaatikud pole kontrollinud, ja osa formaalse kontrolli faile puudub, mistõttu on hinnang konservatiivne.",
+   "pealkiri": "Tehisintellekt kui matemaatiline uurija: OpenAI väidab end tõestanud abc-, Riemanni ja Schanueli hüpoteese",
+   "alapealkiri": "Eeltrükid on veel sõltumatult kontrollimata ning osa tõestuste juurest puudub formaalset arvutikontrolli võimaldav Lean-fail",
+   "kokkuvote": "OpenAI avaldas eeltrükid, milles ettevõtte tehisintellekt kirjeldab mitme kuulsa arvuteooria probleemi tõestust, sh abc-, laiendatud Riemanni, Vojta tugeva ja Schanueli hüpoteesi kohta. Tõestused tuginevad arvutuskeerukuse geomeetrilistele mõõdupuudele. Sõltumatu kontroll on pooleli ja raskendatud, sest osa töid on ilma formaalkeelse Lean-failita ning nende sõnastus on ebatavaline.",
+   "kirjeldus": {
+    "ylevaade": "OpenAI avaldas detsembris 2026 eeltrükid, milles ettevõtte tehisintellekt (TI) kirjeldab abc-hüpoteesi, laiendatud Riemanni hüpoteesi, Paul Vojta tugeva hüpoteesi ja Stephen Schanueli transtsendentsete arvude hüpoteesi tõestusi. Konkurent Anthropic väidab samuti, et on lahendanud Riemanni, abc- ja Vojta hüpoteesi, kuid pole abc- ja Vojta hüpoteesi kohta tõendeid avaldanud.",
+    "uudsus": "Uudne on tulemuste ühtne tervik ja meetod: OpenAI hiljutistes töödes kirjeldatud geomeetrilised mõõdupuud, mis hindavad arvutusahelate ja tensorite (mitmemõõtmeliste arvutabelite) keerukust, rakenduvad nüüd ka arvuteooria tõestustele, tõlkides täisarvuküsimused polünoomide keelde. Matemaatik Taylor Dupuy arvanuks veel aasta tagasi, et Vojta tugeva hüpoteesini jõutakse alles 200 aasta pärast. OpenAI rõhutab, et abc-tõestus ei sõltu Mochizuki vaidlustatud teooriatest.",
+    "rakendused": "Peamine rakendus on TI kasutamine puhta matemaatika uurimistöös: hüpoteeside tõestamine, uute seoste leidmine arvuteooria, algebralise geomeetria ja keerukusteooria vahel ning tõestuste keerukuse mõõtmine.",
+    "voimalused": "Kui tulemused kinnituvad, võib see kiirendada fundamentaalteadust ja anda transtsendentsete arvude teooriale uue alguse. Eestile tähendab see võimalust siduda matemaatika- ja informaatikauuringud TI-tööriistade ning formaalse tõestuskontrolli (nt Lean) oskustega, et osaleda tulemuste kontrollimisel ja TI-põhise teaduse arendamisel.",
+    "valjakutsed": "Tulemused on kontrollimata eeltrükid. Osa 12. detsembri käsikirjadest on ilma Lean-failita, mis võimaldaks tõestust sammhaaval arvutiga kontrollida; tekst on hägune ja arvuteooriale ebatavalises keeles. Joseph Oesterlé suhtub töödesse umbusklikult. Inimeste võime TI argumente kontrollida jääb maha; kuni kinnitust pole, loetakse hüpoteesid lahendamata. Ettevõtete võidujooks soodustab tõendamata väiteid."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "teadmata",
+   "kategooriate_pohjendus": "T01 ja ELi valdkond „Tehisintellekt”: tekstis kirjeldab OpenAI tehisaru kuulsate arvuteooria probleemide tõestusi ning OpenAI ja Anthropic võistlevad TI abil hüpoteese lahendada. STEEPV „Tehnoloogiline”, sest keskmes on TI võimekuse areng teadustöös. TRL teadmata, kuna tegemist on kontrollimata eeltrükkidega teadustulemustega, mitte tehnoloogia valmidust hindava rakendusega. Olemasolevatest signaalidest ükski (nt t1 teenused, t2 tugitegevuste agendid) ei puuduta otseselt TI-põhist matemaatilist uurimistööd. Uudsus 5 väidetava murrangulisuse tõttu; mõju 3, sest tulemused on kinnitamata ja otsene majanduslik mõju piiratud.",
+   "uudsus": 5,
+   "moju": 3
+  },
   {
    "id": "de1a76516dae",
    "url": "https://novaator.err.ee/1610227285/kolm-soltumatut-laborit-kinnitasid-vee-kulmumispunkti-lahedal-ulijuhtivust",
@@ -797,6 +977,73 @@
   "0a011e943999": "2026-12-17",
   "bb02a3c8bf0a": "2026-12-17",
   "08cbd36b9d46": "2026-12-17",
-  "559b0dd3b70d": "2026-12-17"
+  "559b0dd3b70d": "2026-12-17",
+  "256b76e9a4fd": "2026-12-18",
+  "b520a24ca34e": "2026-12-18",
+  "e1b9743b0adf": "2026-12-18",
+  "64911532ff46": "2026-12-18",
+  "92179a827a0f": "2026-12-18",
+  "615ebd96dfc0": "2026-12-18",
+  "dcf3fbe2b999": "2026-12-18",
+  "08b5e423f605": "2026-12-18",
+  "ea196ac39a58": "2026-12-18",
+  "4d089cac029e": "2026-12-18",
+  "78c9c63f3aa8": "2026-12-18",
+  "92e204dc8608": "2026-12-18",
+  "ae2ead4d76a3": "2026-12-18",
+  "4349a8f51f50": "2026-12-18",
+  "3cc2202b044e": "2026-12-18",
+  "9fba0a342f7a": "2026-12-18",
+  "ceb8840a216c": "2026-12-18",
+  "845532c7a8b9": "2026-12-18",
+  "3fde582b9bd4": "2026-12-18",
+  "32a875c1610e": "2026-12-18",
+  "a57d7a2719ee": "2026-12-18",
+  "aee47153059f": "2026-12-18",
+  "16eb969f6d4d": "2026-12-18",
+  "2fae384b91d0": "2026-12-18",
+  "a21a21119bfe": "2026-12-18",
+  "c791e80a7904": "2026-12-18",
+  "4f53b7c642df": "2026-12-18",
+  "cddc2eba7a2d": "2026-12-18",
+  "5b1833f70796": "2026-12-18",
+  "b5c44bff1a21": "2026-12-18",
+  "73a63207adbb": "2026-12-18",
+  "6b4ab116e5c0": "2026-12-18",
+  "4f81a33103c5": "2026-12-18",
+  "3d5dbc7f49e8": "2026-12-18",
+  "687bc979a324": "2026-12-18",
+  "43560fdc0124": "2026-12-18",
+  "70c82f599921": "2026-12-18",
+  "466db88afb32": "2026-12-18",
+  "ad8ab30bcfe6": "2026-12-18",
+  "977b13d55e77": "2026-12-18",
+  "e6baf3b50899": "2026-12-18",
+  "f5a5be7787a2": "2026-12-18",
+  "4593d3438e29": "2026-12-18",
+  "5782c1f21386": "2026-12-18",
+  "aa8069dc547f": "2026-12-18",
+  "7c0a91ae8467": "2026-12-18",
+  "3e9bcca0015c": "2026-12-18",
+  "d57d14b94c2a": "2026-12-18",
+  "caec917bc2b4": "2026-12-18",
+  "cd79f07b6fdc": "2026-12-18",
+  "cdf653a6bfd5": "2026-12-18",
+  "2057466f8d79": "2026-12-18",
+  "6048fb60ed9a": "2026-12-18",
+  "f45668f6df2a": "2026-12-18",
+  "411103553ae2": "2026-12-18",
+  "266697b8ff4e": "2026-12-18",
+  "9dc0e17929ce": "2026-12-18",
+  "5e0c31a7ab77": "2026-12-18",
+  "8560a7819a20": "2026-12-18",
+  "8662125167c1": "2026-12-18",
+  "2fd250890cc3": "2026-12-18",
+  "3b0253685f00": "2026-12-18",
+  "e7769363fcab": "2026-12-18",
+  "b77c9e3e0bb0": "2026-12-18",
+  "fc40bb9ac383": "2026-12-18",
+  "aede9307ad36": "2026-12-18",
+  "21230e97b585": "2026-12-18"
  }
 }
