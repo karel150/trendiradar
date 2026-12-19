@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-18T11:22:51+00:00",
+ "uuendatud": "2026-12-19T10:50:57+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 67,
+  "hinnatud": 56,
   "signaale": 5,
   "vigu": 0,
   "kasutus": {
-   "sisend": 25731,
-   "valjund": 19564,
-   "vahemalust": 84668,
-   "paringuid": 72
+   "sisend": 24673,
+   "valjund": 19394,
+   "vahemalust": 73382,
+   "paringuid": 61
   }
  },
  "vood_staatus": {
@@ -285,7 +285,7 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 5
+   "uusi": 1
   },
   "IEEE Spectrum": {
    "ok": true,
@@ -300,8 +300,8 @@
    "uusi": 5
   },
   "ERR Novaator": {
-   "ok": true,
-   "uusi": 8
+   "ok": false,
+   "viga": "403 Client Error: Forbidden for url: https://novaator.err.ee/rss"
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
@@ -309,6 +309,190 @@
   }
  },
  "signaalid": [
+  {
+   "id": "6c0f5ffbbce0",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "allika_pealkiri": "Your voice may reveal how fast your brain and body are aging",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-18",
+   "leitud": "2026-12-19",
+   "staatus": "ootel",
+   "issue": 17,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Tehisintellektil põhinev kõne analüüs bioloogilise vananemise ja kognitiivse tervise biomarkerina on uudne rakendus. Seda toetavad ligi 3000 inimese andmed ning sellel on potentsiaali odava ja mitteinvasiivse dementsuse sõeltestina. Tegemist on siiski varajase uurimistulemusega ilma kliinilise valideerimiseta.",
+   "pealkiri": "Tehisintellektil põhinev „kõnekell” hindab kõne järgi aju ja keha bioloogilist vananemist",
+   "alapealkiri": "Masinõppemudel seostab kõne vanusevahe aju vanuse, epigeneetilise vananemise, kognitiivse võimekuse, dementsuse ja sotsiaalsete raskustega",
+   "kokkuvote": "Trinity College Dublini juhitud uuring tutvustas masinõppel põhinevat „kõnekella” (speech clock), mis hindab kõne sadade tunnuste põhjal inimese vanust. Hinnangulise ja tegeliku vanuse vahe oli seotud aju ja epigeneetilise vananemise, kognitiivse võimekuse, dementsuse ning kuhjunud sotsiaalsete raskustega. Meetod on odav ja mitteinvasiivne, kuid pole veel diagnostikavahend.",
+   "kirjeldus": {
+    "ylevaade": "Ajakirjas Science Advances avaldatud uuringus analüüsiti 2928 hispaaniakeelse osaleja kõnet Argentinas, Tšiilis, Colombias, Mehhikos ja Peruus. Osalejate seas olid terved täiskasvanud ning kerge kognitiivse kahjustuse, Alzheimeri tõve ja frontotemporaalse dementsuse eri vormidega inimesed. Masinõppemudel hindas kõne põhjal vanust ning arvutas kõne vanusevahe (speech age gap) ehk erinevuse tegeliku vanusega.",
+    "uudsus": "Ühe häältunnuse asemel kasutati sadu tunnuseid: kõnetempo, pausid, helikõrgus, emotsionaalne väljendus, sõnavara, tähenduse edasiandmise täpsus ja mõtete organiseerimine. Koondnäitaja eristas kliinilisi rühmi paremini kui üksiktunnused. Kõne vanusevahe oli seotud kuvamisel põhineva aju vanusega, kolme DNA metüülimiskellaga, mittekeeleliste kognitiivsete testidega ning Alzheimeri patsientidel vereplasma p-tau217 biomarkeri tasemega.",
+    "rakendused": "Võimalik kasutus on bioloogilise vananemise ja ajutervise seire, mis täiendaks kalleid meetodeid, nagu magnetresonantstomograafia (MRT), vereanalüüsid ja molekulaarsed laboritestid. Kõnesalvestisi saab koguda kaugelt, korduvalt, mitteinvasiivselt ja väikese kuluga, mis on oluline piirkondades, kus kõrgtehnoloogiline diagnostika pole kättesaadav.",
+    "voimalused": "Tekst näitab, et vananemise biomarkerid ei pea tingimata tuginema kallitele tehnoloogiatele. Eestile, kus rahvastik vananeb, võib selline odav ja skaleeritav seiremeetod pakkuda huvi kaugtervishoiu ja ennetuse arendamisel; selleks oleks vaja eestikeelset valideerimist, sest uuring hõlmas vaid hispaaniakeelseid osalejaid.",
+    "valjakutsed": "Teadlaste sõnul ei ole kõnekell veel dementsuse diagnostikavahend. Läbilõikeuuring ei võimalda öelda, kas vanemana kõlav kõne ennustab tulevast kognitiivset langust. Enne kliinilist kasutust on vaja pikaajalisi jälgimisuuringuid, valideerimist teistes keeltes ja kultuurides ning tõhususe hindamist loomulikes igapäevastes kõneolukordades."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01",
+    "T11"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [
+    "s4"
+   ],
+   "trl": "3",
+   "kategooriate_pohjendus": "T01 ja „Tehisintellekt”: kõnekell kasutab masinõpet sadade kõnetunnuste põhjal vanuse hindamiseks. T11: meetodit käsitletakse täppisdiagnostika suunana, mis seostub p-tau217 biomarkeri ja dementsuse fenotüüpide eristamisega. s4: tekst rõhutab vananemise odavat ja skaleeritavat seiret, mis puudutab otseselt rahvastiku vananemisega seotud tervisevajadusi. TRL 3: tegemist on läbilõikelise teadusuuringuga, mida pole veel pikaajaliselt ega eri keeltes valideeritud.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "4d60be4de732",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+   "allika_pealkiri": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-11",
+   "leitud": "2026-12-19",
+   "staatus": "ootel",
+   "issue": 18,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Juhuslik teaduslik avastus, et teemanttipp suudab väga kuumakindla metalli struktuuri toatemperatuuril ümber korraldada, on uudne materjaliteaduse läbimurre. Sellel võib olla rakendusi materjalide parandamisel ja järgmise põlvkonna mikrokiipide arendamisel, kuid tegemist on varajase uurimisfaasiga.",
+   "pealkiri": "Molübdeeni rekristalliseerimine toatemperatuuril nanoindenteeri abil",
+   "alapealkiri": "Teemanttipuga tekitatud lokaalne surve asendab tavapärast ligikaudu 1000 °C kuumtöötlust ja võib aidata arendada järgmise põlvkonna kiipide ühendusi",
+   "kokkuvote": "Rochesteri Ülikooli ja Technioni teadlased avastasid juhuslikult, et nanoindenteeri (nanoindenter) teemanttipu surumine molübdeeni pinda mõne nanomeetri sügavusele tekitab toatemperatuuril uusi kristallitera. Tavaliselt nõuab see ligikaudu 1000 °C kuumutamist. Meetod võimaldaks parandada materjali lokaalseid defekte ja toetada molübdeeni kasutamist kiipide ühendustes vase asemel.",
+   "kirjeldus": {
+    "ylevaade": "Molübdeen talub üle 2600 °C ja seda kasutatakse tuumareaktorites, reaktiivmootorite turbiinilabades ja raketidüüsides. Uute kristalliterade tekitamine ehk rekristallisatsioon (recrystallization) nõuab tavaliselt metalli kuumutamist ligikaudu 1000 °C-ni. Uuring avaldati ajakirjas Proceedings of the National Academy of Sciences (PNAS) ja seda rahastas USA Riiklik Teadusfond (NSF).",
+    "uudsus": "Laborikatsed ja arvutisimulatsioonid näitasid, et nanoindenteeri teemanttipp tekitab väikesel pinnal suure surve, mille tulemusel tipp tungib järsult pinda (nn pop-in). Selle hetkega tekivad materjalis uued kristallterad. Surve suurendamisel need kaovad, kuid katse peatamine kohe pärast pop-in'i säilitab rekristalliseerunud struktuuri mikroskoopilises piirkonnas. Tegemist on varem tundmatu pingest tingitud mehhanismiga.",
+    "rakendused": "Meetodiga saaks parandada lokaalseid defekte või muuta suurema molübdeenidetaili üksikute piirkondade omadusi ümbritsevat materjali muutmata. Pooljuhitööstuses uuritakse molübdeeni vase asendajana kiipide ühendustes (interconnects), sest vase elektritakistus nanomõõtmetes suureneb, molübdeenil aga mitte.",
+    "voimalused": "Tehnika võib aidata leevendada molübdeeni haprust toatemperatuuril ja avada uusi kasutusvõimalusi. Eesti jaoks on see eelkõige materjaliteaduse ja pooljuhtide alusuuringute signaal, mille alusel saab jälgida kiipide ühenduste materjalide arengut ning võimalikku teaduskoostööd. Otseseid Eesti-spetsiifilisi rakendusi allikas ei käsitle.",
+    "valjakutsed": "Tulemus on saadud mikroskoopilisel skaalal ja nõuab katse käsitsi peatamist täpselt pop-in'i hetkel, seega on protsessi täpne juhtimine ja skaleerimine lahtine. Ei ole veel näidatud, kas meetod parandab materjali haprust ega kuidas seda tööstuslikult kiipide tootmises rakendada. Edasine uurimistöö keskendub materjali omaduste parandamisele toatemperatuuril."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18",
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Täiustatud pooljuhid"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T18 ja „Täiustatud materjalid, tootmine ja ringlussevõtt”: uuring käsitleb molübdeeni kristallstruktuuri muutmist nanoskaalal teemanttipuga ja lokaalset materjaliparandust. T06 ja „Täiustatud pooljuhid”: tekstis kirjeldatakse molübdeeni kui vase võimalikku asendajat kiipide ühendustes (semiconductor interconnects). TRL 2: avastus on alusuuringu tasemel laborikatse ja simulatsioon, rakendused on alles hüpoteetilised. Radarisignaalidega otsene seos puudub.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "e420aa76e04d",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+   "allika_pealkiri": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-09",
+   "leitud": "2026-12-19",
+   "staatus": "ootel",
+   "issue": 19,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Kiibil põhinev mittelineaarne fotoonikalahendus muundab ühe laservärvi kolmeks uueks ilma aktiivse häälestuse ja lisasoojenduseta, lahendades pikaajalise insenertehnilise probleemi. See on selge teaduslik läbimurre integreeritud fotoonikas, millel on rakenduspotentsiaal kvantarvutuses, täppismõõtmistes ja optilises andmetöötluses, kuigi see on alles varajases uurimisjärgus.",
+   "pealkiri": "Rõngasresonaatorite võrgustikuga fotoonikakiip tekitab uusi valguse sagedusi ilma aktiivse häälestuseta",
+   "alapealkiri": "Kahe ajaskaalaga resonaatorimassiiv lahendab sageduse ja faasi sobitamise probleemi ning muudab mittelineaarse fotoonika kiibid usaldusväärsemalt toodetavaks",
+   "kokkuvote": "Joint Quantum Institute'i (JQI) teadlased näitasid fotoonikakiipi, mis muundab ühe infrapunase laservalguse sageduse teiseks, kolmandaks ja neljandaks harmoonikuks (punane, roheline, sinine) ilma soojendite ja aktiivse häälestuseta. Kõik kuus samalt plaadilt pärit kiipi töötasid. Lahendus võib hõlbustada kvantarvutite, täppismõõtmise ja optilise arvutuse kiibipõhiste valgusallikate tootmist.",
+   "kirjeldus": {
+    "ylevaade": "Uurimus avaldati ajakirjas Science. Kiip koosneb sadadest mikroskoopilistest rõngasresonaatoritest, mis on paigutatud massiiviks. Valgus liigub kiiresti iga rõnga ümber ja aeglasemalt kogu massiivi moodustava „superrõnga“ ümber, luues kaks iseloomulikku ajaskaalat. See muudab mittelineaarsete optiliste protsesside (nonlinear optics) jaoks vajaliku sageduse ja faasi sobitamise (frequency-phase matching) oluliselt lihtsamaks.",
+    "uudsus": "Varem nõudis mitme harmooniku samaaegne tekitamine kompromisse, disaini korduvat optimeerimist ja sageli kiibile integreeritud soojendeid, sest nanomeetri suurused tootmiserinevused rikkusid sobitamistingimused. Uus lahendus töötab passiivselt: kõik kuus testitud kiipi tekitasid 190 THz (terahertsi) sisendvalgusest teise, kolmanda ja neljanda harmooniku. Võrdluseks tekitas kolmest soojendiga üherõngalisest seadmest teise harmooniku vaid üks ja kitsas töövahemikus. Suurema intensiivsuse korral tekkis ka pesastatud sageduskamm (nested frequency comb).",
+    "rakendused": "Kiibipõhised valgusallikad teatud tüüpi kvantarvutitele, aja ja sageduse täppismõõtmine (metroloogia), optiline sagedusmuundus ja mittelineaarne optiline arvutus. Sageduskammid on olulised täppismõõtmistes ja sünkroniseerimises. Lahendus vähendab vajadust lisalaserite järele ning võimaldab sagedusi, mida otse tekitavad laserid praegu puuduvad.",
+    "voimalused": "Passiivne töö ja kõrgem tootmissaagis (high yield) võivad muuta integreeritud fotoonikaseadmed masstootmiseks sobivamaks ning lihtsustada nende liitmist olemasoleva riistvaraga. Sisend kasutab telekommunikatsioonis levinud sagedust. Eesti jaoks võib see huvi pakkuda fotoonika, kvanttehnoloogia ja metroloogia teadusrühmadele, kuid allikas otseseid seoseid Eestiga ei käsitle.",
+    "valjakutsed": "Tulemus põhineb kuuel samalt plaadilt pärit kiibil laboritingimustes; laiem tootmisstabiilsus, muundamise efektiivsus ja integreerimine valmisseadmetesse vajavad veel tõendamist. Mittelineaarsed efektid on olemuselt nõrgad. Edasine areng sõltub sellest, kas lähenemist saab rakendada konkreetsete sageduste ja seadmete nõuetele."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“: tegemist on integreeritud fotoonika kiibiga (photonic chip, rõngasresonaatorite massiiv kiibil). T04 ja „Kvanttehnoloogiad“: tekst nimetab rakendusena kiibipõhiseid valgusallikaid teatud tüüpi kvantarvutitele. TRL 3: laboris eksperimentaalselt tõendatud põhimõte kuuel kiibil, rakendusseadmeid pole. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "d8807327cea5",
+   "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+   "allika_pealkiri": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-18",
+   "leitud": "2026-12-19",
+   "staatus": "ootel",
+   "issue": 20,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Kvantmagnetsensoril põhinev navigatsioon GPS-i häiretega keskkondades on uudne tehnoloogia, mis on jõudnud tehnosiirde kaudu tööstusesse. Arvestades GPS-i segamist Läänemere regioonis, on sel selge strateegiline ja kaitsealane tähtsus ka Eestile.",
+   "pealkiri": "Kvantteemant-vektormagnetomeeter võimaldab navigeerida ilma GPS-ita",
+   "alapealkiri": "MIT Lincolni laboratooriumi vektorpõhine magnetnavigatsioonisüsteem (MagNav) on jõudnud laborist lennukatseteni ja tööstuspartnerini",
+   "kokkuvote": "MIT Lincolni laboratoorium on arendanud teemandi lämmastik-vakantsikeskustel põhineva kvantmagnetanduri, mis mõõdab Maa koore magnetvälja vektorit ja võimaldab navigeerida GPS-i häirete korral. Lennukatsed 2022–2026 näitasid kahekordset täpsust võrreldes skalaarandurite süsteemidega. Tehnoloogia on üle antud ettevõttele FEI, kes valmistab seda ette sõjaliseks ja tööstuslikuks kasutuseks.",
+   "kirjeldus": {
+    "ylevaade": "Ülemaailmne positsioneerimissüsteem (GPS) on positsioneerimise, navigeerimise ja ajastuse (PNT, position, navigation, and timing) alus, kuid on haavatav katkestuste, ilmastiku, hoonete ning tahtliku segamise (jamming) ja võltsimise (spoofing) suhtes. USA Föderaalne Sidekomisjon (FCC) peab GPS-i kriitiliseks üksikuks tõrkepunktiks. MIT Lincolni laboratoorium arendas koos USA kaitseministeeriumi innovatsiooniüksuse (Defense Innovation Unit) ja ettevõttega Frequency Electronics Inc. (FEI) magnetnavigatsioonisüsteemi, mis võrdleb mõõdetud magnetvälja Maa koore magnetvälja kaardiga.",
+    "uudsus": "Senised MagNav-andurid on skalaarsed ehk mõõdavad vaid välja tugevust. Uus andur mõõdab vektorit (tugevust ja suunda) ning on allika järgi esimene, mis teeb seda ilma takistava mõõtetäpsuse halvenemiseta. Andur kasutab teemanti, millesse on loodud lämmastik-vakantsikeskused (nitrogen-vacancy centers). 2022. aasta lennukatsetes töötas see aladel, kus magnetvälja muutus on väike ja skalaarandurid ebaõnnestuvad, ning andis tavatingimustes kahekordse täpsuse paranemise.",
+    "rakendused": "Peamine rakendus on õhuplatvormide navigeerimine GPS-ita või häiritud keskkonnas, sh luure-, seire- ja vaatlusmissioonid (ISR) vaidlustatud või kaugetes piirkondades. Allika järgi on potentsiaal ka veealuseks ja kosmoserakendusteks. Laboratoorium kohandab andurit ka USA maaväe vajadustele ning ettevõte Leidos arendab andurit kasutavaid algoritme.",
+    "voimalused": "Looduslik magnetväli on pidev signaal, mida ei saa blokeerida ega jäljendada, seega pakub tehnoloogia GPS-ile varu- või alternatiivlahendust nii kaitses kui ka tsiviillennunduses. Pikaajaline siht on kiibimõõtmetes (chip-scale) lahendus, mis võimaldaks kümnete tuhandete ühikute tootmist ja madalat hinda. Eestile võib see olla asjakohane kaitsevõime, lennunduse ja mereliikluse vastupidavuse seisukohalt ning kvantsensorite ja navigatsioonialgoritmide teadus- ja arendustöö suunana.",
+    "valjakutsed": "Tehnoloogia vajab tootmisvalmidust, jõudluse parandamist ning väiksemat suurust, kaalu ja energiatarvet (SWaP, size, weight, and power). Süsteemi täpsus sõltub anduri pikaajalisest stabiilsusest ja magnetvälja kaartide olemasolust. Arendus on seni tugevalt seotud USA sõjaliste programmidega; kiibimõõtmetes versioon on veel pikaajaline visioon."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud sensortehnoloogiad",
+    "Täiustatud side, navigatsioon ja digitehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "6",
+   "kategooriate_pohjendus": "T04 ja 'Kvanttehnoloogiad': tekst kirjeldab kvantteemantandurit (quantum diamond sensor) ja DIU kvantsensorite üleviimise programmi. 'Täiustatud sensortehnoloogiad': tegu on uue vektormagnetanduriga, mis mõõdab välja tugevust ja suunda. 'Täiustatud side, navigatsioon ja digitehnoloogiad': süsteem on alternatiivne navigeerimistehnoloogia GPS-ita tingimustes (PNT). Olemasolevatest radarisignaalidest ükski ei ole otseselt seotud (t4 käsitleb kvantarvutust ja krüptograafiat, mitte sensoreid). TRL 6: prototüüpi on korduvalt lennukatsetatud reaalses keskkonnas (2022, 2025, 2026) ja see on üle antud ettevõttele, kuid tootmisvalmidus ja platvormi integreerimine on alles pooleli.",
+   "uudsus": 4,
+   "moju": 4
+  },
+  {
+   "id": "5e8123047fa4",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "allika_pealkiri": "Why Tonga Is Betting on Underwater Volcano Power",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-18",
+   "leitud": "2026-12-19",
+   "staatus": "ootel",
+   "issue": 21,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Merepõhja vulkaanilise geotermaalenergia kasutamine veealuse generaatoriga on uudne tehnoloogiline lahendus ja konkreetse rakendusplaaniga (2 MW Tongas aastal 2027), ehkki piloot ebaõnnestus ja majanduslik konkurentsivõime on küsitav. Eesti jaoks on otsene mõju väike, kuid tegemist on selge varajase faasi energiatehnoloogia signaaliga.",
+   "pealkiri": "Merepõhja geotermiline elektrijaam: veealuse vulkaani soojusest elekter ilma pinnajalajäljeta",
+   "alapealkiri": "Tonga katsetab koos idufirmaga Endurance Energy merepõhja paigaldatavat geotermilist generaatorit, et vähendada sõltuvust imporditud diislist",
+   "kokkuvote": "Tonga plaanib 2027. aasta lõpus paigaldada 2 MW merepõhja geotermilise süsteemi, mis toodab elektrit veealuse vulkaani kuumast vedelikust ja edastab selle kaabliga kaldale. Eesmärk on kuni 12 MW võimsus ja väiksem sõltuvus diislist. Oregoni 100 kW piloot ebaõnnestus aga komponendirikete tõttu ja laiema kasutuse kulutõhusus on ebaselge.",
+   "kirjeldus": {
+    "ylevaade": "Tonga Kuningriik toodab kuni 80% oma elektrist imporditud diisliga. Riigil on vähe maad ja sagedased tormid, mistõttu ollakse uute jaamade ehitamisel maapinnale või veepinnale ettevaatlik. 2026. aasta veebruaris sõlmis Tonga Seattle'i idufirmaga Endurance Energy vastastikuse mõistmise memorandumi pilootfaasiks. 2027. aasta lõpus on kavas paigaldada 2-megavatine süsteem 40–50 km kaugusele Tongatapu saarest Tonga vulkaanikaarde. Hiljem võiks süsteeme olla kuni kuus, koguvõimsusega kuni 12 MW. See kataks umbes 80% saare tipukoormusest.",
+    "uudsus": "Kogu elektrijaam asub merepõhjas. Merepõhja puuraugust tulev üle 250 °C vedelik soojendab rõhu all olevat süsihappegaasi (CO2), mis paneb turbiini pöörlema. Elekter jõuab kaldale veealuse kaabli kaudu. Lahenduse eelis on „null pinnajalajälg“ (zero surface footprint) ja kaitstus tormide eest. Varasemad avamere geotermia uuringud, näiteks Põhjamerel, on keskendunud pinnaplatvormidele, sealhulgas ümberehitatud nafta- ja gaasiplatvormidele.",
+    "rakendused": "Peamine kasutusala on elektritootmine vulkaanilise päritoluga saareriikides, kus maad napib ja muud taastuvenergia allikad ei sobi hästi. Tonga puhul ei ole kinnitatud põhjaga avamere tuulikud sügava merepõhja tõttu võimalikud ning ujuvtuulikud on kallid ja tormiohtlikud. Tonga energiadirektor kavatseb kogemusi jagada teiste Vaikse ookeani ja Kariibi mere saarte riikidega.",
+    "voimalused": "Tehnoloogia võib parandada energiajulgeolekut, kuna vähendab sõltuvust kütuseimpordist, naftahindade kõikumisest ja geopoliitikast. Eestis vulkaanilisi soojusallikaid ei ole, seega otsene rakendus siin puudub. Eesti jaoks võivad siiski olla kasulikud kogemused merepõhja energiataristu töökindluse, veealuste kaablite ja hajutatud, katastroofidele vastupidava energiatootmise kohta.",
+    "valjakutsed": "2026. aasta septembris peatus Endurance'i suurim, 100 kW piloot Oregoni ranniku lähedal mõni sekund pärast käivitamist. Esmalt lülitas tarkvaraviga aku välja, seejärel lasi kaabli isolatsiooni defekt merevett sisse ja kaks juhet läksid lühisesse. Stanfordi ülikooli eksperdi Roland Horne'i hinnangul on palju liikuvaid osi sisaldava ja inimesteta töötava jaama paigutamine merepõhja keeruline ning suuremahuline kulutõhusus on kaheldav. Ohuks on ka veealune vulkaanipurse. Edasine areng sõltub töökindluse tõendamisest ja Endurance'i kavandatud regulaarsest hoolduskohalolust Tongal."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T16"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "5",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tekst keskendub uudsele merepõhja geotermilisele generaatorile ja selle insenertehnilistele riketele. T16 valiti seetõttu, et tegu on uue põlvkonna geotermilise energiatootmisega: tekstis kirjeldatakse merepõhja puurauku ja üle 250 °C vedelikku, mis käitab CO2-turbiini. ELi kriitiliste valdkondade seast sobib energiatehnoloogiad, sest eesmärk on asendada diislielekter 2–12 MW geotermilise võimsusega. Radari signaalidega otsest seost ei ole. Merealune kaabel on küll olemas, kuid hübriidrünnakuid (p3) tekst ei käsitle. TRL 5 põhineb sellel, et 100 kW piloot paigaldati tegelikku merepõhja keskkonda, kuid see ei töötanud püsivalt. Mõju Eestile on hinnatud madalaks, sest Eestis puuduvad vulkaanilised soojusallikad.",
+   "uudsus": 4,
+   "moju": 2
+  },
   {
    "id": "b520a24ca34e",
    "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
@@ -1044,6 +1228,62 @@
   "b77c9e3e0bb0": "2026-12-18",
   "fc40bb9ac383": "2026-12-18",
   "aede9307ad36": "2026-12-18",
-  "21230e97b585": "2026-12-18"
+  "21230e97b585": "2026-12-18",
+  "ef52fd8e58c6": "2026-12-19",
+  "bb05b56bdcd6": "2026-12-19",
+  "a29e16f099b6": "2026-12-19",
+  "6c0f5ffbbce0": "2026-12-19",
+  "29942cf58e0e": "2026-12-19",
+  "4d60be4de732": "2026-12-19",
+  "ef44f893a65e": "2026-12-19",
+  "280200eab3d0": "2026-12-19",
+  "40eb74e37fef": "2026-12-19",
+  "5e309e35a57a": "2026-12-19",
+  "cd42c470f970": "2026-12-19",
+  "e420aa76e04d": "2026-12-19",
+  "a04ae13b838e": "2026-12-19",
+  "f6aa6395ef27": "2026-12-19",
+  "2e882446d967": "2026-12-19",
+  "07ee247a4e10": "2026-12-19",
+  "52e1dde8fb50": "2026-12-19",
+  "373974405aa2": "2026-12-19",
+  "b44c4b21f10e": "2026-12-19",
+  "5ca8385cf026": "2026-12-19",
+  "52e397bbcb06": "2026-12-19",
+  "211c12f0782f": "2026-12-19",
+  "5826b3604fe1": "2026-12-19",
+  "7aadf9eed70c": "2026-12-19",
+  "e6e358ad02e4": "2026-12-19",
+  "7369f27db0de": "2026-12-19",
+  "d8807327cea5": "2026-12-19",
+  "16b402df928c": "2026-12-19",
+  "b985af38b816": "2026-12-19",
+  "c06216d1afd2": "2026-12-19",
+  "44a9f3f0ff89": "2026-12-19",
+  "6c68edb83f2a": "2026-12-19",
+  "ed6288a7d5e5": "2026-12-19",
+  "7dcf8aab919e": "2026-12-19",
+  "927f00e688e8": "2026-12-19",
+  "6ce5fb37d4f4": "2026-12-19",
+  "5e8123047fa4": "2026-12-19",
+  "0f9957586415": "2026-12-19",
+  "1beb336d7314": "2026-12-19",
+  "3921b84cccb9": "2026-12-19",
+  "99ce44242649": "2026-12-19",
+  "6d39921c7e25": "2026-12-19",
+  "7a9fd6201afb": "2026-12-19",
+  "abea9ff8a47e": "2026-12-19",
+  "e75916307f33": "2026-12-19",
+  "a9fc6b82157d": "2026-12-19",
+  "79ca9216dc79": "2026-12-19",
+  "6a7e486bf7a0": "2026-12-19",
+  "27e16abda050": "2026-12-19",
+  "f50933850cdc": "2026-12-19",
+  "53dd4bc9a6df": "2026-12-19",
+  "ce2d2a3469d8": "2026-12-19",
+  "24a18d0bec30": "2026-12-19",
+  "eb3f5add58db": "2026-12-19",
+  "1e3ea9507530": "2026-12-19",
+  "d009a9bcace6": "2026-12-19"
  }
 }
