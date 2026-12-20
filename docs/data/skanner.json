@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-19T10:50:57+00:00",
+ "uuendatud": "2026-12-20T10:56:17+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 56,
-  "signaale": 5,
+  "hinnatud": 61,
+  "signaale": 8,
   "vigu": 0,
   "kasutus": {
-   "sisend": 24673,
-   "valjund": 19394,
-   "vahemalust": 73382,
-   "paringuid": 61
+   "sisend": 28040,
+   "valjund": 25120,
+   "vahemalust": 91226,
+   "paringuid": 69
   }
  },
  "vood_staatus": {
@@ -285,11 +285,11 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 1
+   "uusi": 0
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 8
+   "uusi": 6
   },
   "Innovation News Network": {
    "ok": true,
@@ -300,15 +300,309 @@
    "uusi": 5
   },
   "ERR Novaator": {
-   "ok": false,
-   "viga": "403 Client Error: Forbidden for url: https://novaator.err.ee/rss"
+   "ok": true,
+   "uusi": 8
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
-   "uusi": 3
+   "uusi": 1
   }
  },
  "signaalid": [
+  {
+   "id": "41b5248342af",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "allika_pealkiri": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "voog": "ScienceDaily – teadus",
+   "kuupaev": "2026-12-13",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 26,
+   "hinne": 8,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Taksooli täieliku biosünteesiraja lahtimõtestamine ja selle siirdamine tubakataimedesse on teaduslik läbimurre sünteetilises bioloogias ja taimse biotootmise valdkonnas. See võib muuta olulise vähiravimi tootmisviisi ja odavdada seda, kuigi tekst ei näita veel tööstusliku tootmise valmidust.",
+   "pealkiri": "Taksooli (paklitakseeli) täielik biosünteesirada kaardistati ja taasloodi tubakataimes",
+   "alapealkiri": "Kopenhaageni Ülikooli teadlased viisid üle 20 jugapuu geeni Nicotiana benthamiana taime, mis tootis vähiravimit looduslikule koorele võrreldaval tasemel",
+   "kokkuvote": "Kopenhaageni Ülikooli teadlased kaardistasid vähiravimi taksooli (paklitakseel) täieliku biosünteesiraja ja taaslõid selle tubakataimes, viies sinna üle 20 jugapuu geeni. Taim tootis taksooli jugapuu koorega võrreldaval tasemel. Avastus loob aluse odavamale bioloogilisele tootmisele taimedes või pärmis, kuid tööstuslikuks tootmiseks on vaja geenide püsivat integreerimist.",
+   "kirjeldus": {
+    "ylevaade": "Taksool on rinna-, munasarja- ja kopsuvähi ravis laialt kasutatav ravim, mis avastati jugapuu koorest. Praegu toodetakse seda taimedest eraldatud lähteainetest pika ja keerulise keemilise sünteesi teel, mis teeb ravimi kalliks. Kopenhaageni Ülikooli uurimisrühm avaldas ajakirjas Nature Chemical Biology töö, milles kirjeldatakse taksooli täielikku biosünteesi taimses peremeesorganismis.",
+    "uudsus": "Hoolimata aastakümnetepikkusest kasutusest ei olnud jugapuu taksoolitootmise reaktsioonide täpne järjestus seni täielikult teada. Teadlased katsetasid arvukaid hüpoteese ja panid kokku kogu raja algusest lõpuni. Nad viisid üle 20 jugapuu geeni kiirekasvulisse ja kergesti muundatavasse tubakaliiki Nicotiana benthamiana, mis tootis taksooli jugapuu koorega võrreldaval tasemel.",
+    "rakendused": "Kaardistatud rada on n-ö retsept (blueprint), mida saab kasutada taksooli tootmiseks taimedes, pärmis või muudes süsteemides. Teadlased peavad lootustandvaks nii kasvuhoonetes kasvatatavaid tubakataimi kui ka pärmi fermentatsiooni. Eesmärk on lihtsam ja odavam tootmine ning parem ravimi kättesaadavus eelkõige madala sissetulekuga riikides.",
+    "voimalused": "Töö näitab taimse biotootmise (molecular farming) potentsiaali keeruliste looduslike ravimiühendite valmistamisel. Eesti jaoks võib see olla huvipakkuv sünteetilise bioloogia ja biotootmise teadusrühmadele ning ettevõtetele, kes arendavad mikroobseid või taimseid tootmisplatvorme; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Praegu tuleb geene taimedesse korduvalt sisse viia. Tööstuslikuks tootmiseks on vaja stabiilseid taimi, mille genoomi on jugapuu geenid püsivalt integreeritud. Avatud on ka küsimus, milline tootmissüsteem (taim või pärm) osutub lõpuks kõige tõhusamaks; kulude vähenemine on seni potentsiaalne, mitte tõendatud."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T09",
+    "T10"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue biosünteesiraja kaardistamise ja taasloomisega. T09: tekstis viidi üle 20 jugapuu geeni tubakataime ehk tegu on geenitehnoloogia ja sünteetilise bioloogiaga. T10: eesmärk on toota taksooli taimedes või pärmi fermentatsiooni teel ehk biotootmine. Biotehnoloogiad: geneetiliselt muundatud organismide abil ravimi tootmine. TRL 3: täielik rada on laboris tubakataimes tõendatud, kuid geenid ei ole püsivalt integreeritud ja suuremahulist tootmist pole proovitud. Radari signaalidest ükski otseselt ei puuduta seda teemat.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "291949d3a116",
+   "url": "https://spectrum.ieee.org/2d-hbn-qubit",
+   "allika_pealkiri": "Atomically Thin Materials Significantly Shrink Qubits",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2022-02-07",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 29,
+   "hinne": 8,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT-i teadlased vähendasid kahemõõtmeliste materjalide (2D-isolaatorite) abil ülijuhtivate kubittide mõõtmeid ja naaberkubittide vahelisi häireid ning suurendasid kubittide tihedust kiibil kuni 100 korda. See on selge teaduslik läbimurre kvantarvutuse skaleeritavuses, kuigi tegemist on veel varajase uurimistasemega.",
+   "pealkiri": "Aatomkihilised 2D-materjalid vähendavad ülijuhtivate kubittide mõõtmeid kuni 100 korda",
+   "alapealkiri": "MIT teadlased kasutasid heksagonaalset boornitriidi (hBN) kubiti kondensaatori isolaatorina, mis suurendab kubittide tihedust ja vähendab naaberkubittide vahelist häiret",
+   "kokkuvote": "MIT teadlased näitasid, et mõnest aatomkihist koosnev heksagonaalne boornitriid (hBN) sobib ülijuhtiva kubiti kondensaatori isolaatoriks. Koos 2D-ülijuhi nioobiumdiseleniidiga võimaldab see kahandada kondensaatori jalajälge, suurendada seadmele mahtuvate kubittide arvu sajakordselt ja vähendada ristkostet. Peamine takistus on materjalide kasvatamine ja virnastamine vahvli mõõtkavas.",
+   "kirjeldus": {
+    "ylevaade": "Kvantarvutuse arengut piiravad kubittide miniaturiseerimine ja kvaliteet. IBM-i ülijuhtivate kubittide teekaart näeb ette 1121 kubitiga protsessorit aastaks 2023, kuid praeguste lahendustega vajaks see väga suuri kiipe (50 mm küljega või enam) või kiibikesi (chiplet) mitmekiibimoodulitel. MIT uurijad vähendasid kubiti mõõtmeid ja ühtlasi naaberkubittide vahelist häiret.",
+    "uudsus": "Ülijuhtivates ahelates kasutatakse tavaliselt koplanaarseid kondensaatoreid, mille plaadid on kõrvuti ja umbes 100 × 100 mikromeetrit suured, sest PE-CVD ränioksiidil ja räninitriidil on liiga palju defekte. MIT meeskond virnastas mõne hBN monokihi kahe 2D-ülijuhi nioobiumdiseleniidi (NbSe2) kihi vahele. Umbes 90% elektriväljast jääb kihtstruktuuri sisse, mistõttu kondensaator on palju väiksem, ristkoste väiksem ja välispinna oksüdeerumine kvaliteeti oluliselt ei mõjuta. Kubittide arvu seadmel saab suurendada 100 korda.",
+    "rakendused": "Peamine rakendus on tihedamad ja skaleeritavamad ülijuhtivad kvantprotsessorid. Teadlaste sõnul on töö teekaardiks ka teiste hübriidsete 2D-materjalide kasutamiseks ülijuhtivates ahelates.",
+    "voimalused": "Lähenemine võib pakkuda väiksemate kiipide kaudu teed suuremate kubitiarvudeni ilma kvaliteeti ohverdamata. Eesti jaoks on see eelkõige materjaliteaduse ja kvantinseneeria uurimissuund, kus 2D-materjalide alane kompetents võib haakuda rahvusvahelise kvanttehnoloogia arendusega; otsest tööstuslikku rakendust Eestis tekst ei käsitle.",
+    "valjakutsed": "NbSe2 oksüdeerub õhu käes sekunditega, mistõttu kondensaator tuleb koostada argooniga täidetud kindalaekas. Peamine skaleerimise väljakutse on hBN ja 2D-ülijuhtide kasvatamine ning kihtide virnastamine vahvli mõõtkavas. Tegu on laboritasandi demonstratsiooniga, mis töötab vaid alla 20 millikelvini temperatuuril."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T04 ja Kvanttehnoloogiad: tekst käsitleb ülijuhtivate kubittide miniaturiseerimist ja kvaliteeti kvantarvutuses. T18 ja Täiustatud materjalid: lahenduse tuum on 2D-materjalid hBN ja nioobiumdiseleniid ning nende virnastamine. T06 jäeti välja, sest kiibikesi mainitakse vaid alternatiivina. Signaali t4 ei seotud, sest krüptograafiat ei käsitleta. TRL 3: laboris demonstreeritud kondensaatori ja kubiti kontseptsioon, vahvli mõõtkavas tootmine on lahendamata.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "f20750b61642",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "allika_pealkiri": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-08",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 22,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uudne katalüütiline meetod (vesinik ja pallaadiumi nanoosakesed), mis lagundab püsivaid PFAS-ühendeid üle 90% ulatuses, on selge teaduslik edasiminek ja keskkonnatehnoloogiline signaal, millel on regulatiivne ja ühiskondlik tähtsus. Valmidustase ja skaleeritavus on tekstis aga tõendamata, seega ei ole see veel murranguline.",
+   "pealkiri": "Pallaadiumi nanoosakeste ja vesiniku membraanitehnoloogia lagundab PFAS-ühendeid",
+   "alapealkiri": "Katalüütiline vesinikmembraan ei püüa „igavesi kemikaale” (forever chemicals) ainult kinni, vaid lõhub nende süsinik-fluori sidemed.",
+   "kokkuvote": "Arizona Osariigi Ülikooli juhitud rahvusvaheline uurimisrühm töötas välja membraanisüsteemi, milles pallaadiumi nanoosakesed muudavad vesiniku reaktiivseks ja lõhuvad PFAS-ühendite süsinik-fluori sidemeid. Tehnoloogia eemaldas 58-päevases pidevkatses kuuest PFAS-ühendist igaühest üle 90% ja umbes 83% fluorist. Praktiliseks kasutuseks on vaja edasist inseneritööd ja odavamat lahendust.",
+   "kirjeldus": {
+    "ylevaade": "PFAS (per- ja polüfluoroalküülained) on väga püsivad kemikaalid. Neid kasutatakse näiteks mittenakkuvates pannides, veekindlates kangastes, tulekustutusvahus ja pooljuhtides. Need on levinud vette, pinnasesse, toitu ja inimkehasse ning neid seostatakse mitme vähivormi, kilpnäärmehaiguste ja viljakuse langusega. Arizona Osariigi Ülikool töötas koos Rice'i Ülikooli, Tongji ja Nanjingi ülikoolide ning Singapuri Rahvusülikooliga välja tehnoloogia, mis lõhub PFAS-ühendid keemiliselt. Tulemused avaldati ajakirjas PNAS (Proceedings of the National Academy of Sciences).",
+    "uudsus": "Tavapärased meetodid, nagu aktiivsüsi, ioonvahetus ja membraanfiltratsioon, ainult koguvad PFAS-i kokku ja jätavad alles saastunud jäätmed. Uues süsteemis on õõnesmembraani kiud kaetud pallaadiumi nanoosakestega. Vesinik juhitakse kiudude seest katalüsaatori alumisele pinnale, kus pallaadium lõhub vesiniku molekulid aatomiteks ja seob ühtlasi vees olevaid PFAS-molekule. Nii eemaldatakse molekulidest fluor (hüdrodefluorimine, hydrodefluorination). Sama mehhanism toimis kõigi kuue testitud regulatiivselt olulise PFAS-ühendi puhul.",
+    "rakendused": "Tehnoloogia on mõeldud eelkõige olemasolevate puhastusmeetodite täienduseks. Tavapärased süsteemid kontsentreerivad PFAS-i suurtest veekogustest ning pallaadiummembraan lagundab väiksema kontsentreeritud jäätmevoo. Uurijad arendavad ka hübriidsüsteeme, mis ühendavad pallaadiumi saasteaineid lagundavate bakteritega.",
+    "voimalused": "Lahendus võib aidata lõpetada saasteainete edasitõstmist ühest kohast teise, eriti seal, kus kontsentratsioonid on tekstis nimetatud suured: prügilate, reoveepuhastite, lennujaamade ja tulekustutusvahtu kasutanud sõjaväeobjektide läheduses. Eestile võib see pakkuda huvi vee- ja reoveekäitlusettevõtetele ning keskkonnatehnoloogia ja katalüütiliste materjalide uurimisrühmadele, et hinnata koostööd ja pilootkatsetusi.",
+    "valjakutsed": "Peamine takistus on pallaadiumi hind, umbes 50 000 dollarit kilogrammi kohta. Uurijate prioriteet on vähendada süsteemis vajaliku pallaadiumi kogust. Pidevkatse kestis 58 päeva laboritingimustes ning praktiliseks veepuhastuseks on vaja täiendavat inseneritööd. Lisaks on tuhandeid PFAS-ühendeid, millest vähesed on põhjalikult testitud. Seetõttu tuleb meetodi universaalsust laiemalt kontrollida."
+   },
+   "steepv": "Keskkond",
+   "tehnoloogiad": [
+    "T18",
+    "T19"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "STEEPV on Keskkond, sest tehnoloogia eesmärk on lagundada vette, pinnasesse ja toiduahelasse kogunenud PFAS-saasteaineid. T18 on valitud, sest süsteemi tuum on membraanikiude kattev pallaadiumi nanoosakestest katalüsaator. T19 on valitud, sest tegemist on saasteainete kõrvaldamise tehnoloogiaga, mis lõhub PFAS-i, mitte ei kogu seda ainult kokku. ELi kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt” vastab nanokatalüütilisele membraanmaterjalile. TRL 4, sest tehnoloogiat on valideeritud 58-päevase laboratoorse pidevkatsega, kuid tekstis öeldakse, et praktiliseks kasutuseks on vaja täiendavat inseneritööd. Olemasolevaid signaale ei seotud, sest ükski neist ei käsitle otseselt PFAS-i ega veepuhastust.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "f7428314b5fd",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+   "allika_pealkiri": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-08",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 23,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT teadlased viisid suhteliselt suure mehaanilise objekti laserimõõtmise ja andmefiltreerimise abil kvantmaailma piirile, mis on teaduslik edasiminek kvantmõõtmistes. See võib aidata uurida gravitatsiooni kvantloomust ja arendada kvantsensoreid, kuid praegu on tegemist alusteadusega ilma lähiaja rakendusteta.",
+   "pealkiri": "Tingimuslik kvantpigistus (conditional squeezing) viib 70-mikromeetrise mehaanilise kangi kvantpiirile",
+   "alapealkiri": "MIT ja partnerid valmistasid mõõtmise ja Wieneri filtreerimise abil seni suurima objekti, mis on viidud selle meetodiga peaaegu puhtasse kvantolekusse",
+   "kokkuvote": "MIT, Louisiana osariigi ülikooli ja Arizona ülikooli teadlased kasutasid laservalgust ja Wieneri filtreerimist, et eemaldada umbes 70 mikromeetri pikkuse kangi (cantilever) klassikaline vibratsioonimüra ning viia see kvantpõhioleku lähedale. Tulemus avaldati ajakirjas Nature Physics. See on fundamentaalteadus, mis võib tulevikus võimaldada katseid, mis näitavad, kas gravitatsioon järgib kvantreegleid.",
+   "kirjeldus": {
+    "ylevaade": "Uurijad valmistasid mitmest kõrge peegeldusvõimega kihist koosneva pulgakommi kujulise kangi. Kang jahutati umbes 50 kelvinini ja paigutati optilisse resonaatorisse (optical cavity), kus iga footon põrkas sellelt umbes 1000 korda. Pidev mõõteandmete voog võimaldas jälgida kangi nihet väga täpselt. Wieneri filtri abil eemaldati suur osa klassikalisest mürast, nii et alles jäi vaid mõni energiakvant.",
+    "uudsus": "Tingimuslikku kvantpigistust on varem rakendatud nanomeetri suurustele kuulikestele. Nüüd tehti seda umbes 1000 korda suurema objektiga, mis on autorite sõnul suurim selle meetodiga peaaegu kvantolekusse viidud objekt. Uudne on ka see, et mõõtmine ise valmistab ette objekti mehaanilise oleku, mitte ei piirdu selle jälgimisega. Lisaks on klassikaline Wieneri filtreerimine laiendatud kvantsignaalidele.",
+    "rakendused": "Allikas toob esile eeskätt fundamentaalfüüsika rakenduse: massiivsete kvantobjektide abil saaks katsetada, kuidas gravitatsioon mõjutab kvantmehaanilisi kehi. Töö on seotud MIT LIGO laboriga. Täppismõõtmise ja kvantmüra vähendamise võtted on oma olemuselt lähedased kvantsensorite valdkonnale, kuid otseseid tehnoloogilisi rakendusi tekst ei nimeta.",
+    "voimalused": "Eesti jaoks on tegemist eelkõige teadmuse jälgimise ja teaduskoostöö võimalusega kvantoptomehaanika, täppismõõtmise ja signaalitöötluse alal. Kvanttehnoloogiate ja mõõteteaduse uurimisrühmad saavad tulemust kasutada sisendina kvantsensorite ja fundamentaalfüüsika teadusprogrammide kavandamisel. Tööstuslik väärtus on lähiajal piiratud.",
+    "valjakutsed": "Kang ei jõudnud päris põhiolekusse: autorite võrdluses jäi sihist puudu umbes kaks kvartalit. Katse eeldab krüogeenset jahutust ja keerukat optilist seadistust. Edasine eesmärk on saavutada tugevam pigistus ja rakendada meetodit veelgi massiivsematele objektidele, et alustada kvantgravitatsiooni katseid. Väliseksperdi hinnangul on see tõenäoline, kuid ajakava ei ole teada."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "T04 ja kvanttehnoloogiad: töö keskmes on kvantpigistus, kvanttagasimõju (back-action) ja mehaanilise objekti viimine kvantpõhioleku lähedale. Andurite kategooriat ei valitud, sest tekst ei käsitle andurirakendusi. TRL 1: tegemist on fundamentaaluuringuga, mille eesmärk on uurida klassikalise ja kvantfüüsika piiri ning gravitatsiooni. Radari signaalidest ükski, sh t4 (kvantarvutus ja krüptograafia), ei ole tekstiga otseselt seotud.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "704283a02e0f",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "allika_pealkiri": "Stretching diamonds unlocks a hidden quantum power",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-07",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 24,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teadustulemus näitab, et teemandi defektide kiirgust saab deformatsiooni abil ennustatavalt muuta, mis loob aluse uue põlvkonna ülitundlikele kvantsensoritele. See on varajase valmidustasemega, kuid selge signaal kvantsensoorika arengus.",
+   "pealkiri": "Teemandi venitamine muudab räni-vakantsi defektid häälestatavateks kvantsensoriteks",
+   "alapealkiri": "Simulatsioonid näitavad, et teemandi kokkusurumine ja venitamine muudab räni-vakantsi (SiV) tsentrite valgust ja magnetomadusi ennustataval viisil",
+   "kokkuvote": "Singapuri Tehnoloogia- ja Disainiülikooli (SUTD) ning Yangzhou ülikooli teadlased näitasid arvutisimulatsioonidega, et teemandi räni-vakantsi (SiV) värvitsentrite kiirgatava valguse värv, intensiivsus ja magnetomadused muutuvad kristalli deformeerimisel ennustatavalt. See võimaldaks kasutada defekte nanomõõtmeliste rõhu- ja deformatsioonisensoritena, kuid tulemused vajavad veel eksperimentaalset kinnitust.",
+   "kirjeldus": {
+    "ylevaade": "Teemandi kristallivõre väikesed defektid ehk värvitsentrid (color centers) on kvanttehnoloogias olulised. Räni-vakantsi (silicon-vacancy, SiV) tsenter kiirgab eriti eredat ja stabiilset valgust. SUTD ja Yangzhou ülikooli rahvusvaheline meeskond uuris arvutisimulatsioonidega, kuidas hüdrostaatiline kokkusurumine ja venitamine mõjutavad defekti aatomstruktuuri, valguskiirgust ja magnetomadusi. Tulemused avaldati ajakirjas Applied Physics Letters.",
+    "uudsus": "Kokkusurumisel säilitab defekt oma sümmeetrilise struktuuri, kuid kristalli ligikaudu 4% suurusel paisumisel sümmeetria laguneb ja aatomid võtavad uue paigutuse. Kiirgatava valguse värv ja intensiivsus muutuvad deformatsiooniga sujuvalt ja ennustatavalt, toimides nagu „sisseehitatud joonlaud“. Ka elektronspinnresonantsi (electron spin resonance) jaoks olulised magnetomadused muutuvad süstemaatiliselt, pakkudes teist mõõtekanalit. Meeskond tuvastas ka mehhanismi: deformatsioon muudab defekti elektronstruktuuri.",
+    "rakendused": "Võimalikud rakendused on nanomõõtmelised rõhu-, temperatuuri- ja deformatsioonisensorid, kõrgrõhufüüsika katsed, nanoelektroonika ning täiustatud materjaliuuringud. Pikemas plaanis nimetatakse adaptiivseid sensoreid ja hübriidseid kvantsüsteeme ning seost kvantsidega.",
+    "voimalused": "Tulemus annab praktilisi juhiseid kvantdefektide projekteerimiseks ja mitmefunktsiooniliste kvantsensorite arendamiseks. Eestile võib see pakkuda huvi materjaliteaduse ja kvantsensorite uurimisrühmadele, kes saaksid tulemusi eksperimentaalselt kontrollida või siduda neid oma materjali- ja sensoriuuringutega.",
+    "valjakutsed": "Tulemused põhinevad üksnes arvutisimulatsioonidel ja vajavad eksperimentaalset kinnitust. Autorite sõnul loob uuring aluse edasistele katsetele ja seadmetesse integreerimisele. Lahtine on, kuidas deformatsiooni ja defekte praktilistes seadmetes täpselt kontrollida ning kas üle 4% venitus on reaalsetes rakendustes saavutatav."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T04 ja „Kvanttehnoloogiad“: tekst käsitleb SiV-tsentreid kui „uue põlvkonna kvantsensorite“ alust ja mainib kvantside rakendusi. „Täiustatud sensortehnoloogiad“: rõhu, temperatuuri ja deformatsiooni nanomõõtmeline mõõtmine valguse ja magnetomaduste kaudu. T18: töö keskendub materjali (teemandi) defektide inseneerimisele ja nimetab rakendusena täiustatud materjaliuuringuid. TRL 2, sest tegemist on simulatsioonipõhise kontseptsiooniga, mille autorid nimetavad aluseks edasistele katsetele. Olemasolevaid radarisignaale uudis otseselt ei puuduta; t4 käsitleb kvantarvutust ja krüptograafiat, mitte sensoreid.",
+   "uudsus": 3,
+   "moju": 2
+  },
+  {
+   "id": "20dd245decf0",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+   "allika_pealkiri": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-06",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 25,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Columbia ülikooli teadlased näitasid esimest korda eksperimentaalselt elektronlainete lõksustamist metallis interferentsi abil, mis kinnitab peaaegu sajandivanust kvantennustust. See on selge alusteaduslik läbimurre, millel võib olla pikaajaline mõju elektronide juhtimisele ja kvantmaterjalidele, kuid rakendused on veel kauged.",
+   "pealkiri": "Elektronlainete lõksustamine metallis: esimene vaadeldud elektrooniline seotud olek kontiinumis",
+   "alapealkiri": "Columbia ülikooli teadlased tuvastasid kahemõõtmelises metallis Pd5AlI2 kvantinterferentsi abil kinni püütud elektronlained, kinnitades peaaegu sajandivanuse kvantmehaanilise ennustuse",
+   "kokkuvote": "Columbia ülikooli teadlased vaatlesid esimest korda metallis elektronlaineid, mis jäävad kristallidefektide lähedale lõksu, kuigi neil on lõpmatult palju pääsuteid. Nähtus ehk seotud olek kontiinumis (bound state in the continuum, BIC) oli varem näidatud vaid valgusega. Tulemus avaldati ajakirjas Science ning võib tulevikus toetada kvantsensoreid ja kvantarvutust.",
+   "kirjeldus": {
+    "ylevaade": "Uuring keskendub metallile Pd5AlI2, mida saab jagada kahemõõtmelisteks kihtideks ilma metallilisi omadusi kaotamata. Varem märkasid teadlased, et elektronid liiguvad selles oodatust aeglasemalt. Põhjuseks osutus frustratsioon (frustration): aatomite ja orbitaalide paigutus loob konkureerivaid hüpperadu, mis interfereeruvad. Skaneeriva spektroskoopia abil leiti kristallstruktuuri pisidefektide ümbert lõksu jäänud elektronlaineid.",
+    "uudsus": "Kvantmehaanika ennustas, et laine võib jääda paigale ka siis, kui pääsuteid on lõpmatult palju, kuna destruktiivne interferents kustutab liikumise. Seda nähtust (BIC) on viimase kümnendi jooksul demonstreeritud valgusega, kuid elektronide puhul metallis vaadeldi seda esmakordselt. Uurijate sõnul on see esimene selge tõend kvantinterferentsi abil seotud olekust metallis.",
+    "rakendused": "Optilised BIC-id on juba aidanud kaasa laseritehnoloogia, sensorite ja mittelineaarse optika arengule. Elektroonilised BIC-id võivad tulevikus võimaldada ülitundlikke kvantsensoreid, parandada kvantarvutite infotöötlust ja -edastust ning pakkuda uusi tööriistu kvantkeemia uurimiseks.",
+    "voimalused": "Töö loob raamistiku sarnaste nähtuste otsimiseks teistes frustreeritud kristallstruktuuriga metallides, mis avab alusuuringute suuna materjaliteaduses ja kondenseeritud aine füüsikas. Eesti jaoks on see eelkõige teadusliku jälgimise teema: kvanttehnoloogiate ja uudsete materjalide uurimisrühmad saavad nähtust kasutada lähtekohana kahemõõtmeliste materjalide ja kvantsensorite uurimisel; vahetut tööstuslikku rakendust tekstis ei kirjeldata.",
+    "valjakutsed": "Peamine takistus on kontroll: optilisi BIC-e saab disainida, kuid Pd5AlI2 elektroonilised BIC-id tekivad juhuslikult paiknevate defektide ümber, mis tekivad metalli kasvatamisel. Teadlased uurivad meetodeid defektide paigutamiseks valitud kohtadesse, et interferentsimustreid täpselt juhtida. Rakendused on praegu spekulatiivsed ja vajavad edasist alusuuringut."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "T04 ja „Kvanttehnoloogiad“: tekst nimetab võimalikke rakendusi kvantsensorites ja kvantarvutite infotöötluses („exceptionally sensitive quantum sensors, improve how quantum computers process“). T18 ja „Täiustatud materjalid“: uuring põhineb uudsel kahemõõtmelisel metallil Pd5AlI2 ja selle kristallstruktuuri frustratsioonil ning defektidel. Signaal t4 puudutab krüptograafiat, mida tekst ei käsitle, seega signaale ei seotud. TRL 1: tegemist on alusnähtuse esmakordse vaatlusega ja teoreetilise selgitusega; nähtuse kontrollitud tekitamine pole veel lahendatud. Uudsus 4, sest nähtus vaadeldi metallis esmakordselt; mõju 2, sest rakendused on kauged ja spekulatiivsed.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "dabc47483c24",
+   "url": "https://www.nature.com/articles/d41586-026-04156-y",
+   "allika_pealkiri": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+   "voog": "Nature",
+   "kuupaev": "2026-12-17",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 27,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "TI-süsteemi genereeritud sadade bioloogiliste hüpoteeside avaldamine koos 100 miljoni dollari suuruse eksperimentaalse kontrolli rahastusega viitab uuele teadusmeetodile, kus TI juhib teaduslike avastuste protsessi. See on selge signaal TI-põhise teaduse arengust, kuid hüpoteesid on veel eksperimentaalselt kinnitamata.",
+   "pealkiri": "Tehisintellekti loodud bioloogia hüpoteesid (conjectures) avaldatakse avalikult koos rahastusega nende katseliseks kontrollimiseks",
+   "alapealkiri": "Anthropic avaldas sadu tehisintellekti genereeritud bioloogiaalaseid oletusi ja pakub nende testimiseks 100 miljonit dollarit",
+   "kokkuvote": "Nature’i teatel avaldas tehisintellekti ettevõte Anthropic sadu tehisintellekti loodud bioloogiaalaseid oletusi (conjectures) ja pakub nende testimiseks 100 miljonit dollarit. Oletused on arvutuslike tõenditega toetatud järeldused, mida pole veel katseliselt kinnitatud. Signaal näitab, kuidas tehisintellekt hakkab teaduslike hüpoteeside allikaks olema ja kuidas katselist kontrolli rahastatakse eraldi.",
+   "kirjeldus": {
+    "ylevaade": "Nature’i 17. detsembri 2026. aasta uudise järgi avaldas Anthropic sadu tehisintellekti genereeritud bioloogiaalaseid oletusi (conjectures). Ettevõte pakub nende katseliseks testimiseks 100 miljonit dollarit. Allika määratluse järgi on oletused tehisintellekti loodud teadmised, mida toetavad arvutuslikud tõendid, kuid mida pole veel katseliselt kinnitatud.",
+    "uudsus": "Uudne on see, et tehisintellekti loodud hüpoteese ei hoita ettevõtte sees, vaid avaldatakse suure hulgana avalikult. Lisaks seotakse need sihtrahastusega nende kontrollimiseks. Nii eristub hüpoteeside loomine, mida teeb tehisintellekt, nende katselisest kinnitamisest, mida teevad laborid. Lähteallikas ei kirjelda kasutatud mudeleid, meetodeid ega oletuste sisu.",
+    "rakendused": "Allika põhjal on otsene rakendus bioloogiliste uurimisküsimuste genereerimine ja nende eelvalik arvutuslike tõendite abil. Oletused võivad olla sisendiks laboritele, kes neid katseliselt kontrollivad. Konkreetseid bioloogia alavaldkondi tekst ei nimeta.",
+    "voimalused": "Avalikud oletused koos rahastusega võivad anda teadlastele valmis uurimisküsimusi ja ligipääsu katsete rahastusele. Eesti bioteaduste ja eksperimentaalbioloogia rühmadele võib see olla võimalus osaleda rahvusvahelises valideerimistöös, kui rahastus on avatud välisrühmadele. Allikas osalemistingimusi ei täpsusta. Poliitikakujundajatele on see näide, kuidas tehisintellekti ja katseteaduse koostööd rahastada.",
+    "valjakutsed": "Oletused pole katseliselt kinnitatud, mistõttu nende tegelik paikapidavus on teadmata. Lahtised küsimused on arvutuslike tõendite kvaliteet, valideerimise kulu ja kiirus ning see, kuidas eristada väärtuslikke oletusi ebaolulistest. Edasist arengut näitab, kui suur osa oletustest katsetes kinnitust leiab."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt",
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "teadmata",
+   "kategooriate_pohjendus": "T01 ja kriitiline valdkond „Tehisintellekt“ on valitud, sest tekst käsitleb „AI-generated insights“ ehk tehisintellekti loodud oletusi, mille on avaldanud tehisintellekti ettevõte Anthropic. „Biotehnoloogiad“ on valitud, sest pealkirjas on oletused määratletud kui „AI biology conjectures“, mida tuleb katseliselt testida. T09 ja T11 jäid valimata, sest tekst ei nimeta geenitehnoloogiat, genoomikat ega ravimeid. Radari signaalidest ükski otseselt ei kattu (t1 ja t2 käsitlevad teenuseid ja tugitegevusi, mitte teadushüpoteese). TRL on „teadmata“, sest oletused on alles katseliselt kinnitamata ja meetodit pole kirjeldatud.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "1f38fae9d1a0",
+   "url": "https://spectrum.ieee.org/california-deepfake-law",
+   "allika_pealkiri": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-19",
+   "leitud": "2026-12-20",
+   "staatus": "ootel",
+   "issue": 28,
+   "hinne": 7,
+   "liik": "kontekstitegur",
+   "hinde_pohjendus": "California AI läbipaistvusseadus (CAITA) kohustab platvorme, generatiivse TI pakkujaid ja seadmetootjaid kasutama masinloetavaid päritolumärgiseid ja vesimärke. See on konkreetne regulatsioonimuutus, mis kujundab sisu päritolu tõendamise tehnoloogiate arengut ülemaailmselt ning puudutab ka Eesti digi- ja küberturbeettevõtteid.",
+   "pealkiri": "California seadus kohustab sisu päritolu märgistama: krüptoallkirjastatud metaandmed ja vesimärgid süvavõltsingute vastu",
+   "alapealkiri": "Alates 2027. aastast peavad suured platvormid tuvastama ja näitama tehisintellekti loodud sisu masinloetavaid silte; 2028. aastast peavad kaamerate ja nutitelefonide tootjad pakkuma vesimärgistamist",
+   "kokkuvote": "California tehisintellekti läbipaistvuse seadus (California AI Transparency Act, CAITA) kohustab alates 2027. aasta jaanuarist suuri platvorme tuvastama tehisintellekti loodud meedia masinloetavaid silte ja neid kasutajatele näitama. Praktika on näidanud, et metaandmed on haavatavad, mistõttu liigutakse vastupidavamate vesimärkide poole. Standardite ühildamine ja reaalajas süvavõltsingud jäävad lahendamata väljakutseteks.",
+   "kirjeldus": {
+    "ylevaade": "Generatiivne tehisintellekt on muutnud süvavõltsingud (deepfakes) laialt kättesaadavaks. Küberturbefirma Surfshark hinnangul tekitasid süvavõltsitud videopettused sotsiaalmeedias 2025. aastal umbes 1,73 miljardi USA dollari suuruse kahju. CAITA nõuab alates 2026. aasta augustist suurtelt generatiivse tehisintellekti pakkujatelt (nt OpenAI) masinloetavate siltide lisamist piltidele, helile ja videole ning alates 2027. aasta jaanuarist suurtelt platvormidelt (nt Meta) nende siltide tuvastamist ja kasutajatele nähtavaks tegemist.",
+    "uudsus": "Uudne on päritolu (provenance) kontrolli muutmine seadusega kohustuslikuks kogu ahelas: sisu loojast platvormini ja 2028. aastast ka seadmeni. Tehniliselt kasutatakse kahte lähenemist: loojaga krüptograafiliselt allkirjastatud metaandmeid (C2PA ehk Coalition for Content Provenance and Authenticity standard) ja nähtamatuid vesimärke, mis on peidetud meediafaili sisse ning taluvad paremini kärpimist, tihendamist ja edastamist.",
+    "rakendused": "Rakendused hõlmavad sotsiaalmeediaplatvorme, generatiivse tehisintellekti teenuseid, kaameraid ja nutitelefone ning süvavõltsingute tuvastamise tööriistu. Tekstis mainitakse Google'i SynthID vesimärgi kontrollisaiti ning GetReal Security lähenemist, mis analüüsib videos tehtud matemaatilisi teisendusi, et tuvastada reaalajas näo- või häälevahetust näiteks tööintervjuudes ja investeerimispettustes.",
+    "voimalused": "Kui märgistatud failid muutuvad vaikimisi normiks, saab märgistuseta sisu käsitleda kahtlasena, mis vähendab pettuste riski. Kuna ka Euroopa Liit rakendas 2026. aastal sarnased nõuded, avaneb Eestile võimalus rakendada digitaalse usalduse ja krüptograafia kompetentsi sisu päritolu kontrolli, tuvastusteenuste ja avaliku sektori sisu autentimise lahendustes.",
+    "valjakutsed": "Testid on näidanud, et seadmete metaandmete salvestamine ebaõnnestub või märgistab fotosid valesti ning failivormingu teisendamine võib C2PA andmed eemaldada. Vesimärgid suurendavad arvutuskulu ja viivitust ning ilma salajase võtmeta võib ründaja vesimärgigeneraatori pöördprojekteerida ja päritolusignaale võltsida. Ühtse tööstusstandardi kujunemine on lahtine ning reaalajas süvavõltsingud nõuavad kiiremat reageerimist."
+   },
+   "steepv": "Poliitiline",
+   "tehnoloogiad": [
+    "T05",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt",
+    "Täiustatud side, navigatsioon ja digitehnoloogiad"
+   ],
+   "seotud_signaalid": [
+    "p1",
+    "t1"
+   ],
+   "trl": "7",
+   "kategooriate_pohjendus": "STEEPV on Poliitiline, sest signaali keskmes on California seadus (CAITA), mis kohustab platvorme, tehisintellekti pakkujaid ja seadmetootjaid sisu märgistama. T05 valiti, kuna tekst kirjeldab krüptograafiliselt allkirjastatud metaandmeid, salajase võtmega vesimärke ja digitaalsete sertifikaatidega sarnast C2PA standardit ehk digitaalset usaldust. T01 ja valdkond Tehisintellekt on valitud, sest märgistamine puudutab generatiivse tehisintellekti loodud pilte, heli ja videot. Valdkond Täiustatud side, navigatsioon ja digitehnoloogiad on valitud, sest lahendused on digitaalse sisu päritolu tehnoloogiad platvormidel ja seadmetes. Signaal p1 on seotud, kuna tekst märgib, et EL rakendas 2026. aastal Californiaga sarnased nõuded; t1 on seotud, sest märgistamiskohustus puudutab otseselt generatiivse tehisintellekti teenuste (nt OpenAI) väljundeid. TRL 7: C2PA ja SynthID on kasutuses, kuid praktikas esineb vigu ja ühtne standard puudub.",
+   "uudsus": 3,
+   "moju": 4
+  },
   {
    "id": "6c0f5ffbbce0",
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
@@ -1284,6 +1578,67 @@
   "24a18d0bec30": "2026-12-19",
   "eb3f5add58db": "2026-12-19",
   "1e3ea9507530": "2026-12-19",
-  "d009a9bcace6": "2026-12-19"
+  "d009a9bcace6": "2026-12-19",
+  "2ea15f9cf6f5": "2026-12-20",
+  "9f2b4bf72b64": "2026-12-20",
+  "4e0b3593e449": "2026-12-20",
+  "f20750b61642": "2026-12-20",
+  "a828fe881e21": "2026-12-20",
+  "f7428314b5fd": "2026-12-20",
+  "3253139299e8": "2026-12-20",
+  "ff99adc36b4a": "2026-12-20",
+  "9e187bba8b9b": "2026-12-20",
+  "704283a02e0f": "2026-12-20",
+  "e6672626ef88": "2026-12-20",
+  "20dd245decf0": "2026-12-20",
+  "92ef0a24971d": "2026-12-20",
+  "c0cddf7e692b": "2026-12-20",
+  "bc276dbaac5b": "2026-12-20",
+  "5a971145a079": "2026-12-20",
+  "8221e6c90816": "2026-12-20",
+  "aca02b2cd981": "2026-12-20",
+  "41b5248342af": "2026-12-20",
+  "4ab73114023f": "2026-12-20",
+  "f31ab281f505": "2026-12-20",
+  "db77046e4500": "2026-12-20",
+  "8adc473e4b9b": "2026-12-20",
+  "6705f2f6d07b": "2026-12-20",
+  "dabc47483c24": "2026-12-20",
+  "b1d587a07a06": "2026-12-20",
+  "5a956fc54185": "2026-12-20",
+  "8f142e5087bd": "2026-12-20",
+  "02182dc8d46c": "2026-12-20",
+  "b421009f8be6": "2026-12-20",
+  "26ca711476e7": "2026-12-20",
+  "6fbe0ed18dde": "2026-12-20",
+  "58c64dd3bfb5": "2026-12-20",
+  "4c5750f40241": "2026-12-20",
+  "1c4008b99e5d": "2026-12-20",
+  "315fb775dc30": "2026-12-20",
+  "1f38fae9d1a0": "2026-12-20",
+  "97b20df2e79d": "2026-12-20",
+  "6f41e71febfa": "2026-12-20",
+  "ace34ca9e146": "2026-12-20",
+  "54c5c44d1631": "2026-12-20",
+  "291949d3a116": "2026-12-20",
+  "d8ea539c9f56": "2026-12-20",
+  "b38405c006b0": "2026-12-20",
+  "edde21408aca": "2026-12-20",
+  "5c92858d7269": "2026-12-20",
+  "00b24809d121": "2026-12-20",
+  "a35f924e153c": "2026-12-20",
+  "f25341c93e3f": "2026-12-20",
+  "a04988e1ce6b": "2026-12-20",
+  "824732feafc7": "2026-12-20",
+  "028224d6bfcc": "2026-12-20",
+  "95804fa5e77e": "2026-12-20",
+  "2b9e3ca3539b": "2026-12-20",
+  "224f918fc322": "2026-12-20",
+  "c4cd667cc422": "2026-12-20",
+  "8cc9c5a458d9": "2026-12-20",
+  "3583e9e32d61": "2026-12-20",
+  "4ca7f4727276": "2026-12-20",
+  "6eefd7f31970": "2026-12-20",
+  "741b199a8f38": "2026-12-20"
  }
 }
