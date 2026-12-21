@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-20T10:56:17+00:00",
+ "uuendatud": "2026-12-21T13:04:53+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,32 +248,32 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 61,
-  "signaale": 8,
+  "hinnatud": 59,
+  "signaale": 9,
   "vigu": 0,
   "kasutus": {
-   "sisend": 28040,
-   "valjund": 25120,
-   "vahemalust": 91226,
-   "paringuid": 69
+   "sisend": 21376,
+   "valjund": 25894,
+   "vahemalust": 93412,
+   "paringuid": 68
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 12
+   "uusi": 7
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 8
+   "uusi": 6
   },
   "Phys.org – tehnoloogia": {
-   "ok": false,
-   "viga": "HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai"
+   "ok": true,
+   "uusi": 10
   },
   "TechXplore": {
-   "ok": false,
-   "viga": "HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai"
+   "ok": true,
+   "uusi": 10
   },
   "Nature": {
    "ok": true,
@@ -285,11 +285,11 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 0
+   "uusi": 1
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 6
+   "uusi": 0
   },
   "Innovation News Network": {
    "ok": true,
@@ -309,6 +309,334 @@
   }
  },
  "signaalid": [
+  {
+   "id": "228c6c9ff0d0",
+   "url": "https://www.nature.com/articles/d41586-026-03861-y",
+   "allika_pealkiri": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+   "voog": "Nature",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 34,
+   "hinne": 8,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Kolm sõltumatut Nature'i tööd kinnitavad ülijuhtivuse rekordtemperatuuri ligikaudu 0 °C juures vesinikurikastes ühendites, mis on oluline teaduslik läbimurre. Ülikõrge rõhu nõue tähendab aga, et praktilised rakendused on veel kaugel.",
+   "pealkiri": "Ülikõrge rõhu all olevad vesinikurikkad ühendid saavutavad ülijuhtivuse ligikaudu 0 °C juures",
+   "alapealkiri": "Kolm sõltumatut uurimust teatavad vesinikurikaste ühendite ülijuhtivuse temperatuurirekordist",
+   "kokkuvote": "Nature’i teatel kirjeldavad kolm sõltumatut teadusartiklit ülijuhtivust (superconductivity) vesinikurikastes ühendites ligikaudu 0 °C juures. Katsed tehti ülikõrge rõhu all. Tulemus on vesinikurikaste ühendite kõrgeima ülijuhtivustemperatuuri rekord. Tegemist on alusuuringuga, mis näitab materjaliteaduse edenemist, kuid ei viita veel otsestele rakendustele.",
+   "kirjeldus": {
+    "ylevaade": "Nature avaldas 16. detsembril 2026 ülevaate kolmest teadusartiklist. Need teatavad üksteisest sõltumatult, et vesinikurikkad ühendid (hydrogen-rich compounds) muutuvad ülikõrge rõhu all ülijuhtivaks ligikaudu 0 °C juures. Ülijuhtivus tähendab, et materjal juhib elektrit ilma takistuseta. Tavaliselt saavutatakse see nähtus vaid tugeva jahutamise korral.",
+    "uudsus": "Allika järgi on tegemist vesinikurikaste ühendite seni kõrgeima ülijuhtivustemperatuuriga. Tulemuse usaldusväärsust suurendab see, et kolm uurimust jõudsid samale järeldusele üksteisest sõltumatult. Varem on ülijuhtivus nõudnud märksa madalamaid temperatuure.",
+    "rakendused": "Allikatekst konkreetseid rakendusi ei nimeta. Tulemus kuulub alusuuringute valdkonda ja on praegu eelkõige teaduslik. Ülikõrge rõhu vajaduse tõttu ei ole need materjalid selles vormis praktiliseks kasutuseks sobivad.",
+    "voimalused": "Tulemus annab teadlastele uusi teadmisi ülijuhtivuse mehhanismide ja vesinikurikaste materjalide kohta. See võib suunata edasist materjaliuuringut ka toatemperatuurilähedase ülijuhtivuse poole. Eesti jaoks on see eelkõige signaal jälgida materjaliteaduse ja kondenseeritud aine füüsika arenguid ning hoida alles rahvusvahelises koostöös osalemise võimekust. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Peamine piirang on ülikõrge rõhu vajadus, mis seob nähtuse laboritingimustega. Allikatekst ei kirjelda, kas ja kuidas saaks ülijuhtivust säilitada tavarõhul. Edasine areng sõltub tulemuste kordamisest ja sellest, kas leitakse materjale, mis toimivad leebemates tingimustes."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "Valdkond on Tehnoloogiline, sest tekst käsitleb materjaliteaduse eksperimentaalset tulemust: ülijuhtivust vesinikurikastes ühendites (hydrogen-rich compounds) ülikõrge rõhu all. Seetõttu on valitud tehnoloogiagrupp T18 (uudsed materjalid) ja ELi valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt”. Valmidustase on 1, sest kolm artiklit raporteerivad alusuuringu tasemel nähtuse vaatlust. Uudsuse hinne on 4, sest tegemist on sõltumatult kinnitatud temperatuurirekordiga. Mõju hinne on 3, sest ülikõrge rõhu vajadus piirab praktilist kasutust. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "059297f77e4e",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "allika_pealkiri": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-04",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 30,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uus fundamentaalne keemiline põhimõte, mis selgitab aatomipaaride (kaksikaatom-katalüsaatorite) paremat toimivust energia muundamise reaktsioonides. Koos tehisintellektipõhise materjalidisainiga võib see vähendada kütuseelementide kulusid, kuid tulemus on alles varajases uurimisfaasis.",
+   "pealkiri": "Kaheaatomilised katalüsaatorid kütuseelementidele: avastati „kahe Sabatier' optimumi“ reegel",
+   "alapealkiri": "Tohoku Ülikooli uuring ühendab teoreetilise modelleerimise ja masinõppe, et selgitada, miks aatomipaarid toimivad hapniku redutseerimisel paremini kui üksikaatomid",
+   "kokkuvote": "Tohoku Ülikooli teadlased analüüsisid üle 200 kaheaatomilise katalüsaatori ja leidsid, et need järgivad dissotsiatiivset reaktsioonimehhanismi, mille tõttu on aktiivsusel kaks tippu ehk „kahe Sabatier' optimumi“ nähtus. Tõlgendatav masinõpe võimaldab kiiremini leida lubavaid struktuure, mis võib vähendada vesinikkütuseelementide sõltuvust plaatinast ja kiirendada materjalide väljatöötamist.",
+   "kirjeldus": {
+    "ylevaade": "Vesinikkütuseelemendid toodavad elektrit puhtalt, kuid sõltuvad sageli kallist plaatinast, mida kasutatakse hapniku redutseerimisreaktsiooni (oxygen reduction reaction, ORR) katalüüsimiseks. Tohoku Ülikooli juhitud uurimisrühm uuris kaheaatomilisi katalüsaatoreid (dual-atom catalysts, DAC), milles kaks aatomit töötavad koos. Tulemused avaldati ajakirjas Angewandte Chemie International Edition.",
+    "uudsus": "Seni on katalüsaatorite aktiivsust kirjeldatud ühe tipuga „vulkaanimudeliga“ (single-peak volcano). Digitaalse katalüüsi platvormi (Digital Catalysis Platform, DigCat) andmete analüüs näitas, et DAC-id seda reeglit järjekindlalt ei järgi. Üle 200 katalüsaatori simulatsioonid, mikrokineetiline modelleerimine ja masinõpe näitasid, et DAC-id kulgevad peamiselt dissotsiatiivse mehhanismi kaudu, mitte üksikaatomkatalüsaatoritele omase assotsiatiivse mehhanismi kaudu. Selle tulemusel on aktiivsusel kaks tippu, sest reaktsiooni kiirust piirav etapp võib nihkuda hapniku dissotsiatsiooni, hapniku protoneerimise ja hüdroksüülrühma protoneerimise vahel. Reegel kehtib siirdemetallide, poolmetallide ja isegi mittemetallide puhul.",
+    "rakendused": "Peamine rakendus on odavamad ja tõhusamad vesinikkütuseelemendid. Autorite hinnangul võivad tulemused suunata ka teiste energiamuundustehnoloogiate ja keemiatööstuse protsesside katalüsaatorite disaini. Tõlgendatava masinõppe ennustusraamistik aitab lubavaid struktuure kiiremini tuvastada.",
+    "voimalused": "Tulemused näitavad, et tehisintellekt suudab olemasolevatest katseandmetest leida seni märkamata teaduslikke seaduspärasusi ja lühendada materjalide avastamise aega. Eesti jaoks, kus on materjaliteaduse ja elektrokeemia uurimisrühmi, võib andmepõhine katalüsaatorite disain olla võimalus panustada vesinikutehnoloogiatesse ja vähendada sõltuvust väärismetallidest. Konkreetset seost Eestiga allikas ei nimeta.",
+    "valjakutsed": "Tegemist on peamiselt teoreetilise ja andmepõhise tulemusega; praktilist mõju kütuseelementide hinnale ja vastupidavusele tuleb veel tõestada. Rühm kavatseb järgmisena uurida mitme metalliga katalüsaatoreid ja muid reaktsioone peale ORR-i. Pikemaajaline eesmärk on ühendada DigCat platvormil TI-agendid, masinõpe ja elektrokeemilised simulatsioonid täielikult autonoomseks digitaalseks süsteemiks, mis disainib uue põlvkonna katalüsaatoreid."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T15",
+    "T18",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T15 ja „Energiatehnoloogiad“: tekst keskendub vesinikkütuseelementide ORR-katalüsaatoritele ja puhta energia üleminekule. T18 ja „Täiustatud materjalid“: uuritakse uusi aatomitasandi katalüsaatormaterjale (kaheaatomilised katalüsaatorid), mis võivad asendada plaatinat. T01 ja „Tehisintellekt“: avastus põhineb masinõppel ja tõlgendataval masinõppel ning eesmärk on luua TI-agentidega autonoomne disainisüsteem. Kriitiliste toorainete (T17) seos plaatina asendamise kaudu on kaudne, seega jäeti see välja. Radari signaalidest ükski ei ole otseselt seotud. TRL 2: tulemus on teoreetiline printsiip ja ennustusraamistik, mitte rakenduses valideeritud lahendus.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "ca9487481671",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+   "allika_pealkiri": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-03",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 31,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Oxfordi teadlased avastasid pooljuhtmaterjali, mis neelab tugevalt päikesevalgust ja vähendab laengukadu umbes 75%, seades kahtluse alla päikeseenergia põhimõttelise piirangu. See on selge teadusliku läbimurde signaal, kuid varajases staadiumis ja ilma tõendatud rakenduseta.",
+   "pealkiri": "Pseudootsene pooljuht vismutsulfiid ületab päikeseenergia materjalide põhilise vastuolu",
+   "alapealkiri": "Oxfordi teadlased näitasid, et tugev valguse neeldumine ja aeglane laengukandjate rekombinatsioon võivad käia koos",
+   "kokkuvote": "Oxfordi ülikooli juhitud uuring ajakirjas Nature näitas, et vismutsulfiid (bismuth sulfide) neelab valgust tugevalt, kuid kaotab laenguid toatemperatuuril umbes 75% aeglasemalt kui sarnase neeldumisega tavapooljuhid. Tegu on füüsikalise mehhanismi avastusega, mitte valmis päikesepatareiga, kuid see annab uue põhimõtte tõhusamate päikeseelementide ja päikesekütuste materjalide kavandamiseks.",
+   "kirjeldus": {
+    "ylevaade": "Päikeseelementides neelab pooljuht valgust ning tekitab elektrone ja auke. Elektri saamiseks tuleb laengud koguda enne, kui need rekombineeruvad (recombination) ja energia kaob. Seni on kehtinud vastuolu: hästi valgust neelavates materjalides toimub rekombinatsioon kiiremini. Oxfordi ja Wuhani ülikooli teadlased uurisid vismutsulfiidi õhukesi kilesid ülikiire terahertsspektroskoopia (ultrafast terahertz spectroscopy) abil toatemperatuurist peaaegu absoluutse nullini.",
+    "uudsus": "Materjalil on kaks lähestikku asuvat elektroonset üleminekut: tugevalt neelav peamine ja veidi madalama energiaga nõrk üleminek. Laengud viibivad palju aega madalama energia olekutes, mis toimivad ajutise reservuaarina ja kaitsevad kiire rekombinatsiooni eest. Erinevalt tavapooljuhtidest laengukadu jahutamisel aeglustus, mis kinnitas pseudootsese pooljuhi (pseudo-direct semiconductor) teoreetilist mudelit. Toatemperatuuril vähenes laengukao kiirus hinnanguliselt umbes 75%.",
+    "rakendused": "Peamised võimalikud rakendused on tõhusamad päikesepaneelid, kus kauem püsivad laengud on suurema tõenäosusega kogutavad, ning päikesekütuste tootmine, kus pikemalt säilivad laengud annavad keemilistele reaktsioonidele rohkem aega.",
+    "voimalused": "Arvutuste järgi ei pruugi vismutsulfiid olla ainus selliste omadustega materjal: sarnaseid pooljuhte saab otsida olemasolevatest materjaliandmebaasidest või neid sihipäraselt kavandada. Eestile võib see pakkuda võimalust siduda materjaliteaduse ja arvutusliku materjalide sõelumise uurimistööd päikeseenergeetika arendusega; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Teadlased rõhutavad, et tegu on aluseks oleva füüsikalise mehhanismiga, mitte valmis päikeseelemendiga. Vaja on täiendavat uurimistööd, et selgitada, kuidas seda käitumist praktilistesse päikesetehnoloogiatesse integreerida ja kas see parandab tegelikku tõhusust. Edasine areng sõltub sarnaste materjalide leidmisest ja seadmetasemel katsetest."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18",
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut pooljuhtmaterjali ja selle elektroonset mehhanismi. T18: avastus puudutab uudset materjali (vismutsulfiid) ja materjalide kavandamise põhimõtet ('identified a new principle for designing semiconductors'). T06: tegemist on pooljuhiga, mille elektroonne struktuur ja laengukandjate käitumine on uuringu keskmes. Energiatehnoloogiad: eesmärk on tõhusamad päikesepaneelid ja päikesekütused. Täiustatud materjalid: materjaliandmebaaside sõelumine ja materjalide sihipärane kavandamine. TRL 2: teadlaste sõnul on demonstreeritud füüsikaline mehhanism, mitte valmis päikeseelement. Radari signaalidega otsene seos puudub.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "3d2ac2f84937",
+   "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
+   "allika_pealkiri": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-21",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 32,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uuring näitab, et aju lõimib lisarobotpöidla sensoorse info kehaskeemi peaaegu kohe. See on teaduslik tulemus inimvõimekust täiendava robootika ja neurotehnoloogia ristumiskohas ning oluline signaal tuleviku liidestele ja proteesidele.",
+   "pealkiri": "Robotlik „kolmas pöial“: aju lõimib lisajäseme sensoorse info kehakaarti peaaegu kohe",
+   "alapealkiri": "Cambridge'i ülikooli uuring näitab, et ilma puuteanduriteta robotpöidla kaudne mehaaniline tagasiside jõuab aju somatosensoorsesse kehakaarti juba esimesel kasutuskorral",
+   "kokkuvote": "Cambridge'i ülikooli teadlased näitasid enam kui 100 osalejaga uuringus, et aju tõlgendab 3D-prinditud robotpöidla kaudu nahale jõudvat mehaanilist tagasisidet peaaegu kohe. Nädalase treeningu järel muutus pöidla esitus somatosensoorses ajukoores bioloogiliste sõrmede omale sarnasemaks. Tulemus võib mõjutada proteeside ja aju-arvuti liideste arendust.",
+   "kirjeldus": {
+    "ylevaade": "Cambridge'i ülikooli MRC (Medical Research Council) kognitsiooni- ja ajuteaduste üksuse uuringus kandis üle 100 osaleja 3D-prinditud robotpöialt „Third Thumb“, mis kinnitub peopessa bioloogilise pöidla vastasküljele ja mida juhitakse varvaste all asuvate surveanduritega. Osalejad eristasid silmad kinni materjale ja tekstuure, hindasid vibratsioonide ajastust ning tõstsid ja liigutasid esemeid. Ühte gruppi treeniti seitse päeva, kontrollgrupp õppis samal ajal klaverit. Tulemused avaldati ajakirjas Nature Communications.",
+    "uudsus": "Robotpöidlal puuduvad puuteandurid, kuid algajad kasutajad suutsid selle kaudu kohe eristada materjale ja tekstuure, tuginedes pöidla ja käe kokkupuutel nahale edasi kanduvatele signaalidele. Funktsionaalne magnetresonantstomograafia (fMRI) näitas, et nädalase treeningu järel seostus pöidla esitus somatosensoorses ajukoores bioloogiliste sõrmedega tihedamalt. See seab kahtluse alla eelduse, et proteesid ja tehisjäsemed on keha puutetajust lahutatud.",
+    "rakendused": "Autorite sõnul võivad tulemused olla olulised proteeside ja aju-arvuti liideste (brain-computer interfaces) arendamisel, eriti kaudse, nahakontaktil põhineva sensoorse tagasiside kasutamisel ilma keerukate anduriteta.",
+    "voimalused": "Kaudse tagasiside kasutamine võib lihtsustada tehisjäsemete ja kantavate robotseadmete disaini. Eestile võib see pakkuda huvi neuroteaduse, biomeditsiinitehnika ja robootika uurimisrühmadele ning abivahendite arendajatele, kuid allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tegemist on alusuuringuga; mehhanism, kuidas aju uue esituse loob, on alles uurimisel. Pikaajalised mõjud, kliiniline rakendatavus proteeside kasutajatel ning tulemuste ülekantavus teistele seadmetele on veel välja selgitamata. Teadlased jätkavad aju esituse kujunemise uurimist."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T12",
+    "T02"
+   ],
+   "kriitilised_valdkonnad": [
+    "Robootika ja autonoomsed süsteemid"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T12: uuring mõõtis fMRI-ga ajutegevust somatosensoorses ajukoores ja tekst viitab otseselt aju-arvuti liidestele. T02: robotpöial on kantav robotseade, mis tegutseb füüsilises keskkonnas koos kasutaja kätega (esemete tõstmine ja liigutamine). Kriitiline valdkond „Robootika ja autonoomsed süsteemid“ tuleneb robotpöidla kui robootilise lisajäseme kasutamisest. Radari signaalidest ükski ei puuduta uuringut otseselt. TRL 3: katseline kontseptsioonitõendus laboris ja kodustes tingimustes, kliiniline rakendus puudub. STEEPV: põhisisu on tehnoloogiline ja teaduslik.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "23e5ec878712",
+   "url": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
+   "allika_pealkiri": "New salt battery design cuts reliance on critical materials for grid storage",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-19",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 33,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Sulasoolaaku (ZEBRA-tüüpi) uus variant asendab kriitilise tooraine nikli raua ja tsingiga ning on moodulitena reaalsetes tingimustes testitud. See on selge signaal võrgusalvestuse ja kriitiliste toorainete sõltuvuse vähendamise vallas, kuigi tegu on olemasoleva tehnoloogia edasiarendusega.",
+   "pealkiri": "Niklivaba raud-tsink-soolaaku vähendab võrgusalvestite sõltuvust kriitilistest toorainetest",
+   "alapealkiri": "Naatrium-metallkloriidaku uus katoodikeemia läbis moodulkatsed simuleeritud päikeseenergia ja kodutarbimise koormusel",
+   "kokkuvote": "HZDR, Empa ja akutootja HORIEN asendasid turul oleva naatrium-metallkloriidaku (soolaaku) katoodis nikli raua ja tsingiga. Niklivabad moodulid töötasid simuleeritud päikesetootmise ja kodutarbimise koormusel, kuid andsid madalama elemendipinge ja taluvad väiksemaid laadimiskiirusi. Pikaajaline vastupidavus on tõestamata: katsetatud on kolm kuud, eesmärk on 20 aastat.",
+   "kirjeldus": {
+    "ylevaade": "Naatrium-metallkloriidakusid (soolaakud) toodab HORIEN Šveitsis üle kahe aastakümne. Neid kasutatakse näiteks mobiilimastide varutoiteks, naftaplatvormidel ja kaevandustes. Akus reageerivad laadimisel ja tühjenemisel lauasool ja metall, keraamiline elektrolüüt laseb läbi naatriumioone ning katoodis on umbes 300 °C sulasoola lahus. Seni on katoodis kasutatud niklit, mis on ELis kriitiline tooraine.",
+    "uudsus": "Uudne on nikli asendamine raua ja tsingiga juba tööstuslikult toodetavas akutehnoloogias. Elemente katsetati ühe ja viie elemendiga moodulites ning suuremates moodulites võrdluses tavapäraste nikkel-raud-akudega, kasutades erinevaid koormusprofiile (simuleeritud päikesetootmine, kodutarbimine). Tulemused avaldati ajakirjades Advanced Energy Materials ja Advanced Functional Materials.",
+    "rakendused": "Teadlaste hinnangul on suurim potentsiaal suurtes statsionaarsetes tuule- ja päikeseenergia salvestites, kus olulised on tooraine kättesaadavus ja kõrge ohutus. Olemasolevad rakendused hõlmavad varutoidet sidetaristule ja tööstusele.",
+    "voimalused": "Tehnoloogia tugineb lihtsatele ja kohapeal kättesaadavatele materjalidele ning soolaakusid ringlustatakse juba tööstuslikult; lihtsam koostis võib ringlussevõttu veelgi hõlbustada. Eesti jaoks võib see pakkuda huvi taastuvenergia võrgusalvestite ja varutoite kontekstis, kus ohutus ja tarnekindlus on olulised, ning toetada Euroopa tarneahelal põhinevat salvestuslahendust.",
+    "valjakutsed": "Peamine probleem on eluiga: elektroodide mikrostruktuur muutub ja metalliosakesed kogunevad, mis halvendab jõudlust. Kolm kuud edukat tööd ei võrdu 20 aastaga. Uus keemia annab madalama elemendipinge ega talu nikliga variandi kõrgeid laadimis- ja tühjenemiskiirusi. Vananemist saab mõjutada laadimistingimustega ja osa mahtuvust õnnestus taastada, kuid vaja on edasist arendust."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T13",
+    "T17"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [
+    "m4"
+   ],
+   "trl": "5",
+   "kategooriate_pohjendus": "T13 ja Energiatehnoloogiad: tekst käsitleb võrgusalvestiks mõeldud soolaakut ja selle uut keemiat. T17: nikli kui ELi kriitilise tooraine asendamine raua ja tsingiga. Täiustatud materjalid, tootmine ja ringlussevõtt: uued katoodimaterjalid ja mainitud tööstuslik ringlussevõtt. m4: tekst viitab otseselt nikli kriitilisusele ja konkurentsile terasetööstusega selle pärast. TRL 5: moodulid katsetati simuleeritud reaalsetel koormusprofiilidel, kuid pikaajaline vastupidavus on tõestamata.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "321d4e815122",
+   "url": "https://www.nature.com/articles/d41586-026-04102-y",
+   "allika_pealkiri": "Superconductors achieve temperature milestone after decades",
+   "voog": "Nature",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 35,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature teatab kolme rühma sõltumatult kinnitatud tulemusest: materjal juhib voolu takistuseta vee külmumispunkti lähedal, mis on teaduslik verstapost ülijuhtivuse uurimises. Praktiline rakendatavus on piiratud, sest efekt eeldab äärmuslikku rõhku.",
+   "pealkiri": "Ülijuhtivus vee külmumistemperatuuri lähedal: aastakümnete oodatud temperatuuriverstapost",
+   "alapealkiri": "Kolm uurimisrühma kirjeldavad materjali, mis juhib voolu takistuseta umbes 0 °C juures, kuid ainult äärmusliku rõhu all",
+   "kokkuvote": "Ajakiri Nature teatab, et kolm uurimisrühma on kirjeldanud materjali, mis juhib elektrivoolu takistuseta vee külmumistemperatuuri lähedal. See on ülijuhtivuse uurimises aastakümneid oodatud temperatuuriverstapost. Tulemus saavutati siiski ainult äärmusliku rõhu all, mistõttu on tegu alusteadusliku läbimurdega, mitte veel rakendatava tehnoloogiaga.",
+   "kirjeldus": {
+    "ylevaade": "Nature'i 16. detsembri 2026 uudise järgi on kolm uurimisrühma kirjeldanud materjali, mis on ülijuhtiv (superconductor) ehk juhib elektrivoolu takistuseta umbes vee külmumistemperatuuri juures. Allikas nimetab seda aastakümneid oodatud temperatuuriverstapostiks. Tingimuseks on äärmuslik rõhk. Lühiteade ei avalda materjali koostist ega täpseid rõhu- ja temperatuuriväärtusi.",
+    "uudsus": "Ülijuhtivus nõuab tavaliselt tugevat jahutamist. Allika järgi on nüüd jõutud temperatuurini, mis on vee külmumispunkti lähedal. Teate usaldusväärsust suurendab see, et tulemusest teatavad kolm eraldi rühma. Samas on uudsus piiratud: tulemus kehtib vaid äärmuslikel rõhkudel.",
+    "rakendused": "Allikas konkreetseid rakendusi ei nimeta. Praegusel kujul on tegu materjaliteaduse ja füüsika alusuuringu tulemusega. Äärmusliku rõhu vajadus välistab lähiajal praktilise kasutuse seadmetes.",
+    "voimalused": "Tulemus annab teadlastele uue võrdluspunkti, mis võib suunata otsinguid materjalide poole, mis oleksid ülijuhtivad sarnasel temperatuuril ka madalamal rõhul. Eesti jaoks on see eelkõige signaal materjaliteaduse ja kondenseeritud aine füüsika alusuuringute tähtsusest. Eestile on asjakohane jälgida valdkonna arengut ja hoida rahvusvahelist teaduskoostööd, et olla valmis võimaliku edasise läbimurde korral.",
+    "valjakutsed": "Peamine piirang on allika järgi äärmusliku rõhu vajadus. Avatuks jääb, kas sama efekti saab saavutada tavarõhul või sellele lähedastes tingimustes. Edasiseks on vaja tulemusi sõltumatult korrata, kirjeldada materjali põhjalikumalt ja leida viise rõhunõude vähendamiseks. Seni jääb tegu uurimisfaasi tulemusega."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "T18 (uudsed materjalid) ja ELi kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt“ on valitud, sest tekst kirjeldab uut materjali („a material that carries resistance-free electrical currents“). STEEPV-sektor on tehnoloogiline, sest teade käsitleb teaduslikku ja tehnoloogilist verstaposti. TRL 1 on valitud, sest tegu on alusuuringus täheldatud nähtusega, mida saab esile kutsuda vaid äärmuslikel rõhkudel („only under extreme pressures“). Radari olemasolevad signaalid ei puuduta seda teadet otseselt, seepärast on loend tühi. Energiavaldkonna kategooriaid ei valitud, sest allikas energiarakendusi ei maini.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "30e7b4c4fd2e",
+   "url": "https://www.nature.com/articles/d41586-026-03687-8",
+   "allika_pealkiri": "Electron ‘ripples’ used to image altermagnetism",
+   "voog": "Nature",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 36,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Altermagnetide magnetstruktuuri aatomtasandil kujutamine on teaduslik läbimurre uues magnetismi valdkonnas, mis võib toetada spintroonika ja tulevase elektroonika arengut. Tegemist on varajase alusteadusega ning rakenduseni on veel pikk tee.",
+   "pealkiri": "Altermagnetite magnetstruktuur kujutati esmakordselt aatomitasemel elektronide „virvenduste“ abil",
+   "alapealkiri": "Uus kujutamismeetod avab altermagnetilised materjalid põhjalikumaks uurimiseks",
+   "kokkuvote": "Nature’i teatel on teadlased elektronide „virvenduste“ (ripples) abil kujutanud altermagnetite magnetstruktuuri aatomitaseme lahutusvõimega. Altermagnetid on ebatavaliste omadustega magnetmaterjalid, mida peetakse paljulubavaks elektronide juhtimisel. Tegemist on alusuuringu tulemusega. Rakenduste, meetodi üksikasjade ja ajakava kohta allikas teavet ei anna, mistõttu on mõju praegu raske hinnata.",
+   "kirjeldus": {
+    "ylevaade": "Nature avaldas 16. detsembril 2026 lühiülevaate uuringust, milles kujutati altermagnetite (altermagnets) magnetstruktuuri aatomitaseme lahutusvõimega. Selleks kasutati elektronide „virvendusi“ (electron ripples). Altermagnetid on magnetmaterjalide rühm, mille ebatavalised omadused teevad need allika sõnul atraktiivseks elektronide juhtimiseks.",
+    "uudsus": "Uudne on altermagnetilise struktuuri vahetu nähtavaks tegemine aatomitasemel. Kui materjali magnetilist korda saab otse kujutada, on selle omadusi lihtsam kinnitada ja mõista. Allikatekst ei kirjelda mõõtetehnika üksikasju, uuritud materjale ega seda, kas meetod on varasematest lähenemistest mõõdetavalt parem.",
+    "rakendused": "Allika järgi on altermagnetid huvipakkuvad elektronide juhtimiseks. See viitab võimalikule kasutusele tulevastes elektroonikaseadmetes, kuid konkreetseid rakendusi tekstis ei nimetata. Lähiajal on tulemus eelkõige tööriist materjaliteaduse ja tahkisefüüsika alusuuringutele.",
+    "voimalused": "Aatomitasemel kujutamine võib kiirendada uute magnetmaterjalide iseloomustamist ja valikut. Eesti jaoks puudutab teema materjaliteaduse ja tahkisefüüsika alusuuringuid ning rahvusvahelist teaduskoostööd. Varajases faasis valdkonna jälgimine aitab hinnata, kas ja millal tasub sellesse uurimissuunda panustada.",
+    "valjakutsed": "Tegemist on alusuuringuga ning tööstuslikest rakendustest on veel vara rääkida. Allikas ei anna teavet meetodi kättesaadavuse, mõõtetingimuste ega materjalide praktilise kasutatavuse kohta. Edasine areng sõltub sellest, kas altermagnetite omadusi õnnestub kontrollitult ära kasutada seadmetes, mis töötavad praktilistes tingimustes."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "1",
+   "kategooriate_pohjendus": "STEEPV on „Tehnoloogiline“, sest tegu on teadusliku läbimurdega materjalide kujutamises („imaged with atomic-scale resolution“). T18 (uudsed materjalid) ja ELi valdkond „Täiustatud materjalid“ on valitud, sest uuringu objekt on altermagnetid kui ebatavaliste omadustega materjalide rühm („unusual qualities“). Elektroonikaga seotud kategooriaid (T06, pooljuhid) ei valitud, sest tekst mainib elektronide juhtimist vaid potentsiaalse huvina („attractive for controlling electrons“), mitte konkreetse rakendusena. Ükski radari olemasolev signaal ei ole otseselt seotud. TRL 1, sest tegu on alusuuringuga, mis kirjeldab nähtuse vaatlemist.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "d7fff05b51f1",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "allika_pealkiri": "Study opens a route toward more sustainable ammonia production",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-21",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 37,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uudis kirjeldab teaduslikku edasiminekut liitiumipõhise elektrokeemilise ammoniaagisünteesi vallas, mis võiks asendada energiamahuka Haber-Boschi protsessi ning mõjutada väetisetootmist ja vesinikumajandust. Tegemist on varajase uurimistulemusega ja tööstusliku rakenduse kohta tekstis tõendeid pole, mistõttu on hinne mõõdukalt kõrge.",
+   "pealkiri": "Liitiumvahendatud elektrokeemiline ammoniaagisüntees: laiem elektrolüütide valik avab tee ohutumale protsessile",
+   "alapealkiri": "MIT uuring näitab, et peaaegu 100% Faraday efektiivsus on saavutatav ka akudest tuntud elektrolüütidega, kui reaktsioonitingimused on õigesti häälestatud",
+   "kokkuvote": "MIT teadlased näitasid, et liitiumvahendatud lämmastiku redutseerimine (LiNRR) võib ammoniaaki toota peaaegu 100% Faraday efektiivsusega mitmesugustes elektrolüütides, mitte ainult tule- ja plahvatusohtlikes eetripõhistes lahustites. Võtmeks on prootonite ja lämmastiku voo tasakaalustamine. Tulemus võib lihtsustada taastuvelektril põhineva ammoniaagitootmise skaleerimist, kuid on veel alusuuringu tasemel.",
+   "kirjeldus": {
+    "ylevaade": "Ammoniaagi tootmine Haber-Boschi protsessiga tarbib umbes 1,4% maailma energiast ja tekitab umbes 2% kasvuhoonegaaside heitest, peamiselt maagaasist vesiniku tootmise tõttu. Umbes 80% ammoniaagist läheb väetisteks. Liitiumvahendatud lämmastiku redutseerimine (lithium mediated nitrogen reduction, LiNRR) kasutab elektrit, et muuta liitiumisoolad liitiummetalliks, mis lõhub lämmastiku molekuli ja moodustab liitiumnitriidi; etanoolist pärit prootonid muudavad selle ammoniaagiks. Protsess toimub elektroodi pinnal tekkivas tahke elektrolüüdi vahekihis (solid electrolyte interface, SEI) ning võiks töötada toatemperatuuril ja -rõhul.",
+    "uudsus": "Varem saavutati peaaegu 100% Faraday efektiivsus (osakaal elektronidest, mis lähevad ammoniaagi tekkeks) eetripõhiste elektrolüütidega, mis on tuleohtlikud, moodustavad plahvatusohtlikke peroksiide ega ole õhus stabiilsed. MIT uuring (Nature Communications) laenas liitiummetallakude elektrolüütide disaini ja näitas, et ka sulfoonamiidid, karbonaadid jt töötavad, kui lämmastiku voog ja etanooli kontsentratsioon häälestatakse igale elektrolüüdile eraldi. Parimad olid N,N-dimetüültrifluorometaansulfoonamiid ja diglüüm, mõlemad lähedal 100% efektiivsusele, kuid väga erinevatel optimaalsetel tingimustel.",
+    "rakendused": "Väetiste ning plastide ja muude kemikaalide tooraine tootmine taastuvelektri (tuul, päike) abil lämmastikust ja tulevikus veest; ohutumad ja stabiilsemad elektrolüüdid tööstusliku mastaabiga reaktorite jaoks.",
+    "voimalused": "Tekstis kirjeldatud lähenemine võib vähendada ammoniaagitootmise sõltuvust maagaasist ja selle süsinikuheidet ning võimaldada detsentraliseeritud tootmist taastuvenergia lähedal. Eesti jaoks võib see olla huvipakkuv seoses taastuvelektri, sh tuuleenergia, kohapealse väärindamise ja väetiste impordisõltuvuse vähendamisega; samuti seostub see akude elektrolüütide ja elektrokeemia uurimisega.",
+    "valjakutsed": "Tegemist on laboritaseme alusuuringuga; tööstuslik skaleerimine, pikaajaline stabiilsus, ohutus ja praktiline käitamine vajavad veel uurimist. Iga elektrolüüdi jaoks tuleb leida eraldi optimaalsed tingimused. Prootoniallikana kasutatakse etanooli, sihiks on vee kasutamine. Järgmine samm on laiema lahustiruumi süsteemne uurimine nii efektiivsuse kui ka stabiilsuse ja ohutuse seisukohalt."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T15"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut elektrokeemilist protsessi ja elektrolüütide uuringut. T15: ammoniaak on vesinikupõhine kemikaal ja tekst rõhutab maagaasist vesiniku tootmise asendamist taastuvelektril põhineva elektrokeemilise sünteesiga. Energiatehnoloogiad: protsess on mõeldud toimima taastuvelektril (tuul, päike) ja vähendama energiamahukat Haber-Boschi protsessi. TRL 3: laboris tõestatud kontseptsioon, tööstuslik skaleerimine veel ees. Mõju 4, kuna ammoniaak moodustab umbes 2% globaalsest heitest; uudsus 3, kuna LiNRR on teada ja uuring laiendab elektrolüütide valikut. Radari signaalidega otsest seost pole.",
+   "uudsus": 3,
+   "moju": 4
+  },
+  {
+   "id": "62626f8cbcfd",
+   "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
+   "allika_pealkiri": "This featherweight, flying robot carries its own sensors and computers",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-11-18",
+   "leitud": "2026-12-21",
+   "staatus": "ootel",
+   "issue": 38,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT-i mikrorobot lendab pardasensorite ja -arvutiga ilma välise liikumisjälgimissüsteemita. See on oluline samm autonoomsete putukasuuruste droonide suunas, mida saaks kasutada põllumajanduses ja tööstusjärelevalves.",
+   "pealkiri": "Tiibu lehvitav mikrorobot lendab esimest korda pardaanduritel ja -arvutusel põhineva navigeerimisega",
+   "alapealkiri": "MIT teadlaste alla kirjaklambri kaaluv lennurobot ei vaja enam laboris kasutatavat liikumisjälgimissüsteemi. Näitena maandus robot täpselt päevalillele.",
+   "kokkuvote": "MIT teadlased esitlesid tiibu lehvitavat mikrorobotit, mis kannab oma andureid ja arvutusseadmeid. Robot hindab oma asendit ilma välise liikumisjälgimissüsteemita ja saavutab mõne sentimeetri täpsuse. Toide tuleb veel kaabli kaudu. Tulevikus võiks tehnoloogia toetada täppispõllumajandust, näiteks taimede tolmeldamist ja taimetervise seiret, ning tööstusseiret.",
+   "kirjeldus": {
+    "ylevaade": "MIT Soft and Micro Robotics Laboratory meeskond arendas edasi neljatiivalist mikrorobotit. Robot on mikrokasseti suurune, kaalub vähem kui kirjaklamber ja selle tiibu liigutavad pehmed täiturid ehk tehislihased (soft actuators). Seni sai robot lennata vaid laboris, kus teda juhtis väline liikumisjälgimissüsteem (motion capture). Uus versioon kannab 244 mg kaaluvat elektroonikapaketti. Selles on inertsiaalmõõtur (IMU, inertial measurement unit) asendi hindamiseks, optilise voo andur (optical flow) külgkiiruse ja asukoha hindamiseks, lennuajaandur (time-of-flight) kõrguse mõõtmiseks ning mikrokontroller. Tulemused avaldati ajakirjas Science Robotics.",
+    "uudsus": "Autorite sõnul on see esimene lennuv mikrorobot, mis on andurite ja arvutuse poolest autonoomne. Tehislihaseid suurendati 50%, mis tõstis netotõstejõudu 46%. Tõstejõu ja kaalu suhe on 1,9. Uus asukohahindamise algoritm lihtsustab arvutusi. Selgus, et kiirem ja pidev asukohahinnang annab parema tulemuse kui täpsem, kuid aeglasem hinnang. Asukoha täpsus on võrreldav välise kaamerasüsteemiga lendamisega.",
+    "rakendused": "Tekstis nimetatud võimalikud kasutusalad on kunstlik tolmeldamine piirkondades, kus looduslike tolmeldajate arvukus on vähenenud, taimetervise jälgimine ja kahjurite varajane avastamine taimi kahjustamata. Lisaks mainitakse otsingu- ja päästetöid ning tööstusseiret kohtades, kuhu suuremad robotid ei mahu.",
+    "voimalused": "Eestile võib tehnoloogia pakkuda huvi täppispõllumajanduse ja aianduse (marjakasvatus, tolmeldamine) ning mikrorobootika, juhtimisalgoritmide ja väikeste andurisüsteemide teadusarenduse seisukohast. Elektroonika tarbib vaid umbes 6% koguvõimsusest, mis jätab ruumi lisakomponentidele, näiteks kaamerale.",
+    "valjakutsed": "Robot on endiselt ühendatud välise toiteallikaga. Tolmeldamise demonstratsioonis juhiti seda juhtkangi abil, saates kõrgema taseme asukohakäske. Absoluutse asukoha puudumine põhjustab triivi. Järgmised sammud on kaamera lisamine objektide äratundmiseks ja takistustest möödumiseks ning toiteelektroonika ja akude integreerimine, et robot saaks lennata välitingimustes ilma kaablita. Tehnoloogia on veel laboriuuringu staadiumis."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T02",
+    "T03"
+   ],
+   "kriitilised_valdkonnad": [
+    "Robootika ja autonoomsed süsteemid",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T03 ja „Robootika ja autonoomsed süsteemid“: tegu on lennuva mikrorobotiga, mis on tekstis kirjeldatud kui „sensory and compute autonomous“ ning järgib trajektoore pardaarvutusega. T02: robot tegutseb füüsilises keskkonnas, tehislihased liigutavad selle tiibu ja see maandub täpselt päevalillele. „Täiustatud sensortehnoloogiad“: uudsuse keskne osa on andurikomplekt (IMU, optiline voog, lennuajaandur) ja kiire asukohahindamise algoritm. TRL 4: tehnoloogiat on demonstreeritud laboris väljaspool liikumisjälgimissüsteemi, kuid toide tuleb endiselt kaabli kaudu. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
+   "uudsus": 4,
+   "moju": 3
+  },
   {
    "id": "41b5248342af",
    "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
@@ -1639,6 +1967,65 @@
   "3583e9e32d61": "2026-12-20",
   "4ca7f4727276": "2026-12-20",
   "6eefd7f31970": "2026-12-20",
-  "741b199a8f38": "2026-12-20"
+  "741b199a8f38": "2026-12-20",
+  "bfa68004a1bf": "2026-12-21",
+  "f5bc81d09083": "2026-12-21",
+  "eccf8e875292": "2026-12-21",
+  "f73a0c4dca2d": "2026-12-21",
+  "059297f77e4e": "2026-12-21",
+  "ca9487481671": "2026-12-21",
+  "0db703b01074": "2026-12-21",
+  "32cac11c6c97": "2026-12-21",
+  "0eb515f8a4da": "2026-12-21",
+  "968109f28c6b": "2026-12-21",
+  "5988b1487020": "2026-12-21",
+  "e039efa3e332": "2026-12-21",
+  "96f60b594c63": "2026-12-21",
+  "a38d1d393a7e": "2026-12-21",
+  "c9cc1fd0dd6f": "2026-12-21",
+  "a59e1f8d7b5b": "2026-12-21",
+  "3d2ac2f84937": "2026-12-21",
+  "9710d0797b13": "2026-12-21",
+  "0f04b9df38ee": "2026-12-21",
+  "e65bab562d8f": "2026-12-21",
+  "beca2d25597c": "2026-12-21",
+  "23e5ec878712": "2026-12-21",
+  "53c6b1b6aaec": "2026-12-21",
+  "6b27dea7d87c": "2026-12-21",
+  "afee94410375": "2026-12-21",
+  "b942fab99a8b": "2026-12-21",
+  "228c6c9ff0d0": "2026-12-21",
+  "7acd756e7e34": "2026-12-21",
+  "321d4e815122": "2026-12-21",
+  "30e7b4c4fd2e": "2026-12-21",
+  "2ea316a2fd08": "2026-12-21",
+  "d7fff05b51f1": "2026-12-21",
+  "b067787f8906": "2026-12-21",
+  "c7e3f3d99785": "2026-12-21",
+  "cf2d54dcd5c0": "2026-12-21",
+  "d943a23e58cc": "2026-12-21",
+  "b64eaf53ce6d": "2026-12-21",
+  "62626f8cbcfd": "2026-12-21",
+  "461a1fe87414": "2026-12-21",
+  "089674a87485": "2026-12-21",
+  "73f6b024092a": "2026-12-21",
+  "b1fcb961cbea": "2026-12-21",
+  "8bc1dcfa3176": "2026-12-21",
+  "12e8da7ed692": "2026-12-21",
+  "6a5e47fedbd4": "2026-12-21",
+  "0acefbab90aa": "2026-12-21",
+  "8ecf659fc309": "2026-12-21",
+  "e018ff8cd57d": "2026-12-21",
+  "03dd629a8b8c": "2026-12-21",
+  "bc1023effc9e": "2026-12-21",
+  "9637b16ff622": "2026-12-21",
+  "91f3e2978052": "2026-12-21",
+  "822df0b2e2f5": "2026-12-21",
+  "c2b844a8dd93": "2026-12-21",
+  "8339b5fc7dc2": "2026-12-21",
+  "87302a2aec72": "2026-12-21",
+  "4b740a5cb1b8": "2026-12-21",
+  "c8831dd25cac": "2026-12-21",
+  "bb70c020e77d": "2026-12-21"
  }
 }
