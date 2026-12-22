@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-21T13:04:53+00:00",
+ "uuendatud": "2026-12-22T12:49:31+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,24 +248,24 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 59,
+  "hinnatud": 65,
   "signaale": 9,
   "vigu": 0,
   "kasutus": {
-   "sisend": 21376,
-   "valjund": 25894,
-   "vahemalust": 93412,
-   "paringuid": 68
+   "sisend": 32786,
+   "valjund": 28793,
+   "vahemalust": 99568,
+   "paringuid": 74
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 7
+   "uusi": 10
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 6
+   "uusi": 8
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
@@ -285,11 +285,11 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 1
+   "uusi": 4
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 0
+   "uusi": 3
   },
   "Innovation News Network": {
    "ok": true,
@@ -305,10 +305,337 @@
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
-   "uusi": 1
+   "uusi": 0
   }
  },
  "signaalid": [
+  {
+   "id": "1c40985d0542",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "allika_pealkiri": "Scientists discover a hidden weakness in “forever chemicals”",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-20",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 39,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teaduslik avastus PFAS-ühendite termilise lagunemise mehhanismide kohta võib viia tõhusamate ja odavamate hävitamistehnoloogiateni, mis on oluline keskkonna- ja reguleerimisvaldkonnas. Tegemist on siiski varajase teadustulemusega, mille praktiline rakendus pole veel tõendatud.",
+   "pealkiri": "Lühiealiste vaheühendite tuvastamine paljastab PFAS-ide termilise lagunemise mehhanismid",
+   "alapealkiri": "In situ kõrglahutusega massispektromeetria abil jäädvustatud reaktsioonietapid võivad aidata „igaveste kemikaalide“ hävitamist tõhusamaks ja puhtamaks muuta",
+   "kokkuvote": "NJIT ja Missouri ülikooli teadlased tuvastasid leegi lähedale paigutatud kõrglahutusega massispektromeetriga PFAS-ide kuumuses lagunemise lühiealised vaheühendid. Tulemused kinnitavad mitut varem pakutud lagunemisrada. Esialgsed katsed vesinikperoksiidiga viitavad, et protsessi saab juhtida. See võib vähendada termilise puhastuse energiakulu ja kahjulikke kõrvalsaadusi, kuid fluori lõplik saatus on veel selgitamata.",
+   "kirjeldus": {
+    "ylevaade": "PFAS-id (per- ja polüfluoroalküülained) on püsivad sünteetilised ühendid, mida kasutatakse näiteks mittenakkuvates pinnetes, veekindlates kangastes ja tuletõrjevahtudes. Kõrge temperatuur suudab neid lagundada, kuid reaktsioonide ahel on olnud halvasti mõistetud. New Jersey Tehnoloogiainstituudi (NJIT) ja Missouri ülikooli uurimisrühm avaldas ajakirjas Nature Communications tulemused, mis kirjeldavad seni varjatud lagunemisetappe.",
+    "uudsus": "Teadlased paigutasid kõrglahutusega massispektromeetri (in situ high-resolution mass spectrometry) leegi lähedale ja püüdsid kinni vaheühendid, mis püsivad vaid sekundi murdosa. Autorite sõnul on see esimene süstemaatiline uuring, mis hõlmab mitut PFAS-i rühma, sh perfluoroalküülkarboksüülhappeid (PFCA) ja perfluoroalküülsulfoonhappeid (PFSA). Isotoopmärgistuse ja keemilise püüdmise abil kinnitati süsinikuahela järkjärgulise lühenemise ning C–C, C–F ja C–S sidemete katkemise rajad. Vesinikperoksiidi lisamine parandas osa lagunemise näitajatest.",
+    "rakendused": "Teadmised aitavad optimeerida termilise töötlemise tehnoloogiaid, millega puhastatakse saastunud pinnast, jäätmeid ja kasutatud filtermaterjale. Paljud olemasolevad seadmed ei ole loodud PFAS-ide hävitamiseks ning võivad tekitada soovimatuid ühendeid, mis kahjustavad seadmeid ja suurendavad hoolduskulusid.",
+    "voimalused": "Tööparameetrite täpsem valik võib võimaldada põhjalikumat lagundamist ilma temperatuuri tõstmata või töötlusaega pikendamata, mis vähendab energia- ja tegevuskulusid. Eestile on see oluline teadmus saastunud pinnase, jäätmete ja veepuhastuse filtermaterjalide käitlemise kavandamisel ning keskkonnakeemia ja analüütilise massispektromeetria uurimisrühmadele koostöövõimalus.",
+    "valjakutsed": "Algetappide mõistmine ei tõenda täielikku hävitamist: kahjulikud ained võivad pärast algmolekulide lagunemist alles jääda. Peamine lahtine küsimus on fluori saatus – kas see muundub kogutavateks anorgaanilisteks ühenditeks või jääb ohtlikesse vormidesse. Edasi uuritakse mehhanismide erinevusi eri PFAS-ide ja töötlustingimuste vahel ning alternatiivseid meetodeid, nt elektrokeemilist lagundamist."
+   },
+   "steepv": "Keskkond",
+   "tehnoloogiad": [
+    "T19"
+   ],
+   "kriitilised_valdkonnad": [],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "STEEPV „Keskkond“: tekst käsitleb keskkonnas püsivate PFAS-ide hävitamist saastunud pinnase, jäätmete ja filtermaterjalide termilisel töötlemisel. T19 (saasteainete kõrvaldamine): uuringu eesmärk on tõhusamad PFAS-ide hävitamise meetodid väiksema kõrvalsaaduste hulgaga. ELi kriitilistest valdkondadest ega radari signaalidest ükski ei puuduta teemat otseselt; massispektromeetria on uurimismeetod, mitte arendatav sensortehnoloogia. TRL 3: tegemist on laborikatsetega mehhanismide kinnitamiseks ja esialgse tõendiga (vesinikperoksiid) protsessi juhtimise kohta.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "41d32913923b",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
+   "allika_pealkiri": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-20",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 40,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Reaalajas holograafiline sidesüsteem, mis salvestab ja taasesitab tegelikke valguslaineid arvutiga loodud 3D-lähenduste asemel, on selge teaduslik-tehnoloogiline edasiminek. Teade on siiski lühike ja konkreetsed tulemusnäitajad ning valmidustase on teadmata, mistõttu murranguliseks hindamiseks pole piisavalt tõendeid.",
+   "pealkiri": "Viiteta lainefrondi salvestus toob reaalajas holograafilise kaugsuhtluse lähemale",
+   "alapealkiri": "KAISTi prototüüp mõõdab ja taasesitab valguse amplituudi ja faasi ühest kaadrist kiirusega umbes 28 kaadrit sekundis",
+   "kokkuvote": "Lõuna-Korea KAISTi teadlased töötasid välja reaalajas holograafilise sidesüsteemi. See ei loo stseenist arvutimudelit, vaid salvestab ja taasesitab valguse tegeliku lainefrondi. Prototüüp töötab umbes 28 kaadriga sekundis ja umbes 50 ms viitega. Praegu piiravad seda ühevärviline laservalgus, laigumüra (speckle noise) ja seadmete suur mõõt.",
+   "kirjeldus": {
+    "ylevaade": "Professor YongKeun Parki juhitud KAISTi (Korea Advanced Institute of Science and Technology) töörühm esitles süsteemi, mis salvestab stseenist lähtuva valguse kompleksse lainefrondi (wavefront) ehk selle amplituudi ja faasi ning taasesitab selle ruumilise valgusmodulaatori (spatial light modulator) abil. Tulemused avaldati ajakirjas Opto-Electronic Advances.",
+    "uudsus": "Tavakaamera mõõdab ainult valguse intensiivsust, mitte faasi. Klassikaline holograafia kasutab faasi mõõtmiseks võrdluskiirt, kuid sellised interferomeetrilised süsteemid on vibratsioonitundlikud ja vajavad täpset optilist joondust. KAISTi lahendus kasutab eelnevalt kalibreeritud geomeetrilise faasi hajutit (geometric phase diffuser), mis tekitab laigumustri. Füüsikalise mudeli ja arvutuslike rekonstruktsioonialgoritmide abil leitakse sellest ühe intensiivsuskaadri põhjal nii amplituud kui ka faas. Nii pole vaja võrdluskiirt ega mitut kaadrit ühe mõõtmise kohta. Erinevalt sügavuskaameratest, mitmekaamerasüsteemidest ja arvutiga genereeritud holograafiast ei ehitata stseenist geomeetrilist mudelit.",
+    "rakendused": "Allika järgi on võimalikud rakendused holograafilised kuvarid, kaugkoostöö ja teleolu (telepresence), teaduslik visualiseerimine, haridus, meditsiiniline suhtlus ja tööstuslik kontroll. Vaataja saab rekonstrueeritud ruumis teravustada eri sügavustele, mis annab loomulikumad sügavusvihjed kui tasane ekraan või stereokuvar.",
+    "voimalused": "Tehnoloogia võib tulevikus muuta kaugsuhtlust, sest pildi asemel edastatakse valgusvälja taasesitamiseks vajalik teave. Eesti jaoks võib suund huvi pakkuda optika ja arvutusliku pilditöötluse uurimisrühmadele ning kaugmeditsiini, kaugõppe ja tööstusliku kaugkontrolli arendajatele. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Prototüüp kasutab ühevärvilist rohelist laservalgust ja pildikvaliteeti vähendab laigumüra. Edasi tuleb parandada pildi selgust, lisada täpne värviesitus, vähendada seadmete mõõtu ja suurendada kiirust. Autorite hinnangul tulenevad paljud puudused praegusest riistvarast, mitte meetodi põhimõttelistest piiridest. Edasine areng võib ühendada lainefrondi otsese mõõtmise tehisintellekti, kiirkaamerate, täiustatud valgusmodulaatorite ja andmete tihendamisega."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T07"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud sensortehnoloogiad",
+    "Täiustatud side, navigatsioon ja digitehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T06 ja T07 valiti, sest süsteemi tuum on fotoonika- ja optikakomponendid: geomeetrilise faasi hajuti ja ruumiline valgusmodulaator. Tekst rõhutab ka optilise info mõõtmist („capture the complex optical wavefront“) ja edastamist kaugsuhtluses. Kriitiline valdkond „Täiustatud sensortehnoloogiad“ põhineb valguse amplituudi ja faasi mõõtmisel ühest intensiivsuskaadrist, valdkond „Täiustatud side, navigatsioon ja digitehnoloogiad“ holograafilisel teleolul ja kaugsuhtlusel. TRL 4 tähendab laboriprototüübi demonstratsiooni. Tehisintellekti mainitakse vaid tulevikuvõimalusena, seetõttu seda kategooriat ei valitud. Radari olemasolevad signaalid uudist otseselt ei puuduta.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "e54136d5a588",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+   "allika_pealkiri": "AI can predict your risk of death from just one photo of your face",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-19",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 41,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teadustulemus, mille järgi TI ennustab ühe näofoto põhjal surmariski täpsemalt kui tavapärane erakorralise meditsiini hindamine, on olemasoleva tehnoloogia uudne rakendus meditsiinis. Sellel on võimalik mõju triaažile ja bioloogilise vananemise uurimisele, kuid tekst ei esita valideerimise ulatust.",
+   "pealkiri": "Tehisintellekt hindab erakorralise meditsiini patsiendi suremusriski ühe näofoto põhjal",
+   "alapealkiri": "Kopenhaageni Ülikooli mudel ennustas varajase surma riski 34% paremini kui tavapärane varajase hoiatuse skoor",
+   "kokkuvote": "Kopenhaageni Ülikooli teadlased treenisid Herlevi haigla erakorralise meditsiini osakonna ligi 28 000 patsiendifoto põhjal tehisintellekti mudeli, mis hindab suremusriski päeva, nädala ja kuu jooksul. Mudel ületas tavapärast varajase hoiatuse skoori (EWS) 34% ning leidis madala riskiga patsientide seast varjatud kõrge riskiga alarühma. Kliiniliseks kasutuseks see veel valmis ei ole.",
+   "kirjeldus": {
+    "ylevaade": "Uuringus kasutati 27 660 fotot, mis olid Herlevi haiglas tehtud patsientide tuvastamisvigade vältimiseks. Patsientide edasist käekäiku jälgiti Taani riiklike terviseregistrite kaudu; jälgimisperioodil suri 14 127 patsienti. Mudel hindab ühe haiglasse saabumisel tehtud näofoto põhjal surma tõenäosust ühe päeva, nädala või kuu jooksul. Tulemused avaldati ajakirjas Nature Communications.",
+    "uudsus": "Mudel ennustas varajase surma riski 34% paremini kui varajase hoiatuse skoor (Early Warning Score, EWS), mis koondab hingamissageduse, südame löögisageduse, vere hapnikuküllastuse, vererõhu ja teadvuse taseme. Tervishoiutöötajate hinnangul madala riskiga patsientide hulgast tuvastas mudel alarühma, mille surmarisk oli üle 13 korra suurem. Mudel keskendub näo keskosale ja nahatoonile ning tunneb eriti hästi ära südamehaiguste, kroonilise obstruktiivse kopsuhaiguse (COPD), diabeedi ja kroonilise neeruhaiguse tunnuseid, samuti üldise hapruse tunnuseid.",
+    "rakendused": "Uuringu põhjal sobiks lahendus erakorralise meditsiini osakondadesse, kaugvastuvõttudele (telemeditsiin) ja tööajavälistesse meditsiiniteenustesse, kus see aitaks otsustada, millised patsiendid vajavad kiiret tähelepanu või tihedamat jälgimist. Lisaks võiks see olla uus vahend bioloogilise vananemise biomarkerite uurimiseks.",
+    "voimalused": "Tehnoloogia ei vaja kalleid seadmeid ja võiks põhimõtteliselt töötada tavalises nutitelefonis, mistõttu oleks see odav ja kiire täiendus olemasolevatele hindamistele. Riikidele, kus on olemas terviseregistrid ja digitaalne tervishoiutaristu, nagu Eestis, pakub see võimalust valideerida sarnaseid mudeleid kohalike andmetega ning arendada kliinilise otsusetoe lahendusi.",
+    "valjakutsed": "Teadlaste sõnul pole tehnoloogia veel kliiniliseks kasutuseks valmis. Selle tõhusust on vaja tõendada päris tervishoiukeskkonnas ja selgitada, millised füsioloogilised tunnused ennustusi mõjutavad. Mudel peab täiendama, mitte asendama arstide ja õdede kliinilist otsustust. Juhtiv autor on asutanud USA-s ettevõtte, mis arendab kliinilisi tehisintellekti tehnoloogiaid terviseriskide hindamiseks."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01",
+    "T11"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut tehisintellekti mudelit ja selle ennustustäpsust. T01 ja „Tehisintellekt“: tegemist on 27 660 fotol treenitud tehisintellekti mudeliga, mis ületas EWS-i 34%. T11: mudel toimib täppisdiagnostika ja riskihindamise vahendina, tuvastades südamehaiguste, COPD, diabeedi ja neeruhaiguse tunnuseid ning varjatud kõrge riskiga patsiendid. TRL 4: mudel on valideeritud tagasiulatuvate haiglaandmete ja kuulsuste fotodega, kuid teadlaste sõnul pole see veel kliiniliseks kasutuseks valmis. Radari signaale ei seotud, sest tekst ei käsitle otseselt rahvastiku vananemist ega tehisintellekti määrust.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "4147fbfba0fb",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "allika_pealkiri": "A 72-year-old invention could unlock more powerful quantum computers",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-19",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 42,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teemantpõhine mikrolainevõimendi (maser-tüüpi, laserist vanem tehnoloogia) võimendab nõrku signaale üle 1000 korra väga väikese müraga. See on vana tehnoloogia uudne rakendus kvantarvutite skaleeritavuse kitsaskoha lahendamisel, ehkki tegemist on varajase uurimistulemusega.",
+   "pealkiri": "Teemantmaser kvantarvutite signaalide võimendina: 1954. aasta leiutis saab uue rakenduse",
+   "alapealkiri": "OIST-i teadlased arendasid millikelvini temperatuuril töötava teemantpõhise mikrolainevõimendi, mis lisab kvantpiirile lähedast müra ja talub magnetvälja",
+   "kokkuvote": "Okinawa Teaduse ja Tehnoloogia Instituudi (OIST) teadlased lõid teemandi elektronspinnidel põhineva maseri (mikrolainelaseri) võimendi, mis võimendab nõrku mikrolainesignaale üle 1000 korra ja lisab vaid 2,55 kvanti müra. Seade talub tugevamaid signaale kui Josephsoni parameetrilised võimendid ja töötab magnetväljas, mis võib parandada kvantarvutite täpsust ja skaleeritavust.",
+   "kirjeldus": {
+    "ylevaade": "Ülijuhtivate kvantarvutite kubittide olekut loetakse väga nõrkade mikrolainesignaalide kaudu, mida tuleb võimendada absoluutse nulli lähedasel temperatuuril. Võimendid lisavad ise müra, mis võimendub järgmistes etappides koos signaaliga ja suurendab lugemisvigade tõenäosust. OIST-i hübriidkvantseadmete töörühm (juht dr Yuimaru Kubo) arendas teemantpõhise maseri, mida kirjeldatakse ajakirjas Nature Communications.",
+    "uudsus": "Maser demonstreeriti 1954. aastal, kuus aastat enne laserit, kuid see jäi kõrvale krüogeensete töötingimuste tõttu. Kvantarvutid töötavad niigi ülimadalal temperatuuril, mis teeb maseri taas praktiliseks. Seade kasutab lämmastikulisandeid (P1-tsentreid) sisaldavat teemanti: nõrk mikrolaineväli viib spinnid kõrgemasse energiaolekusse ja sisenev signaal vallandab stimuleeritud kiirguse, võimendades signaali sagedust muutmata. Võimendus on üle 1000 korra, lisatud müra 2,55 kvanti (teoreetiline piir 0,5 kvanti). Erinevalt Josephsoni parameetrilistest võimenditest talub seade oluliselt tugevamaid signaale ning erinevalt kineetilise induktiivsuse võimenditest ei nõua see allika järgi lisajuhtmestikku ja suurt võimsust.",
+    "rakendused": "Peamine rakendus on kvantarvutite kubittide lugemine, sh mitme kubiti samaaegne lugemine ning magnetvälja vajavad pooljuhtpõhised spinnkubitid. Lisaks võib see tuua kasu spektroskoopiale, tuumamagnetresonantsile (NMR, magnetresonantstomograafia aluseks olev tehnoloogia), kõrgema lahutusega sensoritele ja fundamentaalfüüsika katsetele, näiteks tumeaine otsingule.",
+    "voimalused": "Väiksema müraga ja lihtsama juhtmestikuga võimendid võivad muuta kvantarvutid täpsemaks, töökindlamaks ja paremini skaleeritavaks. Eesti jaoks on see eelkõige jälgitav signaal kvanttehnoloogia ja täppismõõtmiste teadustöös; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Seade nõuab millikelvini temperatuure ja magnetvälja. Lisatud müra (2,55 kvanti) on veel kvantpiirist (0,5 kvanti) kõrgem. Tegemist on laborilahendusega; teadlased jätkavad arendust kommertsialiseerimise suunas, kuid ajakava pole teada."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T04 ja 'Kvanttehnoloogiad': tekst käsitleb kvantarvutite kubittide signaalide võimendamist ja skaleeritavust. 'Täiustatud sensortehnoloogiad': allikas mainib kõrgema lahutusega sensortehnoloogiaid, spektroskoopiat ja NMR-i. Signaali t4 ei seotud, sest krüptograafiat ei käsitleta. TRL 4: laboris demonstreeritud seade, kommertsialiseerimine alles arendamisel.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "c89a5f3ca6ef",
+   "url": "https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html",
+   "allika_pealkiri": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-21",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 43,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Teaduslik edasiminek: kõrge entroopiaga sulamitest elektroodid kohandavad tööajal ise oma pinnastruktuuri ning tagavad tööstuslikult olulistes tingimustes tõhusa ja väga vastupidava hapniku eraldumise. See on selge signaal roheliste vesiniku elektrolüüsitehnoloogiate arengus, kuid tulemus on alles uurimistasemel.",
+   "pealkiri": "Isetaastuva pinnaga kõrgentroopiasulamist elektroodid vee elektrolüüsiks",
+   "alapealkiri": "3D-prinditud monoliitne CoNiFeCrMo-elektrood moodustab töö käigus aktiivse pinnakihi ja püsis stabiilsena üle 1000 tunni",
+   "kokkuvote": "IMDEA Materialsi teadlased valmistasid kihtlisandustootmisega monoliitse kõrgentroopiasulamist (high-entropy alloy, HEA) elektroodi leeliselise vee elektrolüüsi jaoks. Töö käigus moodustub elektroodi pinnale aktiivne nikli- ja koobaltipõhine oksühüdroksiidikiht. Elektrood töötas suure voolutiheduse juures üle 1000 tunni ja tööstuslikult asjakohastes tingimustes 200 tundi. Tulemus võib aidata arendada vastupidavamaid elektrolüüsereid rohelise vesiniku tootmiseks.",
+   "kirjeldus": {
+    "ylevaade": "Uuringu viisid läbi IMDEA Materialsi (Hispaania) teadlased koostöös Ruhri Ülikooli (Bochum) ja Max Plancki Söeuuringute Instituudiga. Tulemused avaldati ajakirjas Advanced Functional Materials. Uuriti, kuidas viiest metallist (koobalt, nikkel, raud, kroom, molübdeen) koosnev kõrgentroopiasulamist elektrood muutub hapniku eraldumise reaktsiooni (oxygen evolution reaction, OER) käigus leeliselises vee elektrolüüsis. Just see reaktsioon piirab sageli elektrolüüsi tõhusust.",
+    "uudsus": "Elektrood valmistati kihtlisandustootmisega (additive manufacturing) ühe tervikliku detailina. Tavapärased pulbripõhised katalüsaatorid vajavad sideaineid ja kandematerjali, monoliitne lahendus aga kõrvaldab kattekihtide ja liidespindadega seotud nõrgad kohad. Uuringust selgus, et elektroodi pind rekonstrueerub töö käigus elektrokeemiliselt: osa elemente liigub materjalis ümber või leostub välja ning pinnale tekib väga aktiivne mitmemetalliline Ni/Co-oksühüdroksiidi kiht. Pinna eri metallikombinatsioonid soodustavad erinevaid reaktsiooniteid. Osa neist toetab tavapärast hapniku eraldumise mehhanismi, osa aga alternatiivset ja potentsiaalselt tõhusamat rada.",
+    "rakendused": "Peamine rakendus on leeliselised vee elektrolüüserid rohelise vesiniku tootmiseks. Laiemalt annavad tulemused teadmisi elektrokatalüsaatorite kavandamiseks, mis peavad tööstuslikes tingimustes olema nii aktiivsed kui ka vastupidavad.",
+    "voimalused": "Vastupidavamad ja tõhusamad elektroodid võivad vähendada elektrolüüserite kulusid ning toetada rohelise vesiniku tootmist suures mahus. Eesti jaoks võib suund pakkuda huvi materjaliteaduse ja elektrokeemia uurimisrühmadele ning vesiniku väärtusahela arendamisel. See eeldab, et Eestis on vastavad kompetentsid olemas; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tulemused on laboritasemel. Stabiilsust tööstuslikult asjakohastes tingimustes on näidatud 200 tunni jooksul, mis on tööstuslike elektrolüüserite eluea kõrval lühike aeg. Elementide leostumine muudab aja jooksul aktiivseid tsentreid ja reaktsioonimehhanismi, mistõttu tuleb pikaajalist käitumist veel täpsemalt mõista. Edasine areng eeldab katsetamist suuremas mõõtkavas ning tootmiskulude hindamist."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T15",
+    "T18",
+    "T20"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T15 ja Energiatehnoloogiad: tekst käsitleb vee elektrolüüsi kui rohelise vesiniku tootmise võtmetehnoloogiat ja vastupidavamaid elektrolüüsereid. T18 ning Täiustatud materjalid, tootmine ja ringlussevõtt: uuringu keskmes on kõrgentroopiasulam (CoNiFeCrMo) kui uut põlvkonda elektrokatalüsaator. T20: elektroodid valmistati kihtlisandustootmisega ehk monoliitse 3D-prinditud struktuurina. TRL 4: tegemist on laboritulemusega, mille kohta on tehtud katsed tööstuslikult asjakohastes tingimustes (200 h). Radari olemasolevaid signaale tekst otseselt ei puuduta.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "2f219fe51284",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "allika_pealkiri": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-22",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 44,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT-i teadlased rakendavad tehisintellekti vesiniku elektrolüüserite juhtimiseks muutlikes tingimustes, et vähendada materjalide lagunemist. Tegu on olemasolevate tehnoloogiate uudse kombinatsiooniga, mis võib parandada rohevesiniku tootmise majanduslikkust ja taastuvenergiaga sidumist. See on asjakohane ka Eesti vesinikuplaanide seisukohalt.",
+   "pealkiri": "Tehisintellekt vähendab rohevesiniku elektrolüüserite kulumist ligikaudu 60%",
+   "alapealkiri": "MIT teadlased ühendasid füüsikateadliku närvivõrgu ja stiimulõppe, et juhtida elektrolüüserit kõikuvate elektrihindade tingimustes nii, et seadme materjalid kuluksid vähem",
+   "kokkuvote": "MIT teadlased töötasid välja tehisintellektil põhineva juhtimisviisi, mis optimeerib veeelektrolüüseri tööd elektrihinna ja tootmisvajaduse järgi ning väldib kulumist põhjustavaid järske käivitusi ja seiskamisi. Ajakirjas Nature Chemical Engineering avaldatud 200-tunnises katses vähenes materjalide degradatsioon umbes 60%. Vesiniku hinnanguline toodang püsis samal tasemel ja riistvara ei muudetud.",
+   "kirjeldus": {
+    "ylevaade": "Taastuvelektriga töötavaid elektrolüüsereid tuleb elektrihinna ja energia kättesaadavuse järgi sageli üles ja alla reguleerida. Kiire reguleerimine kulutab seadmeid, eriti membraane, mistõttu lüheneb nende eluiga ja halveneb töövõime. MIT uurijad mõõtsid süstemaatiliselt anioonvahetusmembraaniga veeelektrolüüserite (AEMWE, anion-exchange membrane water electrolyzer) kulumist erinevates töörežiimides, sealhulgas püsitöös, voolu muutmisel, käivitus-seiskamistsüklites ja ooterežiimis.",
+    "uudsus": "Katseandmete põhjal loodi füüsikateadlik närvivõrk (physics-informed neural network), mis ennustab elemendi pinge muutumist nii lühiajaliselt kui ka pikaajalise kulumise käigus. Seda mudelit kasutati simulatsioonikeskkonnana stiimulõppele (reinforcement learning). Algoritm valis iga 15 minuti järel voolutiheduse ja üleminekute kiiruse ning arvestas otsuste kumulatiivset mõju seadme kulumisele. Võrreldes ainult elektrihinnast lähtuva strateegiaga vähenes keskmine pingetõus umbes 60%. Optimeeritud strateegia hoidis kõrge hinna ajal sageli väikest ooterežiimi voolu, selle asemel et seadme pikemaks ajaks seisata.",
+    "rakendused": "Peamine rakendus on rohevesiniku tootmise juhtimine, et pikendada elektrolüüserite kasulikku eluiga ainult tarkvara abil. Rohevesinikku saab kasutada transpordi, terasetootmise ja väetisetööstuse heitmete vähendamiseks. Autorite sõnul sobib lähenemine ka teistele elektrokeemilistele süsteemidele, näiteks akudele.",
+    "voimalused": "Tarkvarapõhine optimeerimine võib parandada rohevesiniku majanduslikku konkurentsivõimet kõikuvate elektrihindadega turgudel. Eestis, kus taastuvenergia osakaal kasvab ja elektri hind kõigub, võib selline juhtimine olla oluline elektrolüüsiprojektide tasuvuse hindamisel. Samuti näitab töö, kuidas tehisintellekt saab kiirendada materjali- ja elektrokeemiauuringuid: aastatepikkuse katsetamise asemel tehti analüüs tundidega.",
+    "valjakutsed": "Tulemused põhinevad 200-tunnistel laborikatsetel ja Texase elektrivõrgu hinnaandmetel, mitte tööstuslikul pikaajalisel kasutusel. Kulumise mehhanismid sõltuvad katalüsaatoritest ja materjalidest, seega tuleb mudel iga seadmetüübi jaoks uuesti kalibreerida. Tööstus avaldab välitingimuste kulumisandmeid harva. Li sõnul ei pruugi ainuüksi see lahendus rohevesiniku laiaks levikuks piisata. Järgmiseks sammuks on vaja katseid suuremas mastaabis ja teiste elektrokeemiliste süsteemidega."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T15",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Energiatehnoloogiad",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T15 ja Energiatehnoloogiad: tekst käsitleb otseselt rohevesiniku tootmist veeelektrolüüserite (AEMWE) abil ja nende eluea pikendamist. T01 ja Tehisintellekt: lahenduse tuum on tehisintellekt, täpsemalt füüsikateadlik närvivõrk ja stiimulõppel põhinev juhtimisalgoritm. Tehnoloogiline STEEPV-sektor, sest uudis kirjeldab tehnilist uurimistulemust. TRL 4, sest lahendust on valideeritud laboris päris elektrolüüseriga 200-tunnistes katsetes. Olemasolevaid radarisignaale ei seotud, sest ükski neist ei puuduta uudist otseselt.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "45510f929302",
+   "url": "https://spectrum.ieee.org/chinese-memory-industry",
+   "allika_pealkiri": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-21",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 45,
+   "hinne": 7,
+   "liik": "kontekstitegur",
+   "hinde_pohjendus": "Hiina mälukiibitootjate (CXMT, YMTC) kiire kasv ülemaailmseks konkurendiks, sh esimene LPDDR6 DRAM tarbeseadmes ja HBM-tootmise plaanid, viitab uuele tööstuslikule võimekusele ja pooljuhtide tarneahela geopoliitilisele nihkele. See on strateegiline kontekstitegur, mis mõjutab ka Euroopa tehnoloogilist sõltumatust.",
+   "pealkiri": "Hiina mälukiibitootjad (CXMT, YMTC) tõusevad ilma EUV-litograafiata globaalseteks konkurentideks",
+   "alapealkiri": "LPDDR6 DRAM esimeses tarbeseadmes, kasvav NAND-i ja HBM-i tootmine ning geopoliitika kujundavad 2027. aasta mälukiibiturgu",
+   "kokkuvote": "Hiina mälutootjad CXMT ja YMTC on saavutanud olulise turuosa: CXMT-l on 10% ülemaailmsest DRAM-tulust ja YMTC tarnib 14% NAND-mälu bittidest. CXMT tõi turule esimese LPDDR6 DRAM-iga tarbeseadme. Ettevõtted laiendavad tootmist vanema DUV-litograafiaga. HBM-mälus on see ekspordipiirangute tõttu keerulisem ning USA turg jääb poliitilistel põhjustel suuresti suletuks.",
+   "kirjeldus": {
+    "ylevaade": "Hiina mälukiibitööstus, mis enne 2016. aastat ülemaailmsel turul sisuliselt puudus, on muutunud arvestatavaks jõuks. 2026. aasta teises kvartalis oli CXMT osa ülemaailmsest DRAM-tulust (dynamic random-access memory) Counterpoint Researchi andmetel 10%. YMTC tarnib 14% NAND-välkmälu bittidest. Septembris tõi Xiaomi turule nutitelefoni, milles on CXMT LPDDR6 DRAM. See on esimene tarbeelektroonika seade sellise mäluga.",
+    "uudsus": "Uudne on see, et arenenud mälu valmistatakse ilma ekstreemse ultraviolettkiirguse (EUV, extreme ultraviolet) litograafiata, kasutades vanemaid sügava ultraviolettkiirguse (DUV, deep ultraviolet) seadmeid. See on võimalik, sest JEDEC-i standardid määravad kiibi liidese, mitte valmistamisviisi. CXMT kavatseb arendada 4F² DRAM-disaini, mis võiks mälurakke vähendada ligikaudu kolmandiku võrra, ning hiljem kasutada 3D-virnastamist. NAND-mälu tihedus sõltub peamiselt 3D-kihtide arvust, mitte litograafiast.",
+    "rakendused": "DRAM-i kasutatakse nutitelefonides ja arvutites. Kõrge ribalaiusega mälu (HBM, high-bandwidth memory) on andmekeskuste tehisintellekti protsessorite põhimälu. NAND-mälu kasutatakse tarbeelektroonikas ja andmekeskustes. CXMT HBM3E esmane strateegiline väärtus on leevendada Hiina enda tehisintellekti ökosüsteemi mälupuudust.",
+    "voimalused": "Täiendav tootmisvõimsus võib alandada tehisintellekti buumist tingitud kõrgeid mäluhindu. CXMT-l oli 2026. aastal hinnanguliselt umbes 350 000 DRAM-vahvli käivitust kuus ja 2027. aastal võib see tõusta 420 000-ni. YMTC kolm uut Wuhani tehast peaksid tootma kumbki 100 000 vahvlit kuus. Eestile kui elektroonika ja andmekeskuste kasutajale tähendab see laiemat tarnijate valikut. Samas tuleb kaaluda tarneahela turvalisust ja liitlaste seisukohti.",
+    "valjakutsed": "HBM-mälu tootmisel on EUV puudumine Hiina tootjatele takistus: CXMT-l on HBM3E tootmisega teadaolevalt probleeme. Morgan Stanley prognoosib CXMT HBM-toodangu kasvu 20 000 vahvlilt kuus 2026. aastal kuni 70 000 vahvlini 2028. aastal, samas kui Micron jõudis hinnanguliselt 100 000-ni juba 2026. aasta lõpuks. USA ekspordipiirangud ja poliitiline surve hoiavad Hiina mälu USA turult eemal: Apple'i katse kasutada CXMT mälu pälvis kriitikat. Allikate hinnangul jõuab Hiina mälu siiski ülejäänud maailma turgudele. Mälupuudust see laienemine allika hinnangul ei lahenda."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid"
+   ],
+   "seotud_signaalid": [
+    "p2",
+    "v1"
+   ],
+   "trl": "9",
+   "kategooriate_pohjendus": "Tekst käsitleb DRAM-, NAND- ja HBM-mälukiipide tootmist ning EUV- ja DUV-litograafiat, mistõttu valiti T06 ja ELi kriitiline valdkond „Täiustatud pooljuhid”. Signaal p2 (geopoliitiline killustumine) on seotud USA, Hollandi ja Jaapani ekspordipiirangutega ning sellega, et Hiina mälu jääb USA turult välja. Signaal v1 (digitaalne suveräänsus) on seotud sellega, et Hiina riiklike fondide toetus ja HBM3E tootmine on suunatud oma tehisintellekti ökosüsteemi mäluvajaduse katmisele. TRL on 9, sest LPDDR6 DRAM on juba müügil olevas Xiaomi telefonis ning NAND- ja DRAM-mälu toodetakse masstootmises.",
+   "uudsus": 3,
+   "moju": 4
+  },
+  {
+   "id": "96dc5e10ac3d",
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "allika_pealkiri": "Companies Race to Make Their Cochlear Implants Invisible",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-21",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 46,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Täielikult implanteeritavad kohleaarimplantaadid on kliinilistes katsetes ja liiguvad FDA heakskiidu suunas, mis tähendab olulist meditsiinitehnoloogilist arenguhüpet olemasoleva tehnoloogia uuel tasemel. Signaal on selge, kuid kitsa rakendusvaldkonnaga ega mõjuta Eesti majandust otseselt.",
+   "pealkiri": "Täielikult implanteeritavad kuulmisimplantaadid: väline riistvara viiakse naha alla",
+   "alapealkiri": "Med-El tõi Euroopas turule esimese täielikult implanteeritava sisekõrvaimplantaadi, Cochleari ja Envoy Medicali süsteemide olulised kliinilised verstapostid on oodata 2027. aastal",
+   "kokkuvote": "Sisekõrvaimplantaatide (cochlear implant) väline mikrofon, protsessor ja aku viiakse täielikult naha alla. Med-El tõi 2026. aasta septembris Euroopas turule esimese kaubandusliku süsteemi. Cochlear ja Envoy Medical lõpetavad kliinilisi uuringuid ning kavandavad müügiloa taotlemist. Peamised küsimused on, kas kuulmise kvaliteet jõuab tavaimplantaatide tasemele ja kui hästi seadmeid saab uuendada.",
+   "kirjeldus": {
+    "ylevaade": "Tavaline sisekõrvaimplantaat koosneb kõrva taha kantavast mikrofonist ja heliprotsessorist ning sisekõrva paigaldatud elektroodidest, mis stimuleerivad otse kuulmisnärvi. Täielikult implanteeritavates süsteemides on kõik komponendid naha all. Turul on kolm põhitegijat: Med-El (Austria), Cochlear (Austraalia) ja Envoy Medical (USA).",
+    "uudsus": "Arendajad on lahendanud mitu keerulist insenertehnilist ülesannet: madala energiatarbega signaalitöötluse (mõnisada mikrovatti), juhtmevaba laadimise ja keha tekitatud müra summutamise. Cochlear lahutab sissepoole suunatud mikrofoni abil välisheli signaalist kehamüra. Med-Eli TICI Unico laeb aku induktiivpooli kaudu: tunniajane laadimine annab terve päeva kasutust. Envoy ja Harvardi teadlased kasutavad naha alla paigutatud mikrofoni asemel keskkõrva luule kinnitatud piesoelektrilist andurit, et säilitada väliskõrva loomulik roll heli suunamisel.",
+    "rakendused": "Peamine rakendus on raske kuulmislangusega inimeste kuulmise taastamine. Kasutajad saavad kuulda ööpäev läbi, ka magades, duši all, ujudes ja sporti tehes, ilma et väline seade võiks kaduda või kahjustuda.",
+    "voimalused": "Envoy uuringu esimese kümne osaleja keskmine sõnatuvastuse tulemus tõusis aastaga 15 protsendilt 53 protsendile. Täielik implanteeritavus võib suurendada praegu madalat kasutuselevõttu: 2015. aastal sai USA-s implantaadi vaid 13% sobivatest inimestest. Eesti jaoks on tegu eelkõige tervishoiu ja meditsiiniseadmete hankimise küsimusega. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Cochleari varasem seade jäi sõnatuvastuses välisprotsessoritele alla, eriti vaikses keskkonnas. Siseseadmete riistvara uuendamise võimalused on piiratud, Med-Eli aku ei ole vahetatav ning operatsiooniriskid jäävad samaks. Eksperdid hoiatavad, et nähtamatuse rõhutamine võib kuulmislangusega seotud häbimärgistamist süvendada. 2027. aasta uuringutulemused näitavad, kas need süsteemid suudavad tavaimplantaatidega võistelda."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T12"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "8",
+   "kategooriate_pohjendus": "T12 valiti, sest seadme elektroodid stimuleerivad otse kuulmisnärvi, mis on neurostimulatsioon. „Täiustatud sensortehnoloogiad“ valiti, sest tekstis kirjeldatakse keskkõrva luule kinnitatud piesoelektrilisi andureid ja kehamüra summutavaid nahaaluseid mikrofone. TRL 8: Med-Eli süsteem on Euroopas kaubanduslikult saadaval, kuid Cochleari ja Envoy seadmed on alles müügiloale eelnevates kliinilistes uuringutes. Ükski radari olemasolev signaal ei ole tekstiga otseselt seotud.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "cd131da6235b",
+   "url": "https://www.innovationnewsnetwork.com/new-laser-chip-system-developed-by-chalmers-university/76993/?utm_source=rss&utm_medium=rss&utm_campaign=new-laser-chip-system-developed-by-chalmers-university",
+   "allika_pealkiri": "New laser chip system developed by Chalmers University",
+   "voog": "Innovation News Network",
+   "kuupaev": "2026-12-22",
+   "leitud": "2026-12-22",
+   "staatus": "ootel",
+   "issue": 47,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Chalmersi tehnikaülikooli teadlased on loonud ühele kiibile integreeritud ülitäpse ja paindliku lasersüsteemi, mis on selge integreeritud fotoonika teadusarengu signaal. Uudise tekst on siiski lühike ja rakenduste kohta konkreetseid tõendeid napib.",
+   "pealkiri": "Kiibile integreeritud optiline parameetriline ostsillaator ühendab laservalguse sagedusstabiilsuse, võimsuse ja lainepikkuse paindlikkuse",
+   "alapealkiri": "Chalmersi tehnikaülikooli, Twente ülikooli ja Aluvia Photonicsi uurijad näitasid väikest fotoonikakiipi, mis summutab ise sageduskõikumisi",
+   "kokkuvote": "Rootsi Chalmersi tehnikaülikooli teadlased töötasid koos Twente ülikooli ja ettevõttega Aluvia Photonics välja kiibipõhise lasersüsteemi. Optilise parameetrilise ostsillaatori (OPO) abil ühendab see kõrge sagedusstabiilsuse, suure optilise võimsuse ja laia lainepikkuste vahemiku. Võimalikud kasutusalad on isejuhtivate sõidukite andurid, kosmoseside ja kaasaskantavad mõõteriistad.",
+   "kirjeldus": {
+    "ylevaade": "Chalmersi tehnikaülikooli uurimisrühm töötas koos Aluvia Photonicsi ja Twente ülikooliga välja väikesele fotoonikakiibile mahutatud laserisüsteemi. Täppismõõtmine, keskkonnaseire ja kiudoptiline side vajavad valgust, mille sagedus on täpselt määratud, ajas stabiilne ja võimalikult paljudel lainepikkustel kättesaadav. Seadmete väiksemaks muutudes tuleb selliseid valgusallikaid integreerida ka väikestesse süsteemidesse.",
+    "uudsus": "Süsteem kasutab optilist parameetrilist ostsillaatorit (optical parametric oscillator, OPO), mis tekitab ühe sagedusega laservalgusest stabiilset valgust teistel sagedustel. OPO tehnoloogia ei ole uus, kuid selle kasutamist on piiranud vajadus äärmiselt stabiilse pumplaseri järele. Uus lahendus summutab sageduskõikumisi ise. Professor Victor Torres Company sõnul õnnestus esmakordselt ühendada ühel kiibil kõrge sagedusstabiilsus, suur optiline võimsus ja lai lainepikkuste vahemik, sealhulgas lainepikkused, mis on turul olevate süsteemidega raskesti saavutatavad.",
+    "rakendused": "Allika järgi on võimalikud kasutusalad isejuhtivate sõidukite andurid, kosmosesidesüsteemid, kaasaskantavad mõõteriistad, täppismõõtmine, keskkonnaseire ja kiudoptiline side.",
+    "voimalused": "Pikemas plaanis on eesmärk viia praegu suuri ja keerukaid optilisi süsteeme vajavad tehnoloogiad kiibi mõõtkavasse. See võib vähendada andurite ja sideseadmete mõõtmeid ning laiendada nende kasutust. Eestile võib see pakkuda huvi fotoonika, anduritehnoloogia, kosmosetehnoloogia ja autonoomsete süsteemide teadus- ja arendustegevuses, kuid allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tegu on teadusuuringu tulemusega. Teadlaste sõnul tuleb kolme omaduse ühendamine ühel kiibil (äärmuslik sagedusstabiilsus, kiudsüsteemidega võrreldav optiline võimendus ja lainepikkuse paindlikkus) alles pikaajaline eesmärk. Allikas ei kirjelda tootmise mastaapimist, maksumust ega tootestamise ajakava."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T07"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“: tekst kirjeldab laserisüsteemi, mis on integreeritud väikesele fotoonikakiibile („integrated on a small photonic chip“). T07 ja „Täiustatud sensortehnoloogiad“: tehnoloogia on mõeldud täppismõõtmiseks, andurite jaoks (isejuhtivate sõidukite andurid, „sensing“) ja sideks („fibre-optic communications“, „communications“). Autonoomseid süsteeme ja kosmost mainitakse vaid võimalike kasutusaladena, seetõttu neid kategooriaid ei valitud. TRL 4: tegemist on laboris valideeritud kiibisüsteemiga, mida kirjeldatakse teadusuuringus.",
+   "uudsus": 4,
+   "moju": 3
+  },
   {
    "id": "228c6c9ff0d0",
    "url": "https://www.nature.com/articles/d41586-026-03861-y",
@@ -2026,6 +2353,71 @@
   "87302a2aec72": "2026-12-21",
   "4b740a5cb1b8": "2026-12-21",
   "c8831dd25cac": "2026-12-21",
-  "bb70c020e77d": "2026-12-21"
+  "bb70c020e77d": "2026-12-21",
+  "1d80030fa08c": "2026-12-22",
+  "77f6f16cf7b2": "2026-12-22",
+  "1c40985d0542": "2026-12-22",
+  "41d32913923b": "2026-12-22",
+  "ab814d6e2d83": "2026-12-22",
+  "e54136d5a588": "2026-12-22",
+  "ce62a9e9afe7": "2026-12-22",
+  "4147fbfba0fb": "2026-12-22",
+  "ada98ff0ad61": "2026-12-22",
+  "eb90202683fe": "2026-12-22",
+  "92a15eaca05a": "2026-12-22",
+  "018a55fb9fb1": "2026-12-22",
+  "53219799b96b": "2026-12-22",
+  "60a6087441d6": "2026-12-22",
+  "6cab24d9ddf2": "2026-12-22",
+  "3d7a9a81e016": "2026-12-22",
+  "b9576e9916aa": "2026-12-22",
+  "81e16c5cf091": "2026-12-22",
+  "21835ddff2a4": "2026-12-22",
+  "54a0d4d8da8f": "2026-12-22",
+  "81cff40ba860": "2026-12-22",
+  "12e1ab72f825": "2026-12-22",
+  "0470671cd7ed": "2026-12-22",
+  "c89a5f3ca6ef": "2026-12-22",
+  "75db1c3084de": "2026-12-22",
+  "31a44a41805e": "2026-12-22",
+  "96d73e962be9": "2026-12-22",
+  "4a40efcd9889": "2026-12-22",
+  "4c1a0be03219": "2026-12-22",
+  "8d12daa4ae0d": "2026-12-22",
+  "84830d0b18ad": "2026-12-22",
+  "a4a1d4f623d1": "2026-12-22",
+  "2f219fe51284": "2026-12-22",
+  "20fd135a3a50": "2026-12-22",
+  "9dcb646979f1": "2026-12-22",
+  "1ac3744caa9c": "2026-12-22",
+  "0927e46ddeae": "2026-12-22",
+  "7266bb2b9778": "2026-12-22",
+  "606399e29c9e": "2026-12-22",
+  "a865d7bae4f0": "2026-12-22",
+  "454545459dca": "2026-12-22",
+  "02c4ee198c41": "2026-12-22",
+  "5d589a2e6ed1": "2026-12-22",
+  "2fdaa7906030": "2026-12-22",
+  "dc43c21127a5": "2026-12-22",
+  "45510f929302": "2026-12-22",
+  "96dc5e10ac3d": "2026-12-22",
+  "3aed8507c520": "2026-12-22",
+  "b5e3314cd0d1": "2026-12-22",
+  "7b21f1fed749": "2026-12-22",
+  "cd131da6235b": "2026-12-22",
+  "406455604a6a": "2026-12-22",
+  "0f3503dc722f": "2026-12-22",
+  "c3321a528e25": "2026-12-22",
+  "ee53caa50975": "2026-12-22",
+  "36ad2f0dafcb": "2026-12-22",
+  "4734be92f6c4": "2026-12-22",
+  "c2af8c832fb4": "2026-12-22",
+  "9a3fefa342f7": "2026-12-22",
+  "25428723eae9": "2026-12-22",
+  "79ff08c7004d": "2026-12-22",
+  "23786ade146a": "2026-12-22",
+  "e01dfb101a8d": "2026-12-22",
+  "61514877ab85": "2026-12-22",
+  "bb31624ee3e9": "2026-12-22"
  }
 }
