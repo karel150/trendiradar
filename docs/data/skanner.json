@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-22T12:49:31+00:00",
+ "uuendatud": "2026-12-23T12:23:34+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,24 +248,24 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 65,
-  "signaale": 9,
+  "hinnatud": 50,
+  "signaale": 6,
   "vigu": 0,
   "kasutus": {
-   "sisend": 32786,
-   "valjund": 28793,
-   "vahemalust": 99568,
-   "paringuid": 74
+   "sisend": 17910,
+   "valjund": 19201,
+   "vahemalust": 71464,
+   "paringuid": 56
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 10
+   "uusi": 3
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 8
+   "uusi": 7
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
@@ -281,15 +281,15 @@
   },
   "MIT News – teadus": {
    "ok": true,
-   "uusi": 8
+   "uusi": 4
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 4
+   "uusi": 2
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 3
+   "uusi": 1
   },
   "Innovation News Network": {
    "ok": true,
@@ -309,6 +309,218 @@
   }
  },
  "signaalid": [
+  {
+   "id": "089e725800a5",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "allika_pealkiri": "This bacteria-powered computer gets more powerful as it grows",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-22",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 48,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Bakteritel põhinev elav arvuti, mis kasutab paljunemist paralleelarvutuseks, on uudne bioarvutuse teaduslik areng ning sellel on võimalik mõju tehisintellektile, krüptograafiale ja molekulaarbioloogiale. Tekst on siiski lühike ja varajase valmidusastmega, praktilise rakendatavuse kohta tõendid puuduvad.",
+   "pealkiri": "Bakteritel põhinev biokompuuter, mille arvutusvõimsus kasvab bakterite paljunedes",
+   "alapealkiri": "McGilli ülikooli juhitud teadlased kodeerisid matemaatilise ülesande mikrofluidikavõrku, kus jagunevad bakterid uurivad paralleelselt võimalikke lahendusi",
+   "kokkuvote": "McGilli ülikooli juhitud rahvusvaheline meeskond lõi elusa arvuti, milles bakterid liiguvad läbi mikroskoopiliste kanalite võrgu ja uurivad korraga paljusid matemaatilise ülesande lahendusteid. Bakterite paljunemine suurendab „protsessorite“ arvu. Tehnoloogia on mõeldud täiendama elektroonilisi ja kvantarvuteid, näiteks krüpteerimise, molekulaarbioloogia ja tehisintellekti keerukate ülesannete lahendamisel.",
+   "kirjeldus": {
+    "ylevaade": "Teadlased esitasid klassikalise matemaatilise ülesande valikuid kaardistava diagrammina ja muutsid selle füüsiliseks mikrokanalite võrguks (mikrofluidika, microfluidics). Iga rada võrgus vastab võimalikule lahendusele ning spetsiaalsed loogikavärava-ristmikud (logic gate junctions) toimivad otsustuspunktidena. Bakterid levivad võrgus, nende liikumist jälgitakse ja automaatse pildianalüüsiga taastatakse edukad rajad. Bakterite paljunemist reguleeritakse temperatuuri abil, et kanalid ei ummistuks. Töö avaldati ajakirjas Microsystems ja see on kahe aastakümne rahvusvahelise koostöö tulemus.",
+    "uudsus": "Erinevalt elektroonilisest kiibist, mis teeb järjestikku miljoneid operatsioone sekundis, kasutab süsteem massilist paralleelsust: bakterite jagunemine loob uusi bioloogilisi „protsessoreid“, mistõttu arvutusvõimsus kasvab eksponentsiaalselt ja ulatub ülesande suuruseni. Autorite sõnul vajab lähenemine vaid murdosa tavapäraste arvutite mälust ja ressurssidest.",
+    "rakendused": "Autorid näevad rakendusi krüpteerimises, molekulaarbioloogias (nt valkude struktuuri kaardistamine) ja tehisintellektis – ülesannetes, mille lahendamine võtaks tavaarvutitel aastaid või sajandeid. Tehnoloogia on mõeldud täiendama, mitte asendama elektroonilisi ja kvantarvuteid.",
+    "voimalused": "Autorite visioon on odav ja vähe ressursse tarbiv arvutustööriist kombinatoorsete ülesannete jaoks. Eestile võib see pakkuda huvi sünteetilise bioloogia, mikrofluidika ja krüptograafia uurimisrühmade jaoks ning interdistsiplinaarse koostöö teemana; ELi rahastus osalemine viitab Euroopa koostöövõimalustele. Allikas Eesti kohta otseselt midagi ei ütle.",
+    "valjakutsed": "Tegemist on laboritasemel demonstratsiooniga ühe klassikalise ülesande peal. Allikas ei esita võrdlusandmeid kiiruse ega skaleeruvuse kohta. Iga ülesanne tuleb füüsiliselt võrguks kodeerida ning tulemuste lugemine sõltub pildianalüüsist. Bakterite kasvu juhtimine ja ülesannete suuruse kasv jäävad edasise uurimise küsimusteks."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T09"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue arvutusmeetodiga. T09 ja „Biotehnoloogiad“: arvutus põhineb elusbakterite paljunemisel ja liikumisel mikrofluidikavõrgus, mida juhitakse bioloogiliste parameetrite (temperatuur) abil. Krüpteerimist ja tehisintellekti mainitakse vaid võimalike rakendustena, seega T05, T01 ja vastavaid signaale (nt t4) ei valitud. TRL 3: eksperimentaalne kontseptsioonitõendus laboris ühe matemaatilise ülesande peal. Uudsus 4 põhjusega „täiesti uus arvutusviis“; mõju 2, kuna praktiline kasutus on kauge ja allikas ei esita jõudluse võrdlusi.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "b0d9ec1c75bc",
+   "url": "https://techxplore.com/news/2026-12-skin-ultrathin-display.html",
+   "allika_pealkiri": "A 'second skin' that changes color on command: Ultrathin display stretches, bends and breathes",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-23",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 49,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Ülihõõrdunud, venivat ja hingavat madalpingelist nahakuvarit kirjeldav uurimistulemus on uudne materjali- ja elektroonikaalane areng, millel on võimalikud rakendused meditsiinis ja inimese-masina liidestes. Lühike tekst ei anna siiski täpseid tehnilisi näitajaid ega valmidustaset, mistõttu on hinnang mõõdukas.",
+   "pealkiri": "Ülioõhuke elektrokroomne „teine nahk“: venivad, painduvad ja hingavad nahakuvarid",
+   "alapealkiri": "Tokyo ülikooli teadlased näitasid alla 6 µm paksust nahale kleepuvat kuvarit, mis muudab värvi 2-voldise pinge toimel",
+   "kokkuvote": "Tokyo ülikooli tööstusteaduse instituudi meeskond arendas elektrokroomse kuvari, mis on alla 6 µm paksune, kleepub iseseisvalt nahale, laseb niiskust läbi ja töötab ka 50% venitusel. Õhuke elektrolüüdikiht võimaldab kuni 50 µm suuruseid detaile. Tegu on laboriprototüübiga, pikemad katsed nahal on veel tegemata.",
+   "kirjeldus": {
+    "ylevaade": "Ajakirjas npj Flexible Electronics avaldatud uuringus kirjeldatakse „elektrokroomset teist nahka“ (electrochromic second skin, ESS). Kuvar ei kiirga valgust, vaid muudab väikese pinge (2 V) toimel värvi. Seade koosneb peamiselt ülioõhukesest elektrolüüdikihist kahe juhtiva pehme polümeerikihi vahel. See on alla 6 µm paksune, kleepub ise nahale ja järgib selle peeneid kortse.",
+    "uudsus": "Võtmeelement on umbes 1,5 µm paksune elektrolüüdikiht, mis muudab seadme pehmemaks ja hingavamaks ning piirab värvimuutust naaberpikslites. Seetõttu saab kuvada kuni 50 µm suuruseid detaile, mis on allika järgi umbes 125 korda peenem kui varasematel elektrokroomsetel kuvaritel. Seade töötab 50% venitusel ning pärast 1000 tsüklit 20% venitust ja laseb niiskust läbi sarnaselt meditsiinilise kilesidemega. Demonstratsioonis kuvati käsivarrel 4×4 pikslimaatriksil tähti.",
+    "rakendused": "Autorite hinnangul võiks lahendust kasutada kantavate andurite terviseandmete kuvamiseks, interaktiivses kosmeetikas ja moes ning naha enda muutmiseks dünaamiliseks kuvariks.",
+    "voimalused": "Madalpinge ja hingavus loovad eeldused ohutuks pikaajaliseks kandmiseks koos kantavate anduritega. Eestile võib suund pakkuda huvi painduva elektroonika, pehmete materjalide ja digitervise lahenduste uurimisel ja arendamisel, kuid allikas otsest Eesti seost ei too.",
+    "valjakutsed": "Kuvar ei suuda näidata erksaid värve nagu valgust kiirgavad ekraanid ning vajalikud on pikemad katsed reaalsetes oludes nahal. Demonstreeritud pikslimaatriks on väike (16 pikslit). Edasine areng sõltub vastupidavuse, eraldusvõime ja integreerimise tõestamisest."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18",
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "Tehnoloogiline sektor, sest tegu on uue kuvaritehnoloogiaga. T18 ja kriitiline valdkond „Täiustatud materjalid“: seade põhineb ülioõhukesel elektrolüüdikihil ja juhtivatel pehmetel polümeeridel. T06: tegemist on elektroonikakomponendiga (kuvar, pikslimaatriks). TRL 3: laborikatse ja demonstratsioon käsivarrel, pikemad katsed nahal on tekstis märgitud puuduvaks. Radari signaalidega otsest seost pole.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "f4c4236c2e91",
+   "url": "https://techxplore.com/news/2026-12-3d-memory-alloy-sequence.html",
+   "allika_pealkiri": "3D-printed memory alloy changes shape in a preset sequence when heated",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-22",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 50,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "3D-prinditud kujumälusulam, mis muudab kuumutamisel kuju eelnevalt määratud järjestuses, on uudne materjaliteaduse ja lisaaditiivse tootmise kombinatsioon, mis võimaldab mitmefunktsionaalseid ühest detailist komponente. Tegu on varajase uurimistasemega ja tekst on lühike, kuid see on selge tehnoloogiasignaal.",
+   "pealkiri": "3D-prinditud nitinoolist osa, mis muudab kuumutamisel kuju etteantud järjekorras",
+   "alapealkiri": "Laseri parameetrite tsoonipõhine juhtimine loob ühes metallosas eri aktiveerimistemperatuuriga piirkonnad",
+   "kokkuvote": "Texas A&M ülikooli teadlased printisid laser-pulberkihtsulatusega (laser powder bed fusion) nikli-titaani sulamist ühe osa, mille viiel tsoonil on erinev niklisisaldus ja seega erinev aktiveerimistemperatuur. Kuumutamisel liigub osa astmeliselt, ületades 6% deformatsiooni ja taastades üle 96% kujust. Lähenemine võib asendada mitmest detailist koostatud seadmeid ühe prinditud osaga.",
+   "kirjeldus": {
+    "ylevaade": "Nikli-titaani sulam ehk nitinool on kujumälusulam: see on ülielastne (superelasticity) ning võib kuumutamisel taastada algse kuju (kujumäluefekt, shape memory effect). Käitumise määravad temperatuur ja niklisisaldus – 0,1% nikli muutus nihutab ümberlülitustemperatuuri üle 10 °C. Texas A&M ülikooli meeskond jagas prinditava osa viieks 2 mm tsooniks ja kasutas igas erinevat laseri võimsust ning skaneerimiskiirust. Töö avaldati ajakirjas Additive Manufacturing.",
+    "uudsus": "Tavaliselt peetakse nikli aurustumist printimisel probleemiks; siin kasutati seda teadlikult materjali keemia ruumiliseks juhtimiseks. Autorite sõnul on see esimene astmelise aktiveerimise (stepwise actuation) demonstratsioon ühes gradientses nitinoolosas. Ühes osas võivad mõned tsoonid olla ülielastsed ja teised kujumäluga, ilma liidete või järeltöötluseta. Tõmbel saavutati üle 6% deformatsiooni ja üle 96% kujutaastumist, mis on võrreldav ühtlase prinditud nitinooliga.",
+    "rakendused": "Autorid nimetavad pehmet robootikat (soft robotics), kuju muutvaid lennundus- ja kosmosestruktuure ning meditsiiniseadmeid. Survekoormusel sujuvam reaktsioon võiks sobida energiat neelavatesse summutitesse ja tahkisjahutussüsteemidesse (solid-state cooling).",
+    "voimalused": "Lähenemine võib lihtsustada seadmete ehitust, vähendades detailide arvu ja liitekohti. Eestile võib see pakkuda huvi materjaliteaduse ja metallide kihtlisandustootmise uurimisrühmadele ning meditsiiniseadmete ja robootikaga tegelevatele ettevõtetele, kuid allikas otseseid Eesti seoseid ei too.",
+    "valjakutsed": "Samad laseri seaded andsid eri tulemusi sõltuvalt osa geomeetriast ja tsoonide printimise järjekorrast, sest kitsastes tsoonides kogunes soojust. Seega ei piisa laseri energiast tulemuse ennustamiseks. Järgmisena plaanitakse uurida tsoonidevahelisi piire ja osade vastupidavust korduval kasutamisel."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T20",
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T20: tehnoloogia põhineb 3D-printimisel (laser-pulberkihtsulatus) ja printimise parameetrite juhtimisel. T18: tegemist on funktsionaalselt gradientse nutika materjaliga (nitinool, kujumälusulam). ELi valdkond 'Täiustatud materjalid, tootmine ja ringlussevõtt' vastab otseselt kihtlisandustootmisele ja uudsetele sulamitele. TRL 3: laboris tõestatud kontseptsioon katsekehadel, väsimuskatsed ja tsoonipiiride uuringud on veel tegemata. Radari signaalidega otsest seost ei ole (t5 puudutab digitaalseid kaksikuid, mida tekst ei käsitle).",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "368489c3354f",
+   "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+   "allika_pealkiri": "New process turns 100% waste plastic into construction blocks at industrial scale",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-22",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 51,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Seoul National University ja Korea Science Co. on viinud 100% jäätmeplastist ekstrusiooni teel valmistatud ehitusplokkide tehnoloogia tööstuslikku masstootmisse, mis tähendab uut tootmisvõimekust ringmajanduse ja ehitusmaterjalide ristumiskohas. See on asjakohane ka Eesti jäätmekäitluse ja ehitussektori jaoks, kuigi tekst ei esita andmeid materjali omaduste ega toimivuse kohta.",
+   "pealkiri": "Pidev ekstrusioon võimaldab toota täielikult plastijäätmetest ehitusplokke tööstuslikus mahus",
+   "alapealkiri": "Seouli Riikliku Ülikooli ja Korea Science Co. Ltd. kuusnurksed moodulplokid on jõudnud masstootmisse, esimene kasutusala on rannikukaitse",
+   "kokkuvote": "Lõuna-Korea teadlased ja ettevõte on arendanud pideva ekstrusiooni (continuous extrusion) tehnoloogia, millega toodetakse 100% plastijäätmetest moodulehitusplokke. Katsetes oli plokkide tõmbetugevus umbes viis korda suurem kui tavalisel betoonil ja survetugevus betooniga võrreldav. Masstootmine on alanud. Esimene kasutusala on rannikuerosiooni tõrje, kuid kasvuhoonegaaside säästu pole veel kvantifitseeritud.",
+   "kirjeldus": {
+    "ylevaade": "Seouli Riikliku Ülikooli professori Thomas Kangi juhitud uurimisrühm töötas koos ettevõttega Korea Science Co. Ltd. välja tehnoloogia, millega plastijäätmetest kui ainsast toorainest toodetakse ekstrusiooni teel ehitusmaterjale. Kuusnurkse ristlõikega õõnsad plokid ühendatakse taaskasutatud plastist liitevarrastega ning õõnsused saab täita killustikuga. Tehnoloogia on patenteeritud ja täismahus masstootmine on alanud.",
+    "uudsus": "Varasemad lahendused on tuginenud peamiselt survevormimisele (compression molding), mis piirab tootmiskiirust ja -mahtu. Plastijäätmete ebaühtlased omadused on raskendanud stabiilset etteannet ja pidevat ekstrusiooni. Uurimisrühm lahendas need töötlemisprobleemid ja liikus laboriprototüüpidelt tööstuslikule masstootmisele. Korea Testimis- ja Uurimisinstituudi (KTR) katsetes jäid tuvastatud ained pinnasereostuse rangeima kategooria piiridesse. Korea Kvaliteedifond (KFQ) valideeris kasvuhoonegaaside heitkoguste vähenemise kvantifitseerimise metoodika.",
+    "rakendused": "Esimese kasutusalana on kavas rannikuerosiooni kaitserajatised. Hiljem on kavas laieneda madalatele tugiseintele, elamute piirdeseintele, haljastusrajatistele ja kaldakindlustustele, kuid seda alles pärast konstruktsiooniarvutusi ja lisahindamisi. Pikemas plaanis on eesmärk asendada 30–50% tavapärastest ehitusmaterjalidest.",
+    "voimalused": "Tehnoloogia loob plastijäätmetele suuremahulise ja stabiilse turu ning võib vähendada tsemendipõhiste materjalide kasutust ja seeläbi ehitussektori süsinikuheidet. Arendajad näevad võimalust tunnustamiseks vabatahtlikul süsinikuturul (voluntary carbon market, VCM). Eesti jaoks võib lahendus pakkuda huvi plastijäätmete ringlussevõtu laiendamisel ning ranniku- ja kaldakindlustuste rajamisel. Ülikooli ja ettevõtte koostöömudel võib olla eeskujuks ka Eesti teadus- ja arendustegevusele.",
+    "valjakutsed": "Tegelik süsiniku sääst on veel kvantifitseerimata ning see tuleb määrata olelusringi hindamisega (life cycle assessment, LCA). Iga konkreetne rakendus nõuab eraldi projekteerimist ja sobivuse hindamist vastavalt koormustele ja keskkonnatingimustele. Tõendid pärinevad Lõuna-Korea standarditest, mistõttu tuleb nende kehtivust teistel turgudel eraldi kontrollida."
+   },
+   "steepv": "Keskkond",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "8",
+   "kategooriate_pohjendus": "STEEPV-sektoriks on valitud Keskkond, sest tekst rõhutab plastijäätmete ringlussevõttu, ressursiringlust ja tsemendi asendamisest tulenevat süsinikuheite vähendamist. T18 valiti seetõttu, et tegemist on uudse, täielikult taaskasutatud plastist ehitusmaterjaliga, mille tõmbetugevus on katsetes umbes viis korda betooni omast suurem. ELi kriitilise valdkonna 'Täiustatud materjalid, tootmine ja ringlussevõtt' valiku aluseks on materjal, pideva ekstrusiooni tootmisprotsess ja jäätmete ringlussevõtt. TRL 8 põhineb teatel, et masstootmine ja kommertsialiseerimine on alanud, kuid rakendused vajavad veel eraldi hindamist. Radari signaalidega otsest seost tekstis ei ole.",
+   "uudsus": 3,
+   "moju": 3
+  },
+  {
+   "id": "01566a70f3a4",
+   "url": "https://www.nature.com/articles/d41586-026-04074-z",
+   "allika_pealkiri": "Old blood stem cells act young again after a course of a natural peptide",
+   "voog": "Nature",
+   "kuupaev": "2026-12-16",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 52,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature'is avaldatud teaduslik läbimurre: valuretseptorite närvide toodetud looduslik peptiid taastab vananenud vereloome tüvirakkude noorusliku funktsiooni, mis avab uue suuna vananemisvastastes ja regeneratiivse meditsiini teraapiates. Tegemist on varajase uuringuga ning kliiniline rakendatavus ei ole tekstist veel selge.",
+   "pealkiri": "Valuretseptornärvide toodetud looduslik peptiid noorendab vananenud vere tüvirakke",
+   "alapealkiri": "Nature'i uudis kirjeldab molekuli, mille kuuriline manustamine taastab eakate vereloome tüvirakkude noorusliku talitluse",
+   "kokkuvote": "Nature'i 16. detsembri 2026 uudise järgi taastab valu tajuvate närvide toodetud looduslik peptiid vananenud vere tüvirakkude (hematopoietic stem cells) noorusliku talitluse. Leid viitab närvisüsteemi ja vereloome seosele vananemises ning võimalikule uuele sekkumisviisile. Allikas on lühike, mistõttu katseüksikasjad, mudel ja kliiniline valmidus jäävad teadmata.",
+   "kirjeldus": {
+    "ylevaade": "Nature avaldas 16. detsembril 2026 uudise, mille järgi muutuvad vanad vere tüvirakud pärast loodusliku peptiidi kuuri taas noorte rakkude sarnaseks. Kõnealune molekul on pärit valu tajuvatest närvidest (pain-sensing nerves) ja taastab vananenud vereloome tüvirakkude nooruslikule omase talitluse. Allikatekst on lühikokkuvõte ega kirjelda uuringu ülesehitust, katseloomi ega mõõdetud näitajaid.",
+    "uudsus": "Uudne on see, et vere tüvirakkude vananemisega seotud talitlushäiret on võimalik tagasi pöörata organismi enda toodetud molekuliga. Uudis seob vereloome taastumise valu tajuva närvisüsteemi tegevusega. Teksti põhjal on tegu sekkumisega, mis talitlust taastab, mitte üksnes vananemist aeglustab.",
+    "rakendused": "Allikas rakendusi ei nimeta. Leiu loogiline suund on vananemisega seotud vereloome nõrgenemise uurimine ja võimalike peptiidipõhiste sekkumiste arendamine. Konkreetsed näidustused, ravimivormid ja sihtrühmad tekstist ei selgu.",
+    "voimalused": "Tulemus võib anda uue uurimissuuna tüvirakubioloogias ja vananemisuuringutes ning luua aluse peptiidravimite väljatöötamiseks. Eestil on biomeditsiini ja geenivaramu uurimisvõimekus, mis võimaldab sellist alusteadust jälgida ja sellega liituda. Seost Eestiga allikas otseselt ei käsitle.",
+    "valjakutsed": "Peamine piirang on tõendite vähesus: lühikokkuvõttest ei selgu, kas tulemus on saadud rakukultuurides, loomadel või inimestel. Teadmata on ka toime kestus, ohutus ja kõrvalmõjud. Edasi tuleb jälgida originaalartiklit, tulemuste kordamist teistes uuringutes ning võimalikke prekliinilisi ja kliinilisi katseid."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T11"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "teadmata",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest uudis kirjeldab biomeditsiinilist teadusleidu, mille kohaselt taastab looduslik peptiid vere tüvirakkude talitluse. T11 (uue põlvkonna ravimid) valiti, sest tekst kirjeldab peptiidikuuri („after a course of a natural peptide”), mis taastab vananenud tüvirakkude nooruslikule omase talitluse („restores youthful function in aged blood stem cells”); see on potentsiaalne uus ravisuund. ELi kriitiliseks valdkonnaks valiti biotehnoloogiad, sest tegu on tüvirakkude ja bioaktiivse molekuli uuringuga. Signaal s4 (rahvastiku vananemine) jäeti valimata, sest tekst käsitleb rakkude bioloogilist vananemist, mitte demograafiat. TRL on teadmata, sest katsemudelit ega arendusetappi allikas ei nimeta.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "0be5e46c436d",
+   "url": "https://novaator.err.ee/1610220328/eesti-ettevote-otsib-kosmilise-kiirguse-abil-keelatud-saadetisi",
+   "allika_pealkiri": "Eesti ettevõte otsib kosmilise kiirguse abil keelatud saadetisi",
+   "voog": "ERR Novaator",
+   "kuupaev": "2026-12-13",
+   "leitud": "2026-12-23",
+   "staatus": "ootel",
+   "issue": 53,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Müüontomograafia rakendamine pakiskannimiseks on uudne olemasoleva teadustehnoloogia rakendus uues valdkonnas, mis võimaldab ka materjali tuvastust. Tegemist on Eesti süvatehnoloogiaettevõttega, mis on strateegiliselt oluline julgeoleku ja tolli vaates.",
+   "pealkiri": "Müüontomograafial põhinev pakiskanner tollikontrolliks: kosmilise kiirgusega saadetiste läbivalgustamine",
+   "alapealkiri": "Eesti ettevõte GScan katsetab Euroopa Horisondi projektis CosmoPort järelkärule ehitatud skannerit, mis tuvastab kinnistes saadetistes peidetud esemeid ja hindab nende materjali",
+   "kokkuvote": "GScan arendab projektis CosmoPort pakiskannerit, mis loob kosmilisest kiirgusest pärit müüonite hajumise põhjal saadetistest kolmemõõtmelisi kujutisi ja eristab materjale. Seadet on katsetanud Eesti, Soome, Läti ja Kreeka tolli- või politseiametnikud. Igapäevast kasutust takistab tunnipikkune mõõteaeg. Lähiaastate areng sõltub tarkvarast, tehisintellektist ja sobivatest kasutusjuhtudest.",
+   "kirjeldus": {
+    "ylevaade": "Müüontomograafia (muon tomography) kasutab atmosfääris tekkivaid müüoneid. Need on elektroniga sama laenguga, kuid 208 korda raskemad osakesed. CosmoPorti skanneris on andurid paigaldatud haagise lakke ja põrandale. Need mõõdavad müüoni suunda enne ja pärast saadetise läbimist ning suunamuutuste põhjal koostatakse kujutis kambris olevatest esemetest.",
+    "uudsus": "Raskete aatomituumadega ained (nt uraan) hajutavad müüoneid tugevalt, kerged ained (nt vesi) aga vähe. Hajumisnurkade põhjal saab materjale eristada ja kolmemõõtmelisel kujutisel kahtlase piirkonna esile tuua. Erinevalt röntgenist ei ole looduslik kiirgus tervisele kahjulik. Müüonid läbivad ka paksu ja tihedat materjali, mille puhul teised lahendused jäävad hätta. GScan on sama meetodiga varem hinnanud Paldiski tuumaobjekti seisukorda.",
+    "rakendused": "Tollikontrollis saab skannerit kasutada keelatud esemete ja materjalide tuvastamiseks, näiteks nii, et valitud saadetised jäetakse ööseks skannerisse. Ettevõtte praegune põhisuund on taristu-uuringud. Sildu ja tunneleid skannitakse nädalaid ning ühe Jaapani tunneli seisukorda on juba analüüsitud.",
+    "voimalused": "Tartu Ülikooli teadusprojektist välja kasvanud GScan on taristu-uuringutes jõudnud skaleerimisfaasi ja kommertskasutusse. See näitab, et Eesti teadusmahukas ettevõte suudab rahvusvahelistel turgudel konkureerida. Tallinna sadamas toimunud demonstratsioon ja Euroopa Horisondi rahastus loovad Eestile võimaluse olla piirikontrolli täiendavate tehnoloogiate arendaja ja katsekeskkond. Seade ei asenda röntgenit, vaid täiendab seda.",
+    "valjakutsed": "Suurim takistus on mõõteaeg: röntgeni ühe minuti asemel kulub umbes tund, sest ühe ruutsentimeetri kaudu läbib minutis vaid üks müüon. Skanner ei tee keemilist analüüsi ja otsib aineid ainult etteantud nimekirjast, mis on piirang näiteks uimastite otsimisel. Londoni Imperial College uurib uut analüüsiviisi, kuid see on alles arendamisel. Pikemas plaanis kaalutakse müüonite tekitamist osakeste kiirendiga, mis võiks lühendada mõõtmise umbes kümnele sekundile. Kiirendi ehitamine on aga keeruline ja aeganõudev."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T07"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "6",
+   "kategooriate_pohjendus": "Signaal on tehnoloogiline, sest selle keskmes on uus mõõte- ja kuvamismeetod. T07 ja ELi valdkond „Täiustatud sensortehnoloogiad“ on valitud, kuna tekstis kirjeldatakse haagise lakke ja põrandale paigaldatud andureid, mis registreerivad müüonite liikumissuunda, ning nende põhjal koostatakse kolmemõõtmeline kujutis. Tehisintellekti mainitakse vaid tulevase arengu tegurina, mistõttu T01 jäi valimata. Ükski radari olemasolevatest signaalidest ei ole tekstiga otseselt seotud. TRL 6 põhineb Tallinna sadamas toimunud demonstratsioonil ja nelja riigi ametnike katsetustel: prototüüpi on näidatud reaalses keskkonnas, kuid tekstis öeldakse, et see ei ole veel argitöös rakendatav.",
+   "uudsus": 3,
+   "moju": 3
+  },
   {
    "id": "1c40985d0542",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
@@ -2418,6 +2630,56 @@
   "23786ade146a": "2026-12-22",
   "e01dfb101a8d": "2026-12-22",
   "61514877ab85": "2026-12-22",
-  "bb31624ee3e9": "2026-12-22"
+  "bb31624ee3e9": "2026-12-22",
+  "518b52d197ee": "2026-12-23",
+  "089e725800a5": "2026-12-23",
+  "9cbfdf17dbf2": "2026-12-23",
+  "5b236d599932": "2026-12-23",
+  "a9d551013412": "2026-12-23",
+  "1a485c7564cc": "2026-12-23",
+  "54444c6ff566": "2026-12-23",
+  "5a245c9720b3": "2026-12-23",
+  "b0d9ec1c75bc": "2026-12-23",
+  "e5e3c29f79b7": "2026-12-23",
+  "f4c4236c2e91": "2026-12-23",
+  "368489c3354f": "2026-12-23",
+  "d33d244be13c": "2026-12-23",
+  "aa7c0e181eb0": "2026-12-23",
+  "85505f207325": "2026-12-23",
+  "6d9b34e45033": "2026-12-23",
+  "8a117c62e85d": "2026-12-23",
+  "10168f7d707e": "2026-12-23",
+  "72098beef619": "2026-12-23",
+  "d7c86eeb2f8c": "2026-12-23",
+  "1eb7c3cc32d9": "2026-12-23",
+  "82dc2eb4035e": "2026-12-23",
+  "fae046259198": "2026-12-23",
+  "c49e36f51f91": "2026-12-23",
+  "01566a70f3a4": "2026-12-23",
+  "15e2dd302038": "2026-12-23",
+  "53207012bde8": "2026-12-23",
+  "f60cbf1284a6": "2026-12-23",
+  "cebd88109ed7": "2026-12-23",
+  "8870f878293a": "2026-12-23",
+  "7897f9fcce77": "2026-12-23",
+  "b59bd5503832": "2026-12-23",
+  "a4ac991dafa4": "2026-12-23",
+  "b690e97f3f18": "2026-12-23",
+  "3b6d48261856": "2026-12-23",
+  "24105fe297ad": "2026-12-23",
+  "c9682076ad77": "2026-12-23",
+  "b67a4e2a32be": "2026-12-23",
+  "b71b7c2542a5": "2026-12-23",
+  "1617edb2d0ff": "2026-12-23",
+  "ff0efdf6cf1b": "2026-12-23",
+  "7f5adc9c9a03": "2026-12-23",
+  "275e3ec0d55b": "2026-12-23",
+  "c8fe9e8046ba": "2026-12-23",
+  "415f7b5f5057": "2026-12-23",
+  "6f3fe39fbc4b": "2026-12-23",
+  "61841b08dc16": "2026-12-23",
+  "38c167bcf030": "2026-12-23",
+  "0be5e46c436d": "2026-12-23",
+  "1784026b63be": "2026-12-23"
  }
 }
