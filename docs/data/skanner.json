@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-23T12:23:34+00:00",
+ "uuendatud": "2026-12-24T12:26:52+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 50,
-  "signaale": 6,
-  "vigu": 0,
+  "hinnatud": 0,
+  "signaale": 0,
+  "vigu": 5,
   "kasutus": {
-   "sisend": 17910,
-   "valjund": 19201,
-   "vahemalust": 71464,
-   "paringuid": 56
+   "sisend": 0,
+   "valjund": 0,
+   "vahemalust": 0,
+   "paringuid": 0
   }
  },
  "vood_staatus": {
@@ -265,7 +265,7 @@
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 7
+   "uusi": 5
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
@@ -276,8 +276,8 @@
    "uusi": 10
   },
   "Nature": {
-   "ok": true,
-   "uusi": 8
+   "ok": false,
+   "viga": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss"
   },
   "MIT News – teadus": {
    "ok": true,
@@ -285,11 +285,11 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 2
+   "uusi": 5
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 1
+   "uusi": 2
   },
   "Innovation News Network": {
    "ok": true,
@@ -301,7 +301,7 @@
   },
   "ERR Novaator": {
    "ok": true,
-   "uusi": 8
+   "uusi": 2
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
