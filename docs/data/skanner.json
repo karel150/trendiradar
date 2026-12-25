@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-24T12:26:52+00:00",
+ "uuendatud": "2026-12-25T12:12:51+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -261,11 +261,11 @@
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 3
+   "uusi": 5
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 5
+   "uusi": 8
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
@@ -281,7 +281,7 @@
   },
   "MIT News – teadus": {
    "ok": true,
-   "uusi": 4
+   "uusi": 5
   },
   "MIT Technology Review": {
    "ok": true,
@@ -289,7 +289,7 @@
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 2
+   "uusi": 3
   },
   "Innovation News Network": {
    "ok": true,
