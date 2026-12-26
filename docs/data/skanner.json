@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-25T12:12:51+00:00",
+ "uuendatud": "2026-12-26T11:40:34+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -261,7 +261,7 @@
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 5
+   "uusi": 6
   },
   "ScienceDaily – teadus": {
    "ok": true,
@@ -289,7 +289,7 @@
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 3
+   "uusi": 4
   },
   "Innovation News Network": {
    "ok": true,
@@ -301,7 +301,7 @@
   },
   "ERR Novaator": {
    "ok": true,
-   "uusi": 2
+   "uusi": 5
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
