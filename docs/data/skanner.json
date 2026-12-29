@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-29T13:03:45+00:00",
+ "uuendatud": "2026-12-29T13:37:21+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,20 +248,20 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 5,
-  "signaale": 1,
+  "hinnatud": 60,
+  "signaale": 10,
   "vigu": 0,
   "kasutus": {
-   "sisend": 3145,
-   "valjund": 2672,
-   "vahemalust": 4104,
-   "paringuid": 6
+   "sisend": 32913,
+   "valjund": 28321,
+   "vahemalust": 98676,
+   "paringuid": 70
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 12
+   "uusi": 7
   },
   "ScienceDaily – teadus": {
    "ok": true,
@@ -300,8 +300,8 @@
    "uusi": 5
   },
   "ERR Novaator": {
-   "ok": false,
-   "viga": "403 Client Error: Forbidden for url: https://novaator.err.ee/rss"
+   "ok": true,
+   "uusi": 8
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
@@ -343,6 +343,372 @@
    "kategooriate_pohjendus": "T01 ja kriitiline valdkond „Tehisintellekt“ on valitud, sest tekstis on kirjas, et tõestus loodi „with the aid of an artificial intelligence (AI) model“ ja et Alpöge kasutas „large language model as a collaborator“. STEEPV-sektoriks on Tehnoloogiline, kuna uudise keskmes on tehisintellekti ja formaliseerimistarkvara Lean kasutamine. Signaal t1 (generatiivne tehisintellekt teenustes) ei ole otseselt seotud, sest juhtum puudutab teadustööd, mitte teenuseid. TRL on „teadmata“, kuna tekstis ei hinnata meetodi valmidust ega rakendatavust.",
    "uudsus": 5,
    "moju": 4
+  },
+  {
+   "id": "56a29d05764b",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "allika_pealkiri": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-23",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 55,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Rootsi teadlased on loonud puidust läbipaistva, painduva ja alumiiniumiga võrreldava tugevuse-kaalu suhtega materjali, mis on selge teaduslik materjaliinnovatsioon ja võimalik jätkusuutlik plastiku asendaja. Eesti puidusektorile ja biomajandusele on see strateegiliselt asjakohane, kuid tekst ei anna teavet tootmise skaleeritavuse kohta.",
+   "pealkiri": "Keemiliselt tihendatud läbipaistev puit: alumiiniumiga võrreldava eritugevusega biopõhine materjal",
+   "alapealkiri": "Linköpingi ülikooli teadlased muutsid balsapuidu ilma mehaanilise pressimiseta tugevaks, läbipaistvaks ja painduvaks tselluloosikileks",
+   "kokkuvote": "Rootsi Linköpingi ülikooli teadlased töötasid välja keemilise protsessi, mis eemaldab puidust ligniini ja hemitselluloosi ning modifitseerib tselluloosi karkassi. Nii tiheneb puit iseeneslikult läbipaistvaks ja painduvaks kileks, mille tõmbetugevus tiheduse suhtes on võrreldav alumiiniumiga. Töö on alusuuringu faasis, tööstuslik mastaapimine ja keskkonnasõbralikum protsess on veel lahendamata.",
+   "kirjeldus": {
+    "ylevaade": "Linköpingi ülikooli orgaanilise elektroonika labori (Laboratory of Organic Electronics, LOE) teadlased avaldasid ajakirjas Advanced Functional Materials meetodi, millega balsapuit muudetakse tugevaks, läbipaistvaks ja painduvaks tselluloosikileks. Protsess koosneb keemilistest vannidest, mis eemaldavad ligniini ja hemitselluloosi, seejärel tehakse järelejäänud tselluloosile suktsinüülimine (succinylation), materjal loputatakse atsetooni ja veega ning kuivatatakse õhu käes.",
+    "uudsus": "Puidu tihendamine toimub üksnes keemilise töötlusega, ilma mehaanilise pressimiseta (isetihenemine, self-densification). Saadud materjali tõmbetugevus tiheduse suhtes on võrreldav alumiiniumiga ja mitu korda suurem kui nailonil või polüpropüleenil, ühendades samal ajal läbipaistvuse ja painduvuse. Teadlased mõistavad nüüd paremini seost kasutatud keemia ja materjali lõplike omaduste vahel, mis võimaldab omadusi sihipäraselt häälestada.",
+    "rakendused": "Allika järgi võiks materjal tulevikus pakkuda jätkusuutlikumat alternatiivi tavapärastele ehitusmaterjalidele ja teatud plastidele. Konkreetseid tooteid tekstis ei nimetata; balsa kui lähteaine on tuntud paadiehituse, mudellennukite ja tuuleturbiini labade südamike materjalina.",
+    "voimalused": "Tselluloosi on maailmas mitu korda rohkem kui fossiilseid tooraineid, mistõttu suund toetab biopõhisele majandusele üleminekut. Uurijad rõhutavad lisaks jätkusuutlikkusele ka vastupidavust: kodumaisest puidust kõrgväärtuslike materjalide tootmine tugevdab omamaiseid tarneahelaid. Metsarikkale Eestile võib see olla signaal puidu väärindamise ja fossiilsete plastide asendamise teadus- ja arendustöö suunana.",
+    "valjakutsed": "Töö on alusuuringu staadiumis. Laialdaseks kasutuseks on vaja lihtsamat ja tööstuslikult mastaabitavat tootmisprotsessi; praegu suudetakse kilet teha veidi paksemaks ja suuremaks. Ka protsess ise peab muutuma keskkonnasõbralikumaks, enne kui materjal saab olla päriselt jätkusuutlik ja konkurentsivõimeline alternatiiv."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [
+    "m2"
+   ],
+   "trl": "3",
+   "kategooriate_pohjendus": "T18 ja kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt”: tekst kirjeldab uut biopõhist tselluloosmaterjali, mis on alumiiniumiga võrreldava eritugevusega ja võiks asendada plaste ning ehitusmaterjale. Signaal m2 (tarneahelate lähistamine): Olsén rõhutab vastupidavust ja omamaiste tarneahelate tugevdamist kodumaisest puidust. STEEPV „Tehnoloogiline”, sest tegu on materjaliteaduse läbimurdega. TRL 3: tekst ütleb, et töö on alusuuringu faasis ja keskendus mehhanismi mõistmisele, laborimastaabis tõestatud omadustega.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "c17a49148f65",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "allika_pealkiri": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "voog": "ScienceDaily – teadus",
+   "kuupaev": "2026-12-26",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 56,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Masinõppel põhinev soolestiku mikrobioomi analüüs võimaldab väljaheiteproovist avastada 90% kolorektaalvähi juhtudest, mis võib muuta sõeluuringu lihtsamaks ja odavamaks. See on selge diagnostika-innovatsiooni signaal, kuigi tekst ei esita andmeid valideerimise ega kliinilise kasutuselevõtu kohta.",
+   "pealkiri": "Masinõppel põhinev soolestiku mikrobioota alamliikide analüüs tuvastab väljaheiteproovist 90% kolorektaalvähi juhtudest",
+   "alapealkiri": "Genfi ülikooli teadlased lõid inimese soolebakterite alamliikide kataloogi, mis võib muuta vähi sõeluuringu lihtsamaks, odavamaks ja vähem invasiivseks",
+   "kokkuvote": "Genfi ülikooli teadlased koostasid masinõppe abil esimese põhjaliku inimese soolestiku mikrobioota alamliikide kataloogi. Selle põhjal treenitud mudel tuvastas väljaheiteproovist 90% kolorektaalvähi juhtudest. Kolonoskoopia tuvastusmäär on 94%. Meetod on parem kui praegused mitteinvasiivsed testid. Koostöös Genfi ülikoolihaiglatega (HUG) valmistatakse ette kliinilist uuringut.",
+   "kirjeldus": {
+    "ylevaade": "Kolorektaalvähk (jäme- ja pärasoolevähk) on maailmas vähisurmade põhjuste seas teisel kohal. Sageli avastatakse see hilises staadiumis. Kolonoskoopia on kallis ja ebamugav, mistõttu inimesed võivad sõeluuringust loobuda. Genfi ülikooli (UNIGE) teadlased lõid masinõppe abil inimese soolebakterite alamliikide kataloogi. Seda kombineeriti olemasolevate kliiniliste andmetega, et treenida mudel, mis tuvastab vähi tunnuseid ainult väljaheiteproovis leiduvate bakterite põhjal. Tulemused avaldati ajakirjas Cell Host & Microbe.",
+    "uudsus": "Varasemad lähenemised analüüsisid kas bakteriliike, mis ei kajasta kõiki olulisi erinevusi, või bakteritüvesid, mis erinevad inimeseti suuresti. Uudne on vahepealse taseme, alamliikide (subspecies) kasutamine. See tase on piisavalt spetsiifiline, et eristada bakterite funktsiooni ja seost haigustega. Samas on see piisavalt üldine, et toimida eri inimrühmade, populatsioonide ja riikide lõikes. Mudel tuvastas 90% vähijuhtudest. Kolonoskoopia tuvastusmäär on 94%, ja uus meetod ületas kõiki praeguseid mitteinvasiivseid meetodeid.",
+    "rakendused": "Peamine rakendus on rutiinne kolorektaalvähi sõeluuring. Positiivse tulemusega patsiendid suunatakse diagnoosi kinnitamiseks kolonoskoopiale. Tulevikus võiks sama kataloogi ja meetodi põhjal arendada mitteinvasiivseid diagnostikavahendeid ka teiste vähivormide ja haiguste tuvastamiseks ühest mikrobioota analüüsist. Lisaks aitab see uurida, kuidas eri mikroobirühmad mõjutavad tervist.",
+    "voimalused": "Meetod võib muuta sõeluuringu odavamaks ja kättesaadavamaks ning suurendada selles osalemist. Kolonoskoopiad saaks suunata neile, kellel on suurim tõenäosus sellest kasu saada. Eesti jaoks võib see olla huvipakkuv seoses olemasoleva kolorektaalvähi sõeluuringu programmi ja geenivaramu kogemusega. Samuti on Eestis olemas bioinformaatika ja mikrobioomi uurimise võimekus. Neid seoseid allikas ise ei käsitle.",
+    "valjakutsed": "Tulemus põhineb seni olemasolevatel andmetel. Kliiniline uuring alles korraldatakse, et selgitada, milliseid vähi staadiume ja kahjustusi (lesions) meetod usaldusväärselt tuvastab. Teadlaste hinnangul võib täiendavate kliiniliste andmete lisamine täpsust veelgi parandada. Kliiniline valideerimine, regulatiivne heakskiit ja rakendamine sõeluuringutes on alles ees."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T11",
+    "T09",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T11 on valitud, sest tegemist on täppisdiagnostikaga: väljaheiteproovil põhinev vähi tuvastamine, mis on alternatiiv kolonoskoopiale. T09 on valitud, sest meetod põhineb soolebakterite alamliikide geneetilisel ja funktsionaalsel kataloogil ehk genoomiandmete kasutamisel. T01 on valitud, sest kataloog loodi ja vähi tunnuste mudel treeniti masinõppe abil. Kriitilistest valdkondadest on valitud biotehnoloogiad (mikrobioomipõhine diagnostika) ja tehisintellekt (masinõppemudel). Radari signaalidest ükski ei puuduta teemat otseselt. TRL 4 tähendab, et meetodit on valideeritud olemasolevatel andmetel, kuid kliiniline uuring on alles ettevalmistamisel.",
+   "uudsus": 4,
+   "moju": 4
+  },
+  {
+   "id": "4afa46201e44",
+   "url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+   "allika_pealkiri": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-28",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 57,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Õõnessüdamikuga kiu esimene täiskoormusega C+L-ribas väliülekanne (77,6 Tb/s), mis tehti täielikult kommertsseadmetega, näitab selle tehnoloogia liikumist turuvalmiduse poole. Tulemus on oluline suure läbilaskevõime ja madala latentsusega pilve- ja TI-andmekeskuste võrkude jaoks.",
+   "pealkiri": "Õõnessüdamikuga valguskiud: esimene täiskoormusega C+L-ribas väliskatse kommertsseadmetega",
+   "alapealkiri": "Hongkongi Polütehnilise Ülikooli ja partnerite katse saavutas 77,6 Tb/s edastuse 249 km pikkusel paigaldatud õõnessüdamikuga kiul",
+   "kokkuvote": "Hongkongi Polütehniline Ülikool (PolyU) koos Alibaba Cloudi, China Mobile'i ja Accelinkiga edastas paigaldatud õõnessüdamikuga valguskiu (hollow-core fiber, HCF) kaudu kommertsseadmetega 77,6 terabitti sekundis 249 km kaugusele ning mõlemas suunas samaaegselt 142 km kaugusele. Mahu ja kauguse korrutis oli umbes kolm korda suurem kui võrreldavates väliskatsetes.",
+   "kirjeldus": {
+    "ylevaade": "PolyU elektri- ja elektroonikatehnika osakonna meeskond tegi koostöös Alibaba Cloudi, China Mobile Research Institute'i ja Accelink Technologiesiga väliskatse, kus täielikult koormatud C- ja L-lainepikkusriba (C+L-band) signaal edastati paigaldatud õõnessüdamikuga kiu kaudu. Ühesuunaline edastus saavutas 77,6 Tb/s 249 km pikkusel lõigul ning kahesuunaline edastus 77,6 Tb/s kummaski suunas ühel 142 km pikkusel kiul. Tulemused esitati konverentsil ACP 2026 hilise tähtajaga ettekandena (post-deadline paper).",
+    "uudsus": "Allika järgi on see maailmas esimene täiskoormusega C+L-ribas edastus paigaldatud õõnessüdamikuga kiul, kasutades ainult kommertsseadmeid. Meeskond ühendas PolyU optilise signaali-müra suhte (optical signal-to-noise ratio, OSNR) seire ja optimeerimise tehnoloogiad kommertsedastusseadmetega. Mahu ja kauguse korrutis (capacity-distance product) oli ühe- ja kahesuunalises edastuses umbes kolm korda suurem kui võrreldavates väliskatsetes. Edastus toimus ilma vahevõimenditeta (unrepeatered) gaasiga täidetud kiul.",
+    "rakendused": "Peamine rakendus on suure läbilaskevõime ja väikese latentsusega kiudvõrgud, mis ühendavad pilve- ja tulevasi tehisintellekti (TI) andmekeskusi (data center interconnection). Allikas seob vajaduse TI kasutuse kasvuga: Hiinas ületas keskmine päevane TI märgiühikute (token) kasutus 2026. aasta juunis 500 triljonit.",
+    "voimalused": "Katse annab välitingimustes kinnituse õõnessüdamikuga kiuvõrkude projekteerimisele ja näitab, et uued seiretehnoloogiad on olemasolevate kommertsseadmetega ühildatavad, mis viitab kommertsialiseerimise teekaardile. Eestile võib see olla asjakohane andmekeskuste ja rahvusvaheliste andmeühenduste taristu planeerimisel ning fotoonika- ja sideuuringutes; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tegemist on üksiku väliskatsega Hiinas; laiemat kasutuselevõttu, kulusid ega kiu tootmise mastaabitavust allikas ei käsitle. Tulemused on avaldatud konverentsikogumikus. Edasine areng sõltub õõnessüdamikuga kiu võrkude paigaldamisest ja nõudlusest andmekeskuste vaheliste ühenduste järele."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T07"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud side, navigatsioon ja digitehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "7",
+   "kategooriate_pohjendus": "T07 ja „Täiustatud side, navigatsioon ja digitehnoloogiad”: tekst käsitleb suure läbilaskevõimega optilist sidet ja kiudvõrke andmekeskuste ühendamiseks. T06: õõnessüdamikuga valguskiud ja OSNR seire on fotoonikakomponentide valdkond. TRL 7: süsteem demonstreeriti paigaldatud kiul välitingimustes täielikult kommertsseadmetega. Radari signaalidega otsest seost tekstis pole.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "a239a1f73b6e",
+   "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+   "allika_pealkiri": "MIT engineers turn plastic waste into food ingredients",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-24",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 58,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Sünteetilise bioloogia abil muudetud bakterid, mis toodavad plastijäätmetest saadud ühenditest toiduaineid (riboflaviin, beetakaroteen, veiseproteiin), ühendavad uudsel viisil jäätmekäitluse ja toidutootmise. Tegemist on varajase uurimistulemusega ja lühike tekst ei anna infot mastaabi ega tõhususe kohta, kuid ringmajanduse ja biotehnoloogia jaoks on see selge signaal.",
+   "pealkiri": "Plastijäätmetest toiduained: kaheastmeline keemilis-mikroobne muundamine",
+   "alapealkiri": "MIT insenerid muundasid geneetiliselt muundatud bakteritega plastijäätmetest saadud dikarboksüülhapped vitamiinideks ja veisevalkudeks",
+   "kokkuvote": "MIT teadlased töötasid välja kaheastmelise protsessi. Esmalt lagundatakse plastid happelises keskkonnas dikarboksüülhapeteks (DCA), seejärel muundab geneetiliselt muundatud bakter Acinetobacter baylyi need riboflaviiniks, beetakaroteeniks ja veisevalkudeks. Kontseptsiooni tõestamiseks valmistati proteiinibatoonid. Enne kasutuselevõttu on vaja ohutusülevaadet, puhastusetappe ja protsessi mastaapimist.",
+   "kirjeldus": {
+    "ylevaade": "Uuring ilmus ajakirjas Nature Chemical Engineering ning seda rahastasid USA kaitseuuringute agentuur DARPA (Defense Advanced Research Projects Agency) ja Bill & Melinda Gatesi Fond. Esimeses etapis lagundatakse plastid, näiteks polüester, polüstüreen ja PET (polüetüleentereftalaat), tugevalt happelistes tingimustes dikarboksüülhapeteks (dicarboxylic acids, DCA). Toorme saadi segaplasti ringlussevõtuga tegelevalt ettevõttelt. Teises etapis tarbivad DCA-sid geneetiliselt muundatud bakterid ja toodavad neist toitaineid.",
+    "uudsus": "Bakter A. baylyi muudeti võimeliseks tarbima ka viie ja seitsme süsinikuaatomiga DCA-sid. Lisaks viidi sellesse viis riboflaviini (B2-vitamiini) sünteesi geeni või 14 beetakaroteeni sünteesi geeni. Rakud tootsid ka veise genoomist pärit valke kaseiini ja müoglobiini, mis sisaldavad asendamatuid aminohappeid. Plastilagundamise tehnikat kohandati nii, et tekiksid lühemad ja mikroobidele kergemini tarbitavad ahelad.",
+    "rakendused": "Protsessi võiks rakendada plastide ringlussevõtutehastes või katastroofipiirkondadesse viidavates teisaldatavates üksustes. Sama kaheastmelise protsessiga saaks toota ka teisi aineid, näiteks ravimeid, kemikaale või siidi. Autorid kaaluvad tulevikus ka teisi jäätmevooge, nagu nailon, lignotselluloos, keskkonnasaasteained ja põllumajanduslik äravool.",
+    "voimalused": "Tehnoloogia seob jäätmekäitluse ja biotootmise ning võib suurendada plastijäätmete väärtust. Eesti jaoks pakub huvi ühendus sünteetilise bioloogia ja biotootmise ning ringmajanduse ja ringlussevõtu ettevõtetega. Allikas Eestit eraldi ei käsitle.",
+    "valjakutsed": "A. baylyi ei ole toidukoostisosana heaks kiidetud ja vajab põhjalikku ohutusülevaadet. Lõpptootest tuleb eemaldada lisandid, nagu värvained ja raskmetallid; selleks pakuti sulaekstruuderi (melt extruder) kasutamist. Plasti töötlemine DCA-deks on kallis, seetõttu võib toidust väärtuslikumate toodete tootmine olla majanduslikult otstarbekam. Protsessi mastaapimine vajab veel arendustööd."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T09",
+    "T10"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T09: tekstis kirjeldatakse bakteri geneetilist muundamist (5 riboflaviini geeni, 14 beetakaroteeni geeni, veisevalkude geenid). T10: mikroorganismid toodavad valke, vitamiine ja tulevikus ka kemikaale ja materjale. Biotehnoloogiad: geneetiliselt muundatud mikroobide kasutamine. Täiustatud materjalid, tootmine ja ringlussevõtt: segaplasti ringlussevõtt koostöös ringlussevõtuettevõttega. TRL 3: kontseptsioon on tõestatud laboris (proteiinibatoonid), kuid mastaapimine ja ohutusülevaade on tegemata. Radari signaalidest ükski ei ole tekstiga otseselt seotud.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "eca6ab5e8f28",
+   "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+   "allika_pealkiri": "Physicists use light to “see” an atom, without actually illuminating it",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-23",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 59,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Uudne mittepurustav meetod aatomi kvantoleku mõõtmiseks valguse abil on teaduslik läbimurre, mis võib kiirendada tulevaste kvantarvutite väljalugemist. Tegemist on siiski varajase teadusetapiga ja tekstis puuduvad mõju kinnitavad üksikasjad.",
+   "pealkiri": "Polaritonidega aatomi kvantoleku mittepurustav kaugmõõtmine",
+   "alapealkiri": "MIT füüsikud lugesid üksiku aatomi kvantoleku valgusega seda otse valgustamata, mis võib kiirendada kubittide lugemist neutraalsete aatomitega kvantarvutites",
+   "kokkuvote": "MIT teadlased muutsid footonid Rydbergi aatomite pilves polaritonideks ehk osaliselt valgusest ja osaliselt ainest koosnevateks kvaasiosakesteks. Nende abil lugesid nad kümnete mikrosekundite jooksul pilvest väljaspool asuva üksiku aatomi kvantoleku seda hävitamata. Autorite sõnul on meetod tavapärasest tuvastamisest üle 100 korra kiirem ja võib leevendada kvantarvutite lugemise (read-out) kitsaskohta.",
+   "kirjeldus": {
+    "ylevaade": "Uuring ilmus ajakirjas Physical Review X. Üksikud footonid suunati tugevalt vastastikmõjus olevate Rydbergi aatomite (väga kõrgesse energiaolekusse ergastatud aatomite) pilve, kus neist tekkisid polaritonid. Polaritonid päranduvad aatomitelt võime omavahel suhelda, kuid liiguvad footonite sarnaselt valguse kiiruse lähedasel kiirusel. Teadlased uurisid polaritonide vastastikmõju pilvest väljaspool asuva eraldi Rydbergi aatomiga ning muutsid nendevahelist kaugust.",
+    "uudsus": "Esimest korda kirjeldati tingimusi, mille korral aatomi ja polaritonipilve vastastikmõju läheb klassikalisest kvantkäitumiseni. Tuvastati kolm režiimi: lähedal klassikalisele sarnane, kaugel kvantiline tõenäosuslik hüppamine (probabilistic hopping) ja vahepealsel kaugusel üleminekurežiim. Pilvest väljuvate footonite arv kandis jälge aatomi kvantolekust. Seega sai olekut lugeda aatomist pärinevaid footoneid mõõtmata, see tähendab mittepurustavalt (nondestructive), ja autorite hinnangul üle 100 korra kiiremini kui tavameetoditega.",
+    "rakendused": "Peamine sihtrakendus on kubittide lugemine neutraalsete aatomitega kvantprotsessorites, eriti veaparanduse (error correction) jaoks. Vuletići sõnul on just veaparanduseks vajalik lugemine tulevaste kvantarvutite tööd ajaliselt piirav samm. Tema töörühm ehitab 10 000 aatomiga pidevalt töötavat arvutit ning ta on QuEra Computingu kaasasutaja.",
+    "voimalused": "Kiirem ja kvantolekut säilitav lugemine võib aidata ehitada stabiilsemaid kvantarvuteid, mis suudavad täita keerukaid ülesandeid. Eestile on see eelkõige kvantfüüsika ja kvantarvutuse alusuuringute signaal. Seda tasub jälgida kvanttehnoloogiate kompetentside arendamisel ja rahvusvahelistes teaduskoostöödes osalemisel. Tekst Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tegemist on laborikatsega üksiku aatomiga. Tekst ei näita veel meetodi rakendamist suure hulga kubitiga ega töötavas kvantprotsessoris. Kasulikuks kasutuseks kavandatavad arvutid vajavad üle 10 000 aatomi ning paljude tehniliste sammude lahendamist. Edasine areng sõltub sellest, kas polaritonipõhist lugemist õnnestub integreerida pidevalt töötavatesse neutraalaatomite süsteemidesse."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [
+    "t4"
+   ],
+   "trl": "2",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tegemist on füüsika eksperimendiga, mis on suunatud kvantarvutite kubittide lugemisele. T04 ja ELi valdkond „Kvanttehnoloogiad“ on valitud, sest tekst ütleb otse, et meetod võib kiirendada kubittide lugemist tulevastes kvantarvutites ja neutraalsete aatomitega kvantprotsessorites. Signaal t4 (kvantarvutus ja krüptograafia) on seotud kvantarvutuse osa kaudu, sest uudis käsitleb kvantarvuti veaparanduse kitsaskohta; krüptograafiat tekst ei maini. TRL 2–3 tasemel: tegu on laboris tõestatud põhiprintsiibiga üksiku aatomiga, rakendusidee on sõnastatud, kuid süsteemi integreerimist veel pole.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "e4f45ab82bef",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "allika_pealkiri": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-28",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 60,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Neuromorfsed kiibid (Innatera Pulsar) liiguvad uurimistööst esimestesse tarbijaseadmetesse, kus need võimaldavad energiatõhusat kohalikku tehisintellekti servaseadmetes. See on selge signaal tehnoloogia küpsemisest ja kommertsialiseerimisest, kuigi esialgne rakendus (beebimonitor) on kitsas.",
+   "pealkiri": "Neuromorfsed kiibid jõuavad 2027. aastal tarbijaseadmetesse",
+   "alapealkiri": "Ajusarnase arhitektuuriga madala energiakuluga kiibid võimaldavad pidevalt töötavat tehisintellekti otse seadmes",
+   "kokkuvote": "Neuromorfsed kiibid (neuromorphic chips), mis arvutavad impulssidena nagu aju, liiguvad uurimistööst tarbijatoodetesse. 2027. aastal on oodata beebimonitori, radariga suitsuanduri ja epilepsiahoogu ennustavate nutiprillide turuletulekut. Eelis on väga väike energiakulu ja andmete töötlemine seadmes. Takistuseks on olnud tarkvara keerukus ja sõltumatute võrdlusmõõtmiste puudumine.",
+   "kirjeldus": {
+    "ylevaade": "Neuromorfsed arvutid matkivad aju ühendusi ja energiatõhusust. Seni on need olnud peamiselt uurimis- ja nišilahendused, kuid 2027. aastal jõuavad need tarbijaturule. Esimesed rakendused on väikesed, pidevalt töötavad seadmed, mis jooksutavad tehisintellekti (TI) kohapeal, mitte pilves. Andmekeskuse mastaabis ei suuda neuromorfsed kiibid allika sõnul GPU-dega (graafikaprotsessor) tõhususes konkureerida.",
+    "uudsus": "Innatera Pulsar mikrokontroller ja BrainChipi Akida kiip arvutavad impulsspõhiste närvivõrkudega (spiking neural networks): arvutus toimub ainult anduri sündmuse korral (event-based). Tootjate väitel on energiasääst 100–500-kordne, kuid seda pole põhjalikult sõltumatult mõõdetud. Impulssvõrgud on sündmuspõhistes ülesannetes tavapärastest TI-mudelitest oluliselt väiksemad. Uus on ka tarkvara lihtsustamine: tugi raamistikele PyTorch ja TensorFlow, PCIe arenduskaart ning mudelite platvorm Synfire.",
+    "rakendused": "Joya Designi beebimonitor BabyCry tuvastab reaalajas nutu põhjuse. Aaroh Labsi radariga suitsuandur leiab tulekahjus inimesi, aku kestab viis aastat. Onsor Technologies arendab EEG-võimekusega (elektroentsefalogramm) nutiprille epilepsiahoogude ennustamiseks, mis on kliinilistes katsetes. Tulevikus nähakse rakendusi aju-arvuti liidestes, robootikas ja füüsilises TI-s.",
+    "voimalused": "Andmete töötlemine seadmes hoiab tundlikud andmed pilvest eemal ja pikendab aku eluiga. Eestile võib see pakkuda võimalusi asjade interneti, terviseseadmete ja andurilahenduste arendajatele, kes vajavad energiatõhusat servatehisintellekti (edge AI). Euroopa tarnijad (Innatera Hollandis, partner Byte Lab Horvaatias) võivad olla ligipääsetavad koostööpartnerid.",
+    "valjakutsed": "Turg ootab esimest edukat näidiskliendi (lighthouse customer) kasutusjuhtu. Riistvara on peetud keeruliseks kasutada ja energiasäästu väited vajavad sõltumatut kinnitust. Meditsiiniseadmete puhul on vaja kliiniliste katsete tulemusi; Onsori 95% täpsus on veel siht. Innatera eesmärk on tuua TI miljardisse seadmesse aastaks 2030."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T01",
+    "T12"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "7",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“: tekst käsitleb neuromorfseid kiipe (Pulsar mikrokontroller, Akida kiip). T01 ja „Tehisintellekt“: kiibid käitavad seadmes TI-mudeleid (impulssnärvivõrgud, PyTorch-tugi, servas järeldamine). T12: Onsori EEG-võimekusega prillid mõõdavad ajutegevust ja aju-arvuti liidest nimetatakse rakendusena. TRL 7: tooted on turuletuleku lävel ja osa on kliinilistes katsetes. Ükski radari olemasolev signaal pole otseselt seotud.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "5757a3e1b2d3",
+   "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+   "allika_pealkiri": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-27",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 61,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Täismõõtmelise segatiibkerega (BWB) reisilennuki demonstraatori ehitus, mille lennukatse on kavandatud 2027. aastaks, on selge signaal lennunduse kütusesäästu ja dekarboniseerimise vallas, kuna sellist täismõõtmelist lennukit seni ei eksisteeri. Kütusekasutuse kuni poole võrra vähendamine on aga alles ettevõtte väide ja otsene mõju Eestile on piiratud.",
+   "pealkiri": "Segatiivkeresega (BWB) reisilennuki täismõõdus demonstraator läheneb esimesele lennule",
+   "alapealkiri": "JetZero Jet1 peaks 2027. aasta lõpus lendama, kuid tootmiseni jõudmine sõltub eelkõige rahastusest",
+   "kokkuvote": "USA idufirma JetZero ehitab Mojave kõrbes täismõõdus segatiivkeresega (blended wing body, BWB) demonstraatorlennukit Jet1, mis peaks esimest korda lendama 2027. aasta lõpus. Ettevõtte väitel võib see disain vähendada reisilennuki kütusekulu kuni poole võrra. Inseneriline lahendus tundub teostatav, kuid tootmiseks võib vaja minna veel vähemalt 12 miljardit dollarit.",
+   "kirjeldus": {
+    "ylevaade": "JetZero (Long Beach, California) ehitab koos Northrop Grummani tütarettevõttega Scaled Composites täismõõdus demonstraatorit Jet1. See on kontseptsioonitõestus tulevasele 200–270 kohaga reisilennukile Z4, mis on mõeldud keskmise ja pika lennuulatusega liinidele. USA õhujõud panustab projekti 235 miljonit dollarit. Ettevõtte sõnul on toetuste ja kohustustega kokku kaasatud üle miljardi dollari.",
+    "uudsus": "BWB-disainis on kere ja tiivad ühendatud üheks tõstepinnaks, mistõttu tekitab tõstejõudu peaaegu kogu lennuk. Mootorid paiknevad keha tagaosa peal. Idee pärineb 1920. aastatest, kuid täismõõdus BWB-reisilennukit pole seni olemas. Õhujõudude eesmärk on ületada 767-suuruse tavalennuki tõste ja takistuse suhet (lift-to-drag ratio) 30%. Süsinikkiudkomposiidist tiivad on umbes 56 m pikad. Kuna detailid ei mahu tavalisse autoklaavi, kõvastatakse neid kohapeale ehitatud ahjudes.",
+    "rakendused": "Rakendused on keskmise segmendi reisilennukid, mis asendaksid Boeing 757/767 tüüpi lennukeid. USA õhujõud näeb BWB-d võimaliku alusena ka tulevastele kaubalennukitele ja õhutankeritele. United Airlines võib ostueelkokkuleppe alusel soetada kuni 100 lennukit ja optsiooniga veel 100.",
+    "voimalused": "Kui demonstraator õnnestub, tõestab see sajandivanuse idee toimimist täismõõdus ja võib oluliselt vähendada lennunduse kütusekulu. Suurte komposiitdetailide tööstusliku tootmise arendamine Põhja-Carolina komposiidikeskuses loob uusi tootmisoskusi. Eesti seisukohast on tegu eelkõige rahvusvahelise lennundus- ja materjalitehnoloogia arengu jälgimisega, sest allikas otseseid seoseid ei too.",
+    "valjakutsed": "Peamised väljakutsed on suurte komposiitdetailide masstootmine, mille lahendust alles otsitakse, ning sertifitseerimine. USA föderaalne lennuamet (FAA) viis projekti kogenud tootjate sertifitseerimisüksusesse, kuid selle tähendus on ebaselge. Analüütik Richard Aboulafia hinnangul on suurim risk rahastus: tootmiseni jõudmiseks on vaja vähemalt 12 miljardit dollarit lisaraha, mistõttu võib ettevõte vajada ostjat. Z4 tootmine peaks algama umbes 2030. aastal."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T18"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud materjalid, tootmine ja ringlussevõtt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "5",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tekst keskendub uuele lennukidisainile (BWB) ja selle inseneriarendusele. T18 ja ELi valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt“ on valitud seetõttu, et tekst rõhutab suuri süsinikkiudkomposiidist detaile, nende kohapealset kõvastamist ning komposiidikeskust, mis peab lahendama tootmise mastaapimise. TRL 5 tuleneb sellest, et 1/8-mõõdus Pathfinder on lennanud ja täismõõdus demonstraator on ehitusel, kuid veel lennanud ei ole. Tuleviku radari signaalidega otsene seos puudub.",
+   "uudsus": 4,
+   "moju": 4
+  },
+  {
+   "id": "618dd4f1eb2f",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "allika_pealkiri": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-26",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 62,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Analoog-mälusisese arvutuse rakendamine andmekeskustes suurte keelemudelite jaoks on olemasoleva tehnoloogia uus rakendus, mis võib oluliselt vähendada TI energiatarbimist. Tegemist on selge, kuigi veel turule jõudmata signaaliga, millel on süsteemne mõju andmekeskuste energiavajadusele.",
+   "pealkiri": "Analoog-mälusisene arvutus (analog in-memory computing) jõuab suurte keelemudelite järeldamiseni andmekeskustes",
+   "alapealkiri": "Analoog- ja digitaalkomponente ühendavad hübriidkiibid (Mythic Vanguard, EnCharge EN100) püüavad vähendada tehisintellekti energiatarvet, kuid täpsuse ja mälumahu piirangud on endiselt lahendamata",
+   "kokkuvote": "Kiibitootjad Mythic ja EnCharge AI arendavad analoog-digitaalseid hübriidkiipe, mis teevad arvutused otse mälus ja väldivad andmete liigutamist mälu ja protsessori vahel. Mythic plaanib Vanguardi kiibi näidiseid 2027. aasta lõpuks. Väidetav energiatõhusus on 40–120 TOPS-i vati kohta. Väljakutseteks on analoogarvutuse ebatäpsus ning suurimate keelemudelite mälunõuded.",
+   "kirjeldus": {
+    "ylevaade": "Analoog-tehisintellekt (analog AI) teeb arvutused otse mälus: mudeli kaalud salvestatakse elektrijuhtivusena ja aktivatsiooni väärtust esindav pinge annab voolu, mis vastab korrutisele. Nii väheneb von Neumanni kitsaskoht (von Neumann bottleneck), mille tõttu ootavad graafikaprotsessorid (GPU) suure osa ajast andmeid. Uuringus jõudeolid Nvidia H100 protsessorid keelemudelite käitamisel keskmiselt üle poole ajast.",
+    "uudsus": "Analoogarvutust on seni kasutatud peamiselt servaseadmetes (edge), sest madal täpsus ei võimaldanud käitada suuri keelemudeleid (LLM). Uudne on analoog- ja digitaalkomponentide hübriid. EnCharge'i EN100 summeerib laenguid lülitatud kondensaatorite võrgus („virtualiseeritud mälusisene arvutus”) ja ettevõtte väitel saavutab 40 TOPS-i (tera operations per second, triljonit tehet sekundis) vati kohta. Mythicu Vanguard ühendab analoog-välkmälu digitaalloogikaga, kontrollib komponente kiibisisese isetestimisega ja korrigeerib müra ning temperatuuri mõju tarkvaraga. Ettevõtte väitel saavutab see 120 TOPS-i vati kohta.",
+    "rakendused": "Rakendused hõlmavad keelemudelite järeldamist (inference) andmekeskustes, sülearvutites ja tööjaamades. Lisaks sobib tehnoloogia akutoitel servaseadmetele, näiteks kantavatele seadmetele ja autonoomsete sõidukite masinnägemisele. Vanguard ei sobi mudelite treenimiseks.",
+    "voimalused": "Tehnoloogia võib vähendada andmekeskuste energiatarvet, mida tööstus peab praegu peamiseks piiranguks. Eesti jaoks on see asjakohane andmekeskuste energiavajaduse ja servaseadmete arenduse seisukohalt. Samuti tasub jälgida madala energiatarbega tehisintellekti riistvara arengut teadus- ja arendustegevuses.",
+    "valjakutsed": "Analoogriistvara on ebatäpne ning tundlik tootmiserinevuste, pinge ja temperatuuri suhtes. Syntiant loobus 2019. aastal just nendel põhjustel analoogdisainist. Sage andmete uuesti laadimine välismälust võib eelised tühistada ja suurimaid mudeleid ei mahu kiibile. Edasine areng suundub mälu kolmemõõtmelisele virnastamisele, näiteks Mythicu 3D NAND-välkmälu ja IBM-i ekspertide segumudeli (mixture-of-experts) kihtide idee. Mythicu edu on veel ebakindel."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "6",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid”: artikli keskmes on uued kiibiarhitektuurid (Vanguard, EN100, 3D NAND-virnastamine). T01 ja „Tehisintellekt”: kiibid on mõeldud suurte keelemudelite järeldamiseks. TRL 6: EN100 on suunatud sülearvutitele ja Vanguardi disain valmib 2027. aastal, näidised tulevad aasta lõpus. Radari signaalidega otsene seos puudub.",
+   "uudsus": 4,
+   "moju": 4
+  },
+  {
+   "id": "713ddaecef5e",
+   "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "allika_pealkiri": "Guarding the Planet from Solar Storms",
+   "voog": "IEEE Spectrum",
+   "kuupaev": "2026-12-23",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 63,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "ESA HENON on esimene CubeSat, mis jõuab oma tõukuritega iseseisvalt süvakosmosesse ja kauge retrograadse orbiidini ning demonstreerib odavamat süvakosmose uurimist ja päikesetormide varajast hoiatamist elektrivõrkude kaitseks. Tegemist on selge tehnoloogiademonstratsiooniga, mis on Eesti kosmose- ja väikesatelliidisektori jaoks asjakohane.",
+   "pealkiri": "HENON: esimene omal jõul süvakosmosesse lendav kuupsatelliit päikesetormide varajaseks hoiatamiseks",
+   "alapealkiri": "Euroopa Kosmoseagentuuri (ESA) 2027. aasta missioon katsetab elektrivõrkude hoiatamist kuni 6 tundi enne koronaalse massipurske jõudmist Maale",
+   "kokkuvote": "ESA kuupsatelliit (CubeSat) HENON peaks 2027. aasta märtsis startima Ariane 6 raketiga. Ioonmootori abil jõuab see Päikese ümber kaugele retrograadsele orbiidile, kust saab mõõta koronaalseid massipurskeid kuni 6 tundi enne nende jõudmist Maale. Missioon katsetab ühtlasi süvakosmosemissioone, mis on tavapärastest umbes kümme korda odavamad.",
+   "kirjeldus": {
+    "ylevaade": "HENON on 30-kilogrammine kuupsatelliit, mille on välja töötanud Euroopa Kosmoseagentuur. Satelliit stardib Ariane 6 raketiga kaasreisijana missiooniga Plato. Selle pardal on magnetomeeter, energeetiliste osakeste voo teleskoop ja Faraday tassi analüsaator (Faraday Cup Analyzer). Pardaarvuti töötleb mõõtmistulemused ise ja saadab Maale hoiatuse, kui Maa poole liikuva koronaalse massipurske (CME, coronal mass ejection) magnetvälja suund on ohtlik.",
+    "uudsus": "HENON on esimene kuupsatelliit, mis jõuab Maa-Kuu süsteemist väljapoole üksnes oma pardamootori abil. Selleks kasutatakse miniatuurset ksenoonkütusel töötavat võrega ioonmootorit, millega teekond kestab veidi üle aasta. Sihtorbiit on kauge retrograadne orbiit (distant retrograde orbit), kus ükski tehissatelliit pole varem tiirelnud. Praegu asuvad hoiatussatelliidid Lagrange'i punktis L1 ja annavad hoiatuse parimal juhul tund aega ette. HENON võib anda hoiatuse kuni 6 tundi ette, kuid ainult umbes kolm kuud aastas.",
+    "rakendused": "Peamine rakendus on hoiatada elektrivõrkude ja torujuhtmete käitajaid geomagnetiliste tormide eest. Need tormid võivad põhjustada elektrivõrgu rikkeid, kahjustada satelliite ja naftajuhtmeid ning häirida GPS-signaale. Teine rakendus on odavamate ja paindlikumate süvakosmosemissioonide demonstreerimine.",
+    "voimalused": "ESA hinnangul maksaks tavatehnoloogiaga süvakosmosemissioon umbes 250 miljonit eurot, HENON aga umbes 25 miljonit eurot. Kui missioon õnnestub, võib see olla eelaste terve satelliidikonstellatsiooni suunas, mis annaks hoiatusi aasta ringi. Eesti jaoks võib suund pakkuda huvi kahest küljest. Esiteks on Eestis olemas väikesatelliitide arendamise kogemus. Teiseks vajavad elektrivõrgu ja kriitilise taristu käitajad varajasi kosmoseilma hoiatusi. Allikas Eestit siiski ei käsitle.",
+    "valjakutsed": "HENON on tehnoloogia demonstratsioon ja selle hoiatusi ei kasutata ametlikus kosmoseilma prognoosimises. Ühe satelliidiga saab hoiatusi anda ainult osa aastast. Võrguoperaatorid vajavad aga vähemalt 2–3 tundi etteteatamist. Missiooni edu sõltub sellest, kas üle aasta kestev iseseisev lend ioonmootoriga õnnestub."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T08"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kosmose- ja jõuseadmete tehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "7",
+   "kategooriate_pohjendus": "T08 ja „Kosmose- ja jõuseadmete tehnoloogiad“ on valitud, sest tegu on kuupsatelliidiga, mis jõuab Päikese ümber kaugele retrograadsele orbiidile miniatuurse ksenoon-ioonmootori abil. „Täiustatud sensortehnoloogiad“ on valitud, sest koronaalset massipurset mõõdetakse kohapeal magnetomeetri, osakeste voo teleskoobi ja Faraday tassi analüsaatoriga. Valitud STEEPV-sektor on „Tehnoloogiline“, sest tekst käsitleb eelkõige tehnoloogia demonstratsiooni. TRL 7 tähendab süsteemi prototüübi demonstreerimist kosmosekeskkonnas: valmis satelliit on startimiseks ette valmistatud. Signaal w1 jäeti sidumata, sest tekst käsitleb elektrivõrkude ohustamist üldiselt, mitte Baltikumi.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "85ed5bd5bfa1",
+   "url": "https://novaator.err.ee/1610235520/kanadast-leitud-mullabakter-voib-voita-tuberkuloosi",
+   "allika_pealkiri": "Kanadast leitud mullabakter võib võita tuberkuloosi",
+   "voog": "ERR Novaator",
+   "kuupaev": "2026-12-29",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 64,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Täiesti uut tüüpi antibiootikumi avastamine mullabakterist, mis hävitab tuberkuloositekitajaid, on teaduslik läbimurre antimikroobse resistentsuse kontekstis. Tegemist on siiski varajase uuringutasemega ning kliiniline tõhusus pole tekstis tõendatud.",
+   "pealkiri": "Saskemütsiin: mullabakterist leitud uut tüüpi antibiootikum tuberkuloosi vastu",
+   "alapealkiri": "Ribosoomi avatud taskut sihtiv ühend hävitab mükobaktereid ega kahjusta laborikatsetes inimrakke",
+   "kokkuvote": "McMasteri Ülikooli ja USA teadlased kirjeldasid ajakirjas Nature Saskatchewani mullabakterist leitud ühendit saskemütsiini. See pärsib valkude tootmist tuberkuloosibakteri ribosoomis ega kahjusta laborikatsetes inimrakke. Suhkrute eest vastutavate geenide eemaldamisel mõjus aine ka ravimiresistentsetele bakteritele, sh kuldsele stafülokokile. Järgmine etapp on loomkatsed.",
+   "kirjeldus": {
+    "ylevaade": "Teadlased sõelusid üle nelja tuhande bakterite ja seente toodetud loodusliku ekstrakti. Kanadas Saskatchewani provintsi mullast leitud bakter tootis ühendit, mis sai nimeks saskemütsiin. Molekulil on antibiootikumi kohta ebatavaline kuju: suhkrutest pea ja pikk saba. Tuberkuloos nõudis Maailma Terviseorganisatsiooni (WHO) andmetel eelmisel aastal üle 1,1 miljoni elu.",
+    "uudsus": "Algselt arvati, et aine toimib seebi sarnaselt, kuid uued katsed näitasid sihipärast toimemehhanismi. Saskemütsiin sobitub bakteri ribosoomi väikesesse taskusse ja takistab eluks vajalike valkude tootmist. Enamikul bakteritel on see tasku keemilise tõkkega suletud, mükobakteritel aga avatud, mis selgitab aine täpsust. Kui eemaldati geenid, mis vastutavad kahe suhkru eest molekuli peas, mõjus aine ka teistele, sh ravimiresistentsetele bakteritele.",
+    "rakendused": "Võimalik uus ravim tuberkuloosi ja teiste mükobakterite põhjustatud haiguste vastu. Geneetiliselt muudetud variandid võivad olla aluseks antibiootikumidele ravimiresistentsete bakterite, näiteks kuldse stafülokoki vastu.",
+    "voimalused": "Avastus näitab looduslike ühendite süstemaatilise sõelumise ja biosünteesigeenide muutmise väärtust uute antibiootikumide leidmisel. Eestile võib see pakkuda huvi mikrobioloogia ja ravimiarenduse teadusrühmadele, kes tegelevad antimikroobse resistentsuse ja looduslike ühendite uurimisega; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Tulemused põhinevad laborikatsetel; järgmine samm on loomkatsed ning valmis ravimini on pikk tee. Ebaselge on aine ohutus ja tõhusus organismis ning muudetud variantide laiema toime mõju inimrakkudele."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T11"
+   ],
+   "kriitilised_valdkonnad": [
+    "Biotehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T11 (uue põlvkonna ravimid): tekst kirjeldab uut tüüpi antibiootikumi kui võimalikku ravimit tuberkuloosi ja ravimiresistentsete bakterite vastu. Biotehnoloogiad: aine on bakteri toodetud looduslik ühend ning selle toimet laiendati geenide eemaldamisega. T09 jäeti valimata, kuna geenide muutmine on uurimisvahend, mitte tehnoloogia põhisisu. STEEPV Tehnoloogiline, kuna tegu on teadusliku avastusega. TRL 2: toimemehhanism on laborikatsetes kirjeldatud, loomkatsed alles ees. Radari signaalidest ükski ei puuduta otseselt antibiootikume.",
+   "uudsus": 4,
+   "moju": 3
   },
   {
    "id": "089e725800a5",
@@ -2771,6 +3137,66 @@
   "610a3842738a": "2026-12-29",
   "51b592e73d1a": "2026-12-29",
   "113b7943aa86": "2026-12-29",
-  "2cecd07f7aaf": "2026-12-29"
+  "2cecd07f7aaf": "2026-12-29",
+  "023c9c00d358": "2026-12-29",
+  "63fd8ac6d280": "2026-12-29",
+  "f3ffe535757b": "2026-12-29",
+  "2e0274c73d41": "2026-12-29",
+  "56a29d05764b": "2026-12-29",
+  "978de1371f1c": "2026-12-29",
+  "fce454b5ac9c": "2026-12-29",
+  "5a4af2500231": "2026-12-29",
+  "ee7c27b3d6a3": "2026-12-29",
+  "d66b264cfd4e": "2026-12-29",
+  "dc78af40260b": "2026-12-29",
+  "3f04a29fe868": "2026-12-29",
+  "c17a49148f65": "2026-12-29",
+  "6a5bbe46ed52": "2026-12-29",
+  "4252d73cfe93": "2026-12-29",
+  "730969613fcb": "2026-12-29",
+  "26a7c7e67be1": "2026-12-29",
+  "655ca28b17aa": "2026-12-29",
+  "48810f4600ea": "2026-12-29",
+  "ba0953612f08": "2026-12-29",
+  "92fdc0108b6f": "2026-12-29",
+  "9e49f5af2fcb": "2026-12-29",
+  "4afa46201e44": "2026-12-29",
+  "287bd7872246": "2026-12-29",
+  "218f26f6b15a": "2026-12-29",
+  "4e691181ea9b": "2026-12-29",
+  "a239a1f73b6e": "2026-12-29",
+  "dc568f6095c9": "2026-12-29",
+  "eca6ab5e8f28": "2026-12-29",
+  "575ac7f9c112": "2026-12-29",
+  "f7fab74bd7a1": "2026-12-29",
+  "4578982f5daa": "2026-12-29",
+  "acff034bb9ee": "2026-12-29",
+  "159ea79d8866": "2026-12-29",
+  "2c42585982cc": "2026-12-29",
+  "e4f45ab82bef": "2026-12-29",
+  "5757a3e1b2d3": "2026-12-29",
+  "618dd4f1eb2f": "2026-12-29",
+  "1f76b7fe38f6": "2026-12-29",
+  "3d47c2339fb4": "2026-12-29",
+  "713ddaecef5e": "2026-12-29",
+  "b98f270bbebe": "2026-12-29",
+  "c03131421d34": "2026-12-29",
+  "cac31c0ad639": "2026-12-29",
+  "048749d675e9": "2026-12-29",
+  "ddb93630d8ee": "2026-12-29",
+  "26cc1172f8fe": "2026-12-29",
+  "5dc6672ec715": "2026-12-29",
+  "602c41e0e49b": "2026-12-29",
+  "73198b963d41": "2026-12-29",
+  "be2d4f0a5eed": "2026-12-29",
+  "3a15044f03b0": "2026-12-29",
+  "da6055371a45": "2026-12-29",
+  "30d246105917": "2026-12-29",
+  "6a8733a015b3": "2026-12-29",
+  "8d3b076dd1df": "2026-12-29",
+  "85ed5bd5bfa1": "2026-12-29",
+  "3f44b1970c4f": "2026-12-29",
+  "7320325b417e": "2026-12-29",
+  "dc2ac0fddf55": "2026-12-29"
  }
 }
