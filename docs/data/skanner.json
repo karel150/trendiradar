@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-29T12:20:43+00:00",
+ "uuendatud": "2026-12-29T13:03:45+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,20 +248,20 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 0,
-  "signaale": 0,
-  "vigu": 5,
+  "hinnatud": 5,
+  "signaale": 1,
+  "vigu": 0,
   "kasutus": {
-   "sisend": 0,
-   "valjund": 0,
-   "vahemalust": 0,
-   "paringuid": 0
+   "sisend": 3145,
+   "valjund": 2672,
+   "vahemalust": 4104,
+   "paringuid": 6
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 10
+   "uusi": 12
   },
   "ScienceDaily – teadus": {
    "ok": true,
@@ -289,7 +289,7 @@
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 6
+   "uusi": 7
   },
   "Innovation News Network": {
    "ok": true,
@@ -300,8 +300,8 @@
    "uusi": 5
   },
   "ERR Novaator": {
-   "ok": true,
-   "uusi": 8
+   "ok": false,
+   "viga": "403 Client Error: Forbidden for url: https://novaator.err.ee/rss"
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
@@ -309,6 +309,41 @@
   }
  },
  "signaalid": [
+  {
+   "id": "2cecd07f7aaf",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "allika_pealkiri": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+   "voog": "ScienceDaily – tehnoloogia",
+   "kuupaev": "2026-12-26",
+   "leitud": "2026-12-29",
+   "staatus": "ootel",
+   "issue": 54,
+   "hinne": 9,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Tehisintellekti abil loodud ja eksperdi hinnangul tõenäoliselt korrektne tõestus üldistatud Riemanni hüpoteesile oleks teaduslik läbimurre ning näitaks TI-põhise matemaatilise avastamise uut võimekust. Teksti järgi on tõestus siiski alles väidetav ja inimestele seni mõistmatu, mistõttu tuleb selle kinnitamist jälgida.",
+   "pealkiri": "Tehisintellekti abil loodud masinkontrollitav tõestus üldistatud Riemanni hüpoteesile",
+   "alapealkiri": "17 miljonit rida Lean-koodi: tõestus on eksperthinnangul tõenäoliselt korrektne, kuid ükski inimene ei mõista seda veel täielikult",
+   "kokkuvote": "Matemaatik Levent Alpöge (Anthropic) teatas, et on keelemudeli abil tõestanud üldistatud Riemanni hüpoteesi. Tõestus avaldati üle 17 miljoni rea pikkuse koodina formaliseerimistarkvaras Lean. Leani arendajakogukonna hinnangul on see väga tõenäoliselt korrektne, kuid inimloetavat käsitlust veel ei ole. Juhtum näitab tehisintellekti kasvavat rolli teaduslikus avastustöös ja tõstatab küsimusi teadmiste kontrollitavusest.",
+   "kirjeldus": {
+    "ylevaade": "20. novembril teatas Anthropicu töötaja ja matemaatik Levent Alpöge, et on suure keelemudeli (large language model) kui koostööpartneri abil tõestanud üldistatud Riemanni hüpoteesi. Bernhard Riemanni 1859. aastal sõnastatud hüpotees käsitleb zeeta-funktsiooni nullkohtade paiknemist ja on seotud algarvude jaotusega. See kuulub nii Hilberti 23 probleemi kui ka Clay Matemaatikainstituudi miljonidollariliste auhinnaprobleemide hulka.",
+    "uudsus": "Tõestus avaldati ainult masinkontrollitava koodina matemaatilises formaliseerimistarkvaras Lean (üle 17 miljoni rea), mis võimaldab arvutil kontrollida iga sammu. Alpöge sõnul ületas tehisintellekti abil koostatud ingliskeelne seletus 250 000 lehekülge. Lean Focused Research Organization ja MathLibi kogukond avaldasid ühisavalduse, et peavad tõestust korrektseks. Daniel Litti sõnul on tõestus väga tõenäoliselt õige, kuid ükski inimene ei mõista seda veel. Erinevalt paljudest varasematest tehisintellekti abil saadud tulemustest kirjeldas autor oma tööprotsessi ja viitas teiste matemaatikute tööle.",
+    "rakendused": "Tekst käsitleb juhtumit tehisintellekti toetatud matemaatilise avastustöö näitena. Allika järgi on viimase poole aasta jooksul teatatud mitmest olulisest tehisintellekti abil saadud matemaatikatulemusest ning tehisintellektiettevõtted kasutavad matemaatikat oma mudelite katsepolügoonina. Formaalne verifitseerimine (formal verification) Leani-taolistes süsteemides võimaldab kontrollida ka väga pikki tõestusi.",
+    "voimalused": "Tehisintellekti ja formaalse verifitseerimise kooskasutus võib kiirendada teaduslikku avastustööd. Eesti jaoks on see võimalus panustada formaliseeritud matemaatika ja masinkontrollitava tõestamise oskustesse ning jälgida, kuidas tehisintellekt muudab teadustöö tegemist ja hindamist. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Leani formaliseeringust üksi ei piisa tõestuse lõplikuks kinnitamiseks, sest vigu võib esineda ka formaliseerimises. Inimestele mõistetava selgituse puudumine tekitab küsimusi teadmiste mõistmisest ja vastutusest. Kontrollimata tehisintellekti käsikirjade avaldamine on matemaatikute kogukonnas rahulolematust tekitanud. Samal ajal avaldatud inimese koostatud 940-leheküljelises tõestuses leiti probleeme juba mõne tunni jooksul. Alpöge kavatseb tõestust lihtsustada ja selle inimloetava käsitluse kirjutada."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "teadmata",
+   "kategooriate_pohjendus": "T01 ja kriitiline valdkond „Tehisintellekt“ on valitud, sest tekstis on kirjas, et tõestus loodi „with the aid of an artificial intelligence (AI) model“ ja et Alpöge kasutas „large language model as a collaborator“. STEEPV-sektoriks on Tehnoloogiline, kuna uudise keskmes on tehisintellekti ja formaliseerimistarkvara Lean kasutamine. Signaal t1 (generatiivne tehisintellekt teenustes) ei ole otseselt seotud, sest juhtum puudutab teadustööd, mitte teenuseid. TRL on „teadmata“, kuna tekstis ei hinnata meetodi valmidust ega rakendatavust.",
+   "uudsus": 5,
+   "moju": 4
+  },
   {
    "id": "089e725800a5",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -2731,6 +2766,11 @@
   "61841b08dc16": "2026-12-23",
   "38c167bcf030": "2026-12-23",
   "0be5e46c436d": "2026-12-23",
-  "1784026b63be": "2026-12-23"
+  "1784026b63be": "2026-12-23",
+  "f9f85d01fbce": "2026-12-29",
+  "610a3842738a": "2026-12-29",
+  "51b592e73d1a": "2026-12-29",
+  "113b7943aa86": "2026-12-29",
+  "2cecd07f7aaf": "2026-12-29"
  }
 }
