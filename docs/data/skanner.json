@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-29T12:18:44+00:00",
+ "uuendatud": "2026-12-29T12:19:06+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -1207,7 +1207,7 @@
    "voog": "ScienceDaily – teadus",
    "kuupaev": "2026-12-13",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 26,
    "hinne": 8,
    "liik": "tehnoloogia",
@@ -1234,7 +1234,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue biosünteesiraja kaardistamise ja taasloomisega. T09: tekstis viidi üle 20 jugapuu geeni tubakataime ehk tegu on geenitehnoloogia ja sünteetilise bioloogiaga. T10: eesmärk on toota taksooli taimedes või pärmi fermentatsiooni teel ehk biotootmine. Biotehnoloogiad: geneetiliselt muundatud organismide abil ravimi tootmine. TRL 3: täielik rada on laboris tubakataimes tõendatud, kuid geenid ei ole püsivalt integreeritud ja suuremahulist tootmist pole proovitud. Radari signaalidest ükski otseselt ei puuduta seda teemat.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "291949d3a116",
@@ -1281,7 +1282,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-08",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 22,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1308,7 +1309,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "STEEPV on Keskkond, sest tehnoloogia eesmärk on lagundada vette, pinnasesse ja toiduahelasse kogunenud PFAS-saasteaineid. T18 on valitud, sest süsteemi tuum on membraanikiude kattev pallaadiumi nanoosakestest katalüsaator. T19 on valitud, sest tegemist on saasteainete kõrvaldamise tehnoloogiaga, mis lõhub PFAS-i, mitte ei kogu seda ainult kokku. ELi kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt” vastab nanokatalüütilisele membraanmaterjalile. TRL 4, sest tehnoloogiat on valideeritud 58-päevase laboratoorse pidevkatsega, kuid tekstis öeldakse, et praktiliseks kasutuseks on vaja täiendavat inseneritööd. Olemasolevaid signaale ei seotud, sest ükski neist ei käsitle otseselt PFAS-i ega veepuhastust.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "f7428314b5fd",
@@ -1317,7 +1319,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-08",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 23,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1343,7 +1345,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "T04 ja kvanttehnoloogiad: töö keskmes on kvantpigistus, kvanttagasimõju (back-action) ja mehaanilise objekti viimine kvantpõhioleku lähedale. Andurite kategooriat ei valitud, sest tekst ei käsitle andurirakendusi. TRL 1: tegemist on fundamentaaluuringuga, mille eesmärk on uurida klassikalise ja kvantfüüsika piiri ning gravitatsiooni. Radari signaalidest ükski, sh t4 (kvantarvutus ja krüptograafia), ei ole tekstiga otseselt seotud.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "704283a02e0f",
@@ -1352,7 +1355,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-07",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 24,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1380,7 +1383,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "T04 ja „Kvanttehnoloogiad“: tekst käsitleb SiV-tsentreid kui „uue põlvkonna kvantsensorite“ alust ja mainib kvantside rakendusi. „Täiustatud sensortehnoloogiad“: rõhu, temperatuuri ja deformatsiooni nanomõõtmeline mõõtmine valguse ja magnetomaduste kaudu. T18: töö keskendub materjali (teemandi) defektide inseneerimisele ja nimetab rakendusena täiustatud materjaliuuringuid. TRL 2, sest tegemist on simulatsioonipõhise kontseptsiooniga, mille autorid nimetavad aluseks edasistele katsetele. Olemasolevaid radarisignaale uudis otseselt ei puuduta; t4 käsitleb kvantarvutust ja krüptograafiat, mitte sensoreid.",
    "uudsus": 3,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "20dd245decf0",
@@ -1389,7 +1393,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-06",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 25,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1417,7 +1421,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "T04 ja „Kvanttehnoloogiad“: tekst nimetab võimalikke rakendusi kvantsensorites ja kvantarvutite infotöötluses („exceptionally sensitive quantum sensors, improve how quantum computers process“). T18 ja „Täiustatud materjalid“: uuring põhineb uudsel kahemõõtmelisel metallil Pd5AlI2 ja selle kristallstruktuuri frustratsioonil ning defektidel. Signaal t4 puudutab krüptograafiat, mida tekst ei käsitle, seega signaale ei seotud. TRL 1: tegemist on alusnähtuse esmakordse vaatlusega ja teoreetilise selgitusega; nähtuse kontrollitud tekitamine pole veel lahendatud. Uudsus 4, sest nähtus vaadeldi metallis esmakordselt; mõju 2, sest rakendused on kauged ja spekulatiivsed.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "dabc47483c24",
@@ -1426,7 +1431,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 27,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1453,7 +1458,8 @@
    "trl": "teadmata",
    "kategooriate_pohjendus": "T01 ja kriitiline valdkond „Tehisintellekt“ on valitud, sest tekst käsitleb „AI-generated insights“ ehk tehisintellekti loodud oletusi, mille on avaldanud tehisintellekti ettevõte Anthropic. „Biotehnoloogiad“ on valitud, sest pealkirjas on oletused määratletud kui „AI biology conjectures“, mida tuleb katseliselt testida. T09 ja T11 jäid valimata, sest tekst ei nimeta geenitehnoloogiat, genoomikat ega ravimeid. Radari signaalidest ükski otseselt ei kattu (t1 ja t2 käsitlevad teenuseid ja tugitegevusi, mitte teadushüpoteese). TRL on „teadmata“, sest oletused on alles katseliselt kinnitamata ja meetodit pole kirjeldatud.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "1f38fae9d1a0",
@@ -1462,7 +1468,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2026-12-19",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 28,
    "hinne": 7,
    "liik": "kontekstitegur",
@@ -1493,7 +1499,8 @@
    "trl": "7",
    "kategooriate_pohjendus": "STEEPV on Poliitiline, sest signaali keskmes on California seadus (CAITA), mis kohustab platvorme, tehisintellekti pakkujaid ja seadmetootjaid sisu märgistama. T05 valiti, kuna tekst kirjeldab krüptograafiliselt allkirjastatud metaandmeid, salajase võtmega vesimärke ja digitaalsete sertifikaatidega sarnast C2PA standardit ehk digitaalset usaldust. T01 ja valdkond Tehisintellekt on valitud, sest märgistamine puudutab generatiivse tehisintellekti loodud pilte, heli ja videot. Valdkond Täiustatud side, navigatsioon ja digitehnoloogiad on valitud, sest lahendused on digitaalse sisu päritolu tehnoloogiad platvormidel ja seadmetes. Signaal p1 on seotud, kuna tekst märgib, et EL rakendas 2026. aastal Californiaga sarnased nõuded; t1 on seotud, sest märgistamiskohustus puudutab otseselt generatiivse tehisintellekti teenuste (nt OpenAI) väljundeid. TRL 7: C2PA ja SynthID on kasutuses, kuid praktikas esineb vigu ja ühtne standard puudub.",
    "uudsus": 3,
-   "moju": 4
+   "moju": 4,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "6c0f5ffbbce0",
@@ -1502,7 +1509,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-18",
    "leitud": "2026-12-19",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 17,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1531,7 +1538,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T01 ja „Tehisintellekt”: kõnekell kasutab masinõpet sadade kõnetunnuste põhjal vanuse hindamiseks. T11: meetodit käsitletakse täppisdiagnostika suunana, mis seostub p-tau217 biomarkeri ja dementsuse fenotüüpide eristamisega. s4: tekst rõhutab vananemise odavat ja skaleeritavat seiret, mis puudutab otseselt rahvastiku vananemisega seotud tervisevajadusi. TRL 3: tegemist on läbilõikelise teadusuuringuga, mida pole veel pikaajaliselt ega eri keeltes valideeritud.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "4d60be4de732",
@@ -1540,7 +1548,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-11",
    "leitud": "2026-12-19",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 18,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1568,7 +1576,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "T18 ja „Täiustatud materjalid, tootmine ja ringlussevõtt”: uuring käsitleb molübdeeni kristallstruktuuri muutmist nanoskaalal teemanttipuga ja lokaalset materjaliparandust. T06 ja „Täiustatud pooljuhid”: tekstis kirjeldatakse molübdeeni kui vase võimalikku asendajat kiipide ühendustes (semiconductor interconnects). TRL 2: avastus on alusuuringu tasemel laborikatse ja simulatsioon, rakendused on alles hüpoteetilised. Radarisignaalidega otsene seos puudub.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "e420aa76e04d",
@@ -1577,7 +1586,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-09",
    "leitud": "2026-12-19",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 19,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1605,7 +1614,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“: tegemist on integreeritud fotoonika kiibiga (photonic chip, rõngasresonaatorite massiiv kiibil). T04 ja „Kvanttehnoloogiad“: tekst nimetab rakendusena kiibipõhiseid valgusallikaid teatud tüüpi kvantarvutitele. TRL 3: laboris eksperimentaalselt tõendatud põhimõte kuuel kiibil, rakendusseadmeid pole. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "d8807327cea5",
@@ -1614,7 +1624,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-18",
    "leitud": "2026-12-19",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 20,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1642,7 +1652,8 @@
    "trl": "6",
    "kategooriate_pohjendus": "T04 ja 'Kvanttehnoloogiad': tekst kirjeldab kvantteemantandurit (quantum diamond sensor) ja DIU kvantsensorite üleviimise programmi. 'Täiustatud sensortehnoloogiad': tegu on uue vektormagnetanduriga, mis mõõdab välja tugevust ja suunda. 'Täiustatud side, navigatsioon ja digitehnoloogiad': süsteem on alternatiivne navigeerimistehnoloogia GPS-ita tingimustes (PNT). Olemasolevatest radarisignaalidest ükski ei ole otseselt seotud (t4 käsitleb kvantarvutust ja krüptograafiat, mitte sensoreid). TRL 6: prototüüpi on korduvalt lennukatsetatud reaalses keskkonnas (2022, 2025, 2026) ja see on üle antud ettevõttele, kuid tootmisvalmidus ja platvormi integreerimine on alles pooleli.",
    "uudsus": 4,
-   "moju": 4
+   "moju": 4,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "5e8123047fa4",
@@ -1651,7 +1662,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2026-12-18",
    "leitud": "2026-12-19",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 21,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1677,7 +1688,8 @@
    "trl": "5",
    "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tekst keskendub uudsele merepõhja geotermilisele generaatorile ja selle insenertehnilistele riketele. T16 valiti seetõttu, et tegu on uue põlvkonna geotermilise energiatootmisega: tekstis kirjeldatakse merepõhja puurauku ja üle 250 °C vedelikku, mis käitab CO2-turbiini. ELi kriitiliste valdkondade seast sobib energiatehnoloogiad, sest eesmärk on asendada diislielekter 2–12 MW geotermilise võimsusega. Radari signaalidega otsest seost ei ole. Merealune kaabel on küll olemas, kuid hübriidrünnakuid (p3) tekst ei käsitle. TRL 5 põhineb sellel, et 100 kW piloot paigaldati tegelikku merepõhja keskkonda, kuid see ei töötanud püsivalt. Mõju Eestile on hinnatud madalaks, sest Eestis puuduvad vulkaanilised soojusallikad.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "b520a24ca34e",
@@ -1686,7 +1698,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-18",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 12,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1714,7 +1726,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T10 ja Biotehnoloogiad: tekst kirjeldab bakterite kasutamist materjali tootmiseks bioreaktoris („bacteria could become microscopic factories“). T18 ja Täiustatud materjalid: tselluloosi nanofibrillid, boornitriidi nanolehed ja biopõhine plastialternatiiv. STEEPV Tehnoloogiline, sest fookus on uuel tootmismeetodil. TRL 3: laboris tõestatud omadused, tööstuslik rakendamine on veel tingimuslik („If the manufacturing technique can be successfully adopted on an industrial scale“). Radari signaalidega otsest seost pole.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "64911532ff46",
@@ -1723,7 +1736,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-18",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 13,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1752,7 +1765,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "T18 ja täiustatud materjalid: tehnoloogia keskmes on grafeen kui valgust koguv materjal. T06: tekstis mainitakse grafeenipõhist elektroonikat ja optilisi sensoreid ehk elektroonika- ja optoelektroonikakomponente. Energiatehnoloogiad: peamine rakendus on infrapunavalgust muundavad päikeseelemendid. Täiustatud sensortehnoloogiad: tekstis nimetatakse nähtava ja infrapunavalguse sensoreid. Radari signaalidega otsest seost ei ole. TRL 2: tegemist on teoreetiliselt sõnastatud kontseptsiooniga, mille katseline kontroll on alles kavandamisel.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "dcf3fbe2b999",
@@ -1761,7 +1775,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-12",
    "leitud": "2026-12-18",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 14,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1787,7 +1801,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T18 ja kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt“: tekst kirjeldab uudset polümeerhübriidmaterjali, mille soojusjuhtivust vähendati võnkerežiimide piiramise kaudu („Suppressing thermal transport in nonporous polymer hybrids“). STEEPV on tehnoloogiline, kuna tegemist on materjaliteadusliku avastusega. Kosmoserakendusi (skafandrid, kosmoselaevade termokaitse) mainitakse vaid võimaliku tulevase kasutusena, seetõttu kosmosekategooriat ei valitud. Olemasolevaid radari signaale tekst otseselt ei puuduta. TRL 3: mehhanism on katseliselt tõendatud laboris („initial experiments“), rakendusprototüüpe pole. Uudsus 3, kuna mehhanism on uus, kuid tulemus tagasihoidlik; mõju 2 varajase staadiumi ja 17% efekti tõttu.",
    "uudsus": 3,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "6b4ab116e5c0",
@@ -1796,7 +1811,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-07",
    "leitud": "2026-12-18",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 15,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1822,7 +1837,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "T04 ja ELi valdkond „Kvanttehnoloogiad“ valiti, sest tekst kirjeldab objekti viimist kvantpigistatud olekusse kvanttagasimõju ja kvantmõõtmise abil („conditional quantum squeezing“, „quantum ground state“). STEEPV on tehnoloogiline, kuna tegemist on füüsikakatse ja mõõtemeetodi arendusega. Olemasolevaid radarisignaale ei seotud: t4 käsitleb kvantarvutust ja krüptograafiat, mida tekst ei puuduta. TRL 2, sest tegu on alusuuringuga, mille eesmärk on tulevased gravitatsioonikatsed, ilma kirjeldatud tehnoloogilise rakenduseta.",
    "uudsus": 3,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "b77c9e3e0bb0",
@@ -1831,7 +1847,7 @@
    "voog": "ERR Novaator",
    "kuupaev": "2026-12-15",
    "leitud": "2026-12-18",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 16,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1857,7 +1873,8 @@
    "trl": "teadmata",
    "kategooriate_pohjendus": "T01 ja ELi valdkond „Tehisintellekt”: tekstis kirjeldab OpenAI tehisaru kuulsate arvuteooria probleemide tõestusi ning OpenAI ja Anthropic võistlevad TI abil hüpoteese lahendada. STEEPV „Tehnoloogiline”, sest keskmes on TI võimekuse areng teadustöös. TRL teadmata, kuna tegemist on kontrollimata eeltrükkidega teadustulemustega, mitte tehnoloogia valmidust hindava rakendusega. Olemasolevatest signaalidest ükski (nt t1 teenused, t2 tugitegevuste agendid) ei puuduta otseselt TI-põhist matemaatilist uurimistööd. Uudsus 5 väidetava murrangulisuse tõttu; mõju 3, sest tulemused on kinnitamata ja otsene majanduslik mõju piiratud.",
    "uudsus": 5,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "de1a76516dae",
@@ -1866,7 +1883,7 @@
    "voog": "ERR Novaator",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 11,
    "hinne": 8,
    "liik": "tehnoloogia",
@@ -1892,7 +1909,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest tekst kirjeldab uue ülijuhtiva ühendi sünteesi ja mõõtmisi. T18 ja kriitiline valdkond „Täiustatud materjalid“ valiti, kuna uudis käsitleb vesiniku, lantaani ja skandiumi uut kristallstruktuuriga ühendit ning ioonkiirega proovide valmistamist. Kvantseadmeid ja elektrivõrke mainitakse vaid kui kaugeid võimalusi, seetõttu T04 ja energiavaldkonda ei valitud. Radari signaalidega otsest seost pole. TRL 1 põhjus: nähtus on kinnitatud ainult laboris äärmuslikul rõhul. Mõju on lähiajal madal, sest praktiline kasutus puudub.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "45b5718dbe90",
@@ -1939,7 +1957,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-14",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 4,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1967,7 +1985,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid”: tekst käsitleb kiipide ühendusi (interconnects) ja vase asendamist pooljuhtkiipides. T18 ja „Täiustatud materjalid”: uudne topoloogiline poolmetall NbP ja selle nanoribad. TRL 3: laboris on näidatud põhimõtte toimimist nanoribadel, kuid integratsiooni ja vastupidavust alles uuritakse. Radari signaalidega otsest seost pole; tehisintellekti mainitakse vaid nõudluse taustana.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "caa922ea108a",
@@ -1976,7 +1995,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 5,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -2002,7 +2021,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T11 (uue põlvkonna ravimid) on valitud, sest tekst kirjeldab uut peptiidipõhist ravimikandidaati, mida võrreldakse GLP-1 ravimitega („without side effects of GLP-1 drugs”). Valdkond „Biotehnoloogiad” on valitud, sest tegu on loodusliku bioloogilise molekuli kasutamisega ravieesmärgil. STEEPV-sektor on tehnoloogiline, sest uudise keskmes on uus ravimkandidaat ja selle toime. TRL 3 tuleneb sellest, et tõendid piirduvad hiirkatsetega („Obese mice that were given a natural molecule”). Radari olemasolevatest signaalidest ükski ei puuduta teemat otseselt.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "6ffc5d1a28bd",
@@ -2011,7 +2031,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 6,
    "hinne": 7,
    "liik": "kontekstitegur",
@@ -2037,7 +2057,8 @@
    "trl": "teadmata",
    "kategooriate_pohjendus": "STEEPV-sektor on Poliitiline, sest tekst rõhutab Euroopa otsust lõpetada sõltuvus partneritest („decided to end reliance on partners“). See on strateegilise autonoomia otsus. T08 ja ELi valdkond „Kosmose- ja jõuseadmete tehnoloogiad“ valiti, sest uudise sisu on inimestega kosmoselendude programm („human spaceflight programme“). Radari signaale ei seotud: tekst ei puuduta otseselt digitaalset suveräänsust ega maini geopoliitilist killustumist. TRL on teadmata, sest tehnilisi andmeid ei esitata.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "59377106e8f8",
@@ -2046,7 +2067,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-17",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 7,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -2076,7 +2097,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T18 valiti, sest robotkäsi ketrab alginaadist nanokiude ja valmistab neist biopõhiseid membraane. T02 valiti, sest tekst kirjeldab robotkätt, mis ketrab kiude ning laseb vormil tekkida valmistamise käigus ilma jooniskavata. ELi valdkonnad on materjalid ja ringlussevõtt (veega lahustatav ja korduvkasutatav membraan, jäätmevetikas toorainena) ning robootika (robotiseeritud elektroketramine). Signaal v3 on seotud tekstis toodud heitmete ja materjalikasutuse vähendamise ning madala kuluga ringmudeliga. TRL 4 tuleneb sellest, et lahendust on demonstreeritud ühe laboripaviljoniga, kuid materjal on habras ega sobi välistingimustesse. Mõju hinnang on madal, sest rakendus piirdub praegu siseruumide ja näitustega.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "fff78b3596a3",
@@ -2085,7 +2107,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-09",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 8,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -2111,7 +2133,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T04 ja kvanttehnoloogiad: tekst käsitleb kvantarvutite kubitide müra vähendamist ja katset IBM-i kvantprotsessoritel. Signaali t4 (kvantarvutus ja krüptograafia) ei seota, sest krüptograafiat tekstis ei mainita. TRL 3: tegu on eksperimentaalse kontseptsioonitõestusega väikesemahulisel katsel (kaks kubitti, viis koopiat), mida autorid ise nimetavad esialgseks.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "2466cfc30e40",
@@ -2120,7 +2143,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-09",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 9,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -2149,7 +2172,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T01 ja „Tehisintellekt“: tekst kirjeldab tehisintellekti mudelit (AI model), mis õpib hingamisest tuvastama antidepressantide kasutamist. T07 ja „Täiustatud sensortehnoloogiad“: andmeid kogub kontaktivaba sensor, mis mõõdab raadiolainete (wireless signals) abil hingamist. T12: mudel rekonstrueerib hingamisest EEG-ga mõõdetavaid ajutegevuse mustreid ehk tegemist on ajutegevuse mõõtmise asendusmeetodiga. Radari olemasolevaid signaale tekst otseselt ei puuduta. TRL 4: süsteemi on valideeritud suurtel retrospektiivsetel andmestikel ja kodustes tingimustes, kuid prospektiivne uuring puudub ning sõltumatu eksperdi hinnangul pole lahendus reaalseks kasutuseks valmis.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "c9066cbdc016",
@@ -2158,7 +2182,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2026-12-09",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 10,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -2186,7 +2210,8 @@
    "trl": "7",
    "kategooriate_pohjendus": "T14 ja energiatehnoloogiad: tekst kirjeldab tarbimise juhtimist võrguoperaatori signaali peale (demand response), mille eesmärk on vähendada tarbimist tipukoormuse ajal 20% ja leevendada võrgu ülekoormust. T01 ja tehisintellekt: juhitakse TI töökoormusi (treenimine, peenhäälestus, järeldamine), mida Conductor modelleerib ja ennustab. TRL 7: väikeklastrite pilootprojektid, sh National Gridiga, on tehtud ning käimas on esimene täismahus demonstratsioon reaalses keskkonnas. Olemasolevaid signaale tekst otseselt ei puuduta; w1 käsitleb elektrikatkestust Baltikumis, mitte andmekeskuste paindlikkust.",
    "uudsus": 4,
-   "moju": 4
+   "moju": 4,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "5ce6b624df29",
