@@ -71,7 +71,9 @@ def hangi(url, params=None, tries=3, oota=2.0, kas_json=True, timeout=45):
         try:
             r = SESS.get(url, params=params, timeout=timeout)
             if r.status_code == 429:
-                time.sleep(oota * 2)
+                # server ütleb sageli ise, kui kaua oodata (nt OpenAlex: Retry-After 38 s)
+                ooteaeg = r.headers.get("Retry-After", "")
+                time.sleep(min(int(ooteaeg) + 2, 120) if ooteaeg.isdigit() else oota * 2)
                 raise RuntimeError("HTTP 429 (päringulimiit)")
             if r.status_code >= 500:
                 raise RuntimeError(f"HTTP {r.status_code}")
@@ -109,7 +111,7 @@ def openalex_aastad(paring=None):
     f = f"from_publication_date:{y0}-01-01,to_publication_date:{TANA.year}-12-31"
     if paring:
         f = f"title_and_abstract.search:{paring}," + f
-    d = hangi(OA_URL, oa_par({"filter": f, "group_by": "publication_year", "per_page": 200}))
+    d = hangi(OA_URL, oa_par({"filter": f, "group_by": "publication_year", "per_page": 200}), tries=5)
     loend = {}
     for g in d.get("group_by", []):
         try:
@@ -122,7 +124,7 @@ def openalex_aastad(paring=None):
 def openalex_top(paring):
     f = f"title_and_abstract.search:{paring},from_publication_date:{(TANA - dt.timedelta(days=365)).isoformat()}"
     d = hangi(OA_URL, oa_par({"filter": f, "sort": "cited_by_count:desc", "per_page": 4,
-                             "select": "id,display_name,doi,publication_date,cited_by_count,primary_location"}))
+                             "select": "id,display_name,doi,publication_date,cited_by_count,primary_location"}), tries=5)
     out = []
     for w in d.get("results", []):
         if not w.get("display_name"):
@@ -247,12 +249,12 @@ GD_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
 _gd_viimane = [0.0]
 
 
-def gdelt(params):
+def gdelt(params, tries=1):
     oodata = 10 - (time.time() - _gd_viimane[0])
     if oodata > 0:
         time.sleep(oodata)
     try:
-        return hangi(GD_URL, params, tries=2, oota=15, timeout=25)
+        return hangi(GD_URL, params, tries=tries, oota=5, timeout=25)
     finally:
         _gd_viimane[0] = time.time()
 
@@ -284,7 +286,7 @@ def gdelt_ajarida(q):
 
 def gdelt_artiklid(q):
     d = gdelt({"query": f"{q} sourcelang:english", "mode": "artlist", "maxrecords": 6, "timespan": "1m",
-               "sort": "hybridrel", "format": "json"})
+               "sort": "hybridrel", "format": "json"}, tries=2)
     out = []
     for a in d.get("articles", []):
         s = str(a.get("seendate", ""))
@@ -455,7 +457,7 @@ _sec = [0.0]
 def sec_get(params):
     ua = f"MKM-trendiradar {KONTAKT}" if KONTAKT else "MKM-trendiradar https://github.com/karel150/trendiradar"
     viga = None
-    for k in range(3):
+    for k in range(4):
         oodata = 0.25 - (time.time() - _sec[0])
         if oodata > 0:
             time.sleep(oodata)
@@ -561,10 +563,17 @@ def cordis_signaal(projektid, fraasid):
 
 # ---------------------------------------------------------------- RSS
 def rss(voog):
-    tekst = hangi(voog["url"], kas_json=False, tries=2)
-    f = feedparser.parse(tekst)
-    if not f.entries:
-        raise ValueError("kirjeid ei leitud")
+    # varu_url: teine aadress juhuks, kui esimene ei vasta või on tühi
+    f, viga = None, ValueError("kirjeid ei leitud")
+    for url in filter(None, (voog["url"], voog.get("varu_url"))):
+        try:
+            f = feedparser.parse(hangi(url, kas_json=False, tries=3, oota=4))
+            if f.entries:
+                break
+        except Exception as e:  # noqa: BLE001
+            viga = e
+    if not f or not f.entries:
+        raise viga
     out = []
     for e in f.entries[:50]:
         aeg = e.get("published_parsed") or e.get("updated_parsed")
@@ -605,10 +614,18 @@ def loe_json(p):
         return None
 
 
+def on_varske(andmed, paevi=35):
+    """Kas varasem seis mahub igakuise uuenduse tsüklisse (siis pole see vananenud)."""
+    try:
+        return (TANA - dt.date.fromisoformat(andmed["seisuga"])).days <= paevi
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
 def eelmine_snapshot():
     if not AJALUGU.exists():
         return None
-    # võrdlus vähemalt 6 päeva vanema ülevaatega (nädalane rütm)
+    # võrdlus vähemalt 6 päeva vanema ülevaatega (viimane varasem täisuuendus)
     piir = (TANA - dt.timedelta(days=6)).isoformat()
     failid = sorted(f for f in AJALUGU.glob("*.json") if f.stem <= piir)
     return loe_json(failid[-1]) if failid else None
@@ -731,13 +748,15 @@ def main():
 
     jarjest = {k: 0 for k in staatus}
     keelatud = set()
+    uuesti = []  # ebaõnnestunud päringud, mida proovitakse käivituse lõpus veel kord
     algus = time.time()
 
     def kirjuta_viga(allikas, kus, e):
         staatus[allikas]["viga"] += 1
         jarjest[allikas] = jarjest.get(allikas, 0) + 1
-        piir = 6 if allikas == "gdelt" else 3
-        if jarjest[allikas] >= piir and allikas not in keelatud:
+        piir = 3
+        # RSS-vood on eri serverites ja üksteisest sõltumatud, neid ei katkestata
+        if allikas != "rss" and jarjest[allikas] >= piir and allikas not in keelatud:
             keelatud.add(allikas)
             staatus[allikas]["vead"].append(f"katkestatud pärast {piir} järjestikust viga; ülejäänud signaalid kasutavad eelmist seisu")
             logi(f"  !! {allikas} katkestatud pärast {piir} järjestikust viga")
@@ -787,6 +806,10 @@ def main():
                 logi(f"RSS {voog['nimi']}: {len(k)} kirjet")
             except Exception as e:  # noqa: BLE001
                 kirjuta_viga("rss", voog["nimi"], e)
+                vanad = [k for k in eelmine.get("raportid") or [] if k.get("voog") == voog["nimi"]]
+                if vanad:
+                    kirjed += vanad
+                    staatus["rss"]["vana"] += 1
     if not kirjed and eelmine.get("raportid"):
         kirjed = eelmine["raportid"]
         if "rss" in lubatud:
@@ -804,6 +827,8 @@ def main():
         allikad = naidis_allikad(s) if a.naidis else {}
 
         def kasuta(allikas, fn):
+            if not a.naidis and allikas in lubatud and allikas in keelatud:
+                uuesti.append((s["id"], allikas, fn, allikad, allikas in eel_all, False))
             if not a.naidis and allikas in keelatud and allikas in eel_all:
                 allikad[allikas] = {**eel_all[allikas], "vananenud": True}
                 staatus[allikas]["vana"] += 1
@@ -820,12 +845,13 @@ def main():
                 logi(f"  {allikas}: ok ({time.time() - t0:.1f} s)")
             except Exception as e:  # noqa: BLE001
                 kirjuta_viga(allikas, s["id"], e)
+                uuesti.append((s["id"], allikas, fn, allikad, allikas in eel_all, True))
                 if allikas in eel_all:
                     allikad[allikas] = {**eel_all[allikas], "vananenud": True}
                     staatus[allikas]["vana"] += 1
 
         if p.get("openalex"):
-            def _oa():
+            def _oa(p=p, eel_all=eel_all):  # seotud väärtused: kordus toimub pärast tsüklit
                 rida = openalex_aastad(p["openalex"])
                 k, g = openalex_kasv(rida, oa_kogu)
                 try:
@@ -835,7 +861,7 @@ def main():
                 return {"rida": rida, "kasv": k, "g": g, "top": top}
             kasuta("openalex", _oa)
         if p.get("patendid"):
-            def _epo_():
+            def _epo_(p=p, eel_all=eel_all):
                 rida = epo_aastad(p["patendid"])
                 k, g = openalex_kasv(rida, None)
                 try:
@@ -845,29 +871,29 @@ def main():
                 return {"rida": rida, "kasv": k, "g": g, "uued": uued}
             kasuta("epo", _epo_)
         if p.get("wiki"):
-            def _wk():
+            def _wk(p=p):
                 rida, k, g = wiki(p["wiki"])
                 return {"rida": rida, "kasv": k, "g": g, "artikkel": p["wiki"]}
             kasuta("wiki", _wk)
         if p.get("hn"):
-            def _hn():
+            def _hn(p=p):
                 rida, k, g = hn(p["hn"])
                 return {"rida": rida, "kasv": k, "g": g}
             kasuta("hn", _hn)
 
         fraasid = p.get("cordis") or re.findall(r'"([^"]+)"', p.get("openalex", ""))
         if fraasid:
-            def _co():
+            def _co(fraasid=fraasid):
                 if cordis_proj is None:
                     raise RuntimeError("CORDIS andmed puuduvad")
                 return cordis_signaal(cordis_proj, fraasid if isinstance(fraasid, list) else [fraasid])
             kasuta("cordis", _co)
         if s.get("hs"):
-            kasuta("comext", lambda: comext(s["hs"]))
+            kasuta("comext", lambda s=s: comext(s["hs"]))
         if p.get("ted"):
-            kasuta("ted", lambda: ted(p["ted"]))
+            kasuta("ted", lambda p=p: ted(p["ted"]))
         if p.get("sec"):
-            kasuta("sec", lambda: sec(p["sec"]))
+            kasuta("sec", lambda p=p: sec(p["sec"]))
 
         rx = markesona_regex(p.get("markesonad"))
         seotud = [k for k in kirjed if rx and rx.search(f"{k['pealkiri']} {k.get('kokkuvote', '')}")][:6] if rx else []
@@ -888,7 +914,8 @@ def main():
         })
 
     # GDELT eraldi ja ajaeelarvega: GitHubi jagatud IP-aadressid saavad GDELT-ilt sageli vastuse 429.
-    # Mis eelarvesse ei mahu, kasutab eelmist seisu ja jõuab järgmisel käivitusel uuesti järjekorda.
+    # Ebaõnnestunud signaal läheb järjekorra lõppu ja seda proovitakse uuesti, kuni eelarve on täis.
+    # Mis eelarvesse ei mahu, kasutab eelmist seisu ja on järgmisel käivitusel järjekorras eespool.
     # Viimase katse kuupäev (ka ebaõnnestunud) signaali kohta: muidu proovitakse igal käivitusel samu
     # andmeteta signaale, need saavad 429 ja ülejäänud ei jõua kunagi järjekorda.
     gdelt_proovitud = {k: v for k, v in (eelmine.get("gdelt_proovitud") or {}).items() if k in {s["id"] for s in sig}}
@@ -902,18 +929,16 @@ def main():
             return max(seis, gdelt_proovitud.get(sid) or "")
 
         # alusta signaalidest, mida GDELT-ist on kõige kauem proovitud (andmete seis või viimane katse)
-        jarjekord = sorted(zip(tulemus, sig), key=gdelt_jrk)
-        for t, s in jarjekord:
-            q = (s.get("paringud") or {}).get("gdelt")
-            if not q:
-                continue
-            eel = ((eel_sig.get(s["id"]) or {}).get("allikad") or {}).get("gdelt")
-            if "gdelt" not in lubatud or "gdelt" in keelatud or time.time() - gd0 > eelarve:
-                if eel:
-                    t["allikad"]["gdelt"] = {**eel, "vananenud": True}
-                    staatus["gdelt"]["vana"] += 1
-                continue
-            gdelt_proovitud[s["id"]] = TANA.isoformat()
+        jarjekord = [(t, s) for t, s in sorted(zip(tulemus, sig), key=gdelt_jrk) if (s.get("paringud") or {}).get("gdelt")]
+        gdelt_viga, katseid = {}, {}
+        jrk = list(jarjekord) if "gdelt" in lubatud else []
+        jarjest_vigu = 0
+        while jrk and time.time() - gd0 < eelarve:
+            t, s = jrk.pop(0)
+            sid, q = s["id"], s["paringud"]["gdelt"]
+            eel = ((eel_sig.get(sid) or {}).get("allikad") or {}).get("gdelt")
+            gdelt_proovitud[sid] = TANA.isoformat()
+            katseid[sid] = katseid.get(sid, 0) + 1
             try:
                 t1 = time.time()
                 rida, k, g = gdelt_ajarida(q)
@@ -925,15 +950,62 @@ def main():
                     art = (eel or {}).get("artiklid", [])
                 t["allikad"]["gdelt"] = {"rida": rida, "kasv": k, "g": g, "artiklid": art, "seisuga": TANA.isoformat()}
                 staatus["gdelt"]["ok"] += 1
-                jarjest["gdelt"] = 0
-                logi(f"  gdelt {s['id']}: ok ({time.time() - t1:.1f} s)")
+                gdelt_viga.pop(sid, None)
+                jarjest_vigu = 0
+                logi(f"  gdelt {sid}: ok ({time.time() - t1:.1f} s, katse {katseid[sid]})")
             except Exception as e:  # noqa: BLE001
-                kirjuta_viga("gdelt", s["id"], e)
-                if eel:
-                    t["allikad"]["gdelt"] = {**eel, "vananenud": True}
-                    staatus["gdelt"]["vana"] += 1
-        if time.time() - gd0 > eelarve:
-            staatus["gdelt"]["vead"].append(f"ajaeelarve ({eelarve / 60:.0f} min) täis; ülejäänud signaalid uuenevad järgmisel korral")
+                gdelt_viga[sid] = str(e)[:180]
+                jarjest_vigu += 1
+                logi(f"  ! gdelt {sid}: {str(e)[:180]}")
+                # päringulimiit ja ajalõpp on ajutised, muud vead (nt vigane päring) ei parane kordamisest
+                if katseid[sid] < (20 if re.search(r"429|Timeout|Connection|HTTP 5", str(e)) else 2):
+                    jrk.append((t, s))
+                if jarjest_vigu % 8 == 0 and eelarve - (time.time() - gd0) > 900:
+                    logi("  gdelt: 8 järjestikust viga, paus 3 min")
+                    time.sleep(180)
+        for t, s in jarjekord:
+            if (t["allikad"].get("gdelt") or {}).get("rida"):
+                continue
+            eel = ((eel_sig.get(s["id"]) or {}).get("allikad") or {}).get("gdelt")
+            if not eel:
+                continue
+            eel = {k: v for k, v in eel.items() if k != "vananenud"}
+            if on_varske(eel) and s["id"] not in gdelt_viga:
+                t["allikad"]["gdelt"] = eel  # seekord ei proovitud, seis on alla kuu vana
+            else:
+                t["allikad"]["gdelt"] = {**eel, "vananenud": True}
+                staatus["gdelt"]["vana"] += 1
+        staatus["gdelt"]["viga"] = len(gdelt_viga)
+        staatus["gdelt"]["vead"] = [f"{k}: {v}" for k, v in list(gdelt_viga.items())[:8]]
+        if "gdelt" in lubatud and len(katseid) < len(jarjekord):
+            staatus["gdelt"]["vead"].append(f"ajaeelarve ({eelarve / 60:.0f} min) täis; {len(jarjekord) - len(katseid)} signaali seekord ei proovitud")
+
+    # teine katse allikatele, mis esimesel korral ei vastanud (päringulimiidid ja serverivead on enamasti ajutised)
+    if uuesti:
+        logi(f"Proovin uuesti {len(uuesti)} ebaõnnestunud päringut")
+        time.sleep(60)
+        jarjest2, alles = {}, {}
+        for sid, allikas, fn, siht, oli_vana, oli_viga in uuesti:
+            if jarjest2.get(allikas, 0) >= 3:
+                alles[allikas] = alles.get(allikas, 0) + 1
+                continue
+            try:
+                siht[allikas] = {**fn(), "seisuga": TANA.isoformat()}
+            except Exception as e:  # noqa: BLE001
+                jarjest2[allikas] = jarjest2.get(allikas, 0) + 1
+                alles[allikas] = alles.get(allikas, 0) + 1
+                logi(f"  ! {allikas} {sid} (teine katse): {str(e)[:180]}")
+                continue
+            jarjest2[allikas] = 0
+            st = staatus[allikas]
+            st["ok"] += 1
+            st["vana"] -= int(oli_vana)
+            st["viga"] -= int(oli_viga)
+            st["vead"] = [v for v in st["vead"] if not v.startswith(f"{sid}: ")]
+            logi(f"  {allikas} {sid}: ok teisel katsel")
+        for allikas in {x[1] for x in uuesti} - set(alles):
+            # kõik signaalid said andmed, katkestamise teade enam ei kehti
+            staatus[allikas]["vead"] = [v for v in staatus[allikas]["vead"] if not v.startswith("katkestatud")]
 
     # hoo skoor: iga allika kasvumõõdik standardiseeritakse signaalide vahel (robustne z), kaalutud keskmine.
     # "hoog" = tähelepanu ja teadmus (teadus, patendid, ELi projektid, meedia, Wikipedia, HN),
