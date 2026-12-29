@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-29T12:19:31+00:00",
+ "uuendatud": "2026-12-29T12:20:43+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -1919,7 +1919,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-15",
    "leitud": "2026-12-17",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 3,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1948,7 +1948,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue materjali- ja anduritehnoloogiaga. T02 ja „Robootika ja autonoomsed süsteemid“: tehnoloogia on mõeldud pehmete robotite liikumise jälgimiseks, nt meditsiini- ja päästerobotites. T18 ja „Täiustatud materjalid“: töötati välja tsinksulfiidi, polümeeri ja silikoontoru baasil mehaanoluminestsentsne kiud (ajakiri on spetsialiseerunud nanoteadusele ja täiustatud materjalidele). „Täiustatud sensortehnoloogiad“: tulemuseks on patareita optiline deformatsiooniandur. TRL 3: kontseptsiooni tõestus laboris pehme roboti demonstratsiooniga. Olemasolevaid radari signaale tekst otseselt ei puuduta.",
    "uudsus": 3,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "b3f09f4bc251",
