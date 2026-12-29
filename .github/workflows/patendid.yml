@@ -1,10 +1,7 @@
 name: Uuenda patendiandmeid (EPO)
 
-# EPO OPS lubab umbes 5 otsingut minutis, seega patendikiht (~50 min kahe radari peale) uueneb eraldi,
-# pühapäeva öösel enne esmaspäevast täisuuendust.
+# Ainult käsitsi: ajastatud uuendus toimub kord kuus töövoos uuenda.yml.
 on:
-  schedule:
-    - cron: '7 1 * * 0'
   workflow_dispatch:
 
 permissions:

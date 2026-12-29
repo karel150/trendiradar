@@ -1,11 +1,9 @@
 name: Uuenda meediaandmeid (GDELT)
 
-# GDELT piirab GitHubi jagatud IP-aadressidelt tulevaid päringuid (HTTP 429),
-# seega uuendatakse meediakihti iga päev väikeste osadena: igal käivitusel
-# kõige vanemate andmetega signaalid, kuni ajaeelarve täis saab.
+# Ainult käsitsi: ajastatud uuendus toimub kord kuus töövoos uuenda.yml.
+# GDELT piirab GitHubi jagatud IP-aadressidelt tulevaid päringuid (HTTP 429), seega
+# alustab iga käivitus kõige vanemate andmetega signaalidest, kuni ajaeelarve täis saab.
 on:
-  schedule:
-    - cron: '41 2 * * *'
   workflow_dispatch:
 
 permissions:

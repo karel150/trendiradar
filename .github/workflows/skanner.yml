@@ -19,7 +19,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: trendiradar-andmed
+  group: trendiradar-skanner   # oma järjekord: radari igakuine täisuuendus kestab tunde
   cancel-in-progress: false
 
 jobs:

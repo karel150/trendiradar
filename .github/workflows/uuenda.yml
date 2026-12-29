@@ -1,14 +1,21 @@
 name: Uuenda trendiradarit
 
+# Kord kuus täisuuendus: patendid (EPO), kõik muud allikad ja pikk meediakiht (GDELT), kokku kuni ~5 h.
+# Seadistuse muutmisel ja uue signaali vormist käivitub lühike uuendus (~30 min) ilma patentideta.
 on:
   schedule:
-    - cron: '23 4 * * 1'     # esmaspäeviti 04:23 UTC (06:23 / 07:23 Eesti aja järgi)
+    - cron: '23 1 1 * *'     # iga kuu 1. kuupäeval 01:23 UTC (GitHub võib käivitust tundide võrra edasi lükata)
   workflow_dispatch:          # käsitsi: Actions → Uuenda trendiradarit → Run workflow
     inputs:
       allikad:
         description: 'Ainult need allikad (nt epo või wiki,hn). Tühi = kõik.'
         required: false
         default: ''
+      taielik:
+        description: 'Täisuuendus nagu kord kuus (koos patentide ja pika GDELT-iga, kuni ~5 h)'
+        type: boolean
+        required: false
+        default: false
   push:
     branches: [main]
     paths: ['config/**', 'scripts/kogu.py']
@@ -23,7 +30,7 @@ concurrency:
 jobs:
   uuenda:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -42,10 +49,19 @@ jobs:
           EPO_KEY: ${{ secrets.EPO_KEY }}
           EPO_SECRET: ${{ secrets.EPO_SECRET }}
           ALLIKAD: ${{ github.event.inputs.allikad }}
-          GDELT_EELARVE_MIN: '9'
+          TAIELIK: ${{ github.event_name == 'schedule' || github.event.inputs.taielik == 'true' }}
+          # GDELT lubab GitHubi jagatud IP-delt vaid ~0,2 signaali minutis, täisring vajab seega tunde
+          GDELT_EELARVE_MIN: ${{ (github.event_name == 'schedule' || github.event.inputs.taielik == 'true') && '100' || '9' }}
         run: |
           if [ -n "$ALLIKAD" ]; then
             [[ "$ALLIKAD" =~ ^[a-z,]+$ ]] || { echo "Vigane allikate loend"; exit 1; }
+          fi
+          if [ "$TAIELIK" = "true" ] && [ -z "$ALLIKAD" ]; then
+            for r in signaalid tehnoloogiad; do
+              echo "::group::Patendid $r"
+              python scripts/kogu.py --radar "$r" --allikad epo || echo "::warning::Patendikiht ($r) ei uuenenud"
+              echo "::endgroup::"
+            done
           fi
           for r in signaalid tehnoloogiad; do
             echo "::group::Radar $r"
@@ -54,6 +70,7 @@ jobs:
           done
 
       - name: Salvesta andmed
+        if: ${{ !cancelled() }}   # kui üks radar ebaõnnestus, salvesta vähemalt teise andmed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
