@@ -16,6 +16,7 @@ kaalud:
 
 # Mõttekodade, asutuste ja eeltrükkide RSS/Atom-vood.
 # Märkus: Bruegeli ja OECD vood on Cloudflare'i taga ega ava GitHub Actionsist.
+# arXivi RSS on nädalavahetustel ja pühade ajal tühi, seega kasutatakse arXivi API-t (varu_url = RSS).
 # Uued kirjed sobitatakse signaalide märksõnadega; kõik kirjed näidatakse vaates "Raportid".
 rss:
   - nimi: Riigikogu Arenguseire Keskus
@@ -26,13 +27,16 @@ rss:
     url: https://www.ecb.europa.eu/rss/pub.html
   - nimi: arXiv – tehisintellekt
     kiht: Teadus
-    url: https://rss.arxiv.org/rss/cs.AI
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=50
+    varu_url: https://rss.arxiv.org/rss/cs.AI
   - nimi: arXiv – robootika
     kiht: Teadus
-    url: https://rss.arxiv.org/rss/cs.RO
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.RO&sortBy=submittedDate&sortOrder=descending&max_results=50
+    varu_url: https://rss.arxiv.org/rss/cs.RO
   - nimi: arXiv – majandus
     kiht: Teadus
-    url: https://rss.arxiv.org/rss/econ.GN
+    url: https://export.arxiv.org/api/query?search_query=cat:econ.GN&sortBy=submittedDate&sortOrder=descending&max_results=50
+    varu_url: https://rss.arxiv.org/rss/econ.GN
 
 # Eesti majanduse kontrollkiht (Eurostat JSON-stat API).
 # Kõik mõõtmed peale aja peavad olema fikseeritud ühele väärtusele.
