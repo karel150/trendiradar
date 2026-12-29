@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-28T14:16:18+00:00",
+ "uuendatud": "2026-12-29T12:18:44+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -316,7 +316,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-22",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 48,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -342,7 +342,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "Tehnoloogiline STEEPV, sest tegu on uue arvutusmeetodiga. T09 ja „Biotehnoloogiad“: arvutus põhineb elusbakterite paljunemisel ja liikumisel mikrofluidikavõrgus, mida juhitakse bioloogiliste parameetrite (temperatuur) abil. Krüpteerimist ja tehisintellekti mainitakse vaid võimalike rakendustena, seega T05, T01 ja vastavaid signaale (nt t4) ei valitud. TRL 3: eksperimentaalne kontseptsioonitõendus laboris ühe matemaatilise ülesande peal. Uudsus 4 põhjusega „täiesti uus arvutusviis“; mõju 2, kuna praktiline kasutus on kauge ja allikas ei esita jõudluse võrdlusi.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "b0d9ec1c75bc",
@@ -351,7 +352,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-23",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 49,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -378,7 +379,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "Tehnoloogiline sektor, sest tegu on uue kuvaritehnoloogiaga. T18 ja kriitiline valdkond „Täiustatud materjalid“: seade põhineb ülioõhukesel elektrolüüdikihil ja juhtivatel pehmetel polümeeridel. T06: tegemist on elektroonikakomponendiga (kuvar, pikslimaatriks). TRL 3: laborikatse ja demonstratsioon käsivarrel, pikemad katsed nahal on tekstis märgitud puuduvaks. Radari signaalidega otsest seost pole.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "f4c4236c2e91",
@@ -387,7 +389,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-22",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 50,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -414,7 +416,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T20: tehnoloogia põhineb 3D-printimisel (laser-pulberkihtsulatus) ja printimise parameetrite juhtimisel. T18: tegemist on funktsionaalselt gradientse nutika materjaliga (nitinool, kujumälusulam). ELi valdkond 'Täiustatud materjalid, tootmine ja ringlussevõtt' vastab otseselt kihtlisandustootmisele ja uudsetele sulamitele. TRL 3: laboris tõestatud kontseptsioon katsekehadel, väsimuskatsed ja tsoonipiiride uuringud on veel tegemata. Radari signaalidega otsest seost ei ole (t5 puudutab digitaalseid kaksikuid, mida tekst ei käsitle).",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "368489c3354f",
@@ -423,7 +426,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-22",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 51,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -449,7 +452,8 @@
    "trl": "8",
    "kategooriate_pohjendus": "STEEPV-sektoriks on valitud Keskkond, sest tekst rõhutab plastijäätmete ringlussevõttu, ressursiringlust ja tsemendi asendamisest tulenevat süsinikuheite vähendamist. T18 valiti seetõttu, et tegemist on uudse, täielikult taaskasutatud plastist ehitusmaterjaliga, mille tõmbetugevus on katsetes umbes viis korda betooni omast suurem. ELi kriitilise valdkonna 'Täiustatud materjalid, tootmine ja ringlussevõtt' valiku aluseks on materjal, pideva ekstrusiooni tootmisprotsess ja jäätmete ringlussevõtt. TRL 8 põhineb teatel, et masstootmine ja kommertsialiseerimine on alanud, kuid rakendused vajavad veel eraldi hindamist. Radari signaalidega otsest seost tekstis ei ole.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "01566a70f3a4",
@@ -458,7 +462,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 52,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -484,7 +488,8 @@
    "trl": "teadmata",
    "kategooriate_pohjendus": "STEEPV on tehnoloogiline, sest uudis kirjeldab biomeditsiinilist teadusleidu, mille kohaselt taastab looduslik peptiid vere tüvirakkude talitluse. T11 (uue põlvkonna ravimid) valiti, sest tekst kirjeldab peptiidikuuri („after a course of a natural peptide”), mis taastab vananenud tüvirakkude nooruslikule omase talitluse („restores youthful function in aged blood stem cells”); see on potentsiaalne uus ravisuund. ELi kriitiliseks valdkonnaks valiti biotehnoloogiad, sest tegu on tüvirakkude ja bioaktiivse molekuli uuringuga. Signaal s4 (rahvastiku vananemine) jäeti valimata, sest tekst käsitleb rakkude bioloogilist vananemist, mitte demograafiat. TRL on teadmata, sest katsemudelit ega arendusetappi allikas ei nimeta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "0be5e46c436d",
@@ -493,7 +498,7 @@
    "voog": "ERR Novaator",
    "kuupaev": "2026-12-13",
    "leitud": "2026-12-23",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 53,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -519,7 +524,8 @@
    "trl": "6",
    "kategooriate_pohjendus": "Signaal on tehnoloogiline, sest selle keskmes on uus mõõte- ja kuvamismeetod. T07 ja ELi valdkond „Täiustatud sensortehnoloogiad“ on valitud, kuna tekstis kirjeldatakse haagise lakke ja põrandale paigaldatud andureid, mis registreerivad müüonite liikumissuunda, ning nende põhjal koostatakse kolmemõõtmeline kujutis. Tehisintellekti mainitakse vaid tulevase arengu tegurina, mistõttu T01 jäi valimata. Ükski radari olemasolevatest signaalidest ei ole tekstiga otseselt seotud. TRL 6 põhineb Tallinna sadamas toimunud demonstratsioonil ja nelja riigi ametnike katsetustel: prototüüpi on näidatud reaalses keskkonnas, kuid tekstis öeldakse, et see ei ole veel argitöös rakendatav.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "1c40985d0542",
@@ -528,7 +534,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-20",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 39,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -552,7 +558,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "STEEPV „Keskkond“: tekst käsitleb keskkonnas püsivate PFAS-ide hävitamist saastunud pinnase, jäätmete ja filtermaterjalide termilisel töötlemisel. T19 (saasteainete kõrvaldamine): uuringu eesmärk on tõhusamad PFAS-ide hävitamise meetodid väiksema kõrvalsaaduste hulgaga. ELi kriitilistest valdkondadest ega radari signaalidest ükski ei puuduta teemat otseselt; massispektromeetria on uurimismeetod, mitte arendatav sensortehnoloogia. TRL 3: tegemist on laborikatsetega mehhanismide kinnitamiseks ja esialgse tõendiga (vesinikperoksiid) protsessi juhtimise kohta.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "41d32913923b",
@@ -561,7 +568,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-20",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 40,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -589,7 +596,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T06 ja T07 valiti, sest süsteemi tuum on fotoonika- ja optikakomponendid: geomeetrilise faasi hajuti ja ruumiline valgusmodulaator. Tekst rõhutab ka optilise info mõõtmist („capture the complex optical wavefront“) ja edastamist kaugsuhtluses. Kriitiline valdkond „Täiustatud sensortehnoloogiad“ põhineb valguse amplituudi ja faasi mõõtmisel ühest intensiivsuskaadrist, valdkond „Täiustatud side, navigatsioon ja digitehnoloogiad“ holograafilisel teleolul ja kaugsuhtlusel. TRL 4 tähendab laboriprototüübi demonstratsiooni. Tehisintellekti mainitakse vaid tulevikuvõimalusena, seetõttu seda kategooriat ei valitud. Radari olemasolevad signaalid uudist otseselt ei puuduta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "e54136d5a588",
@@ -598,7 +606,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-19",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 41,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -625,7 +633,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut tehisintellekti mudelit ja selle ennustustäpsust. T01 ja „Tehisintellekt“: tegemist on 27 660 fotol treenitud tehisintellekti mudeliga, mis ületas EWS-i 34%. T11: mudel toimib täppisdiagnostika ja riskihindamise vahendina, tuvastades südamehaiguste, COPD, diabeedi ja neeruhaiguse tunnuseid ning varjatud kõrge riskiga patsiendid. TRL 4: mudel on valideeritud tagasiulatuvate haiglaandmete ja kuulsuste fotodega, kuid teadlaste sõnul pole see veel kliiniliseks kasutuseks valmis. Radari signaale ei seotud, sest tekst ei käsitle otseselt rahvastiku vananemist ega tehisintellekti määrust.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "4147fbfba0fb",
@@ -634,7 +643,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-19",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 42,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -661,7 +670,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T04 ja 'Kvanttehnoloogiad': tekst käsitleb kvantarvutite kubittide signaalide võimendamist ja skaleeritavust. 'Täiustatud sensortehnoloogiad': allikas mainib kõrgema lahutusega sensortehnoloogiaid, spektroskoopiat ja NMR-i. Signaali t4 ei seotud, sest krüptograafiat ei käsitleta. TRL 4: laboris demonstreeritud seade, kommertsialiseerimine alles arendamisel.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "c89a5f3ca6ef",
@@ -670,7 +680,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-21",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 43,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -699,7 +709,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T15 ja Energiatehnoloogiad: tekst käsitleb vee elektrolüüsi kui rohelise vesiniku tootmise võtmetehnoloogiat ja vastupidavamaid elektrolüüsereid. T18 ning Täiustatud materjalid, tootmine ja ringlussevõtt: uuringu keskmes on kõrgentroopiasulam (CoNiFeCrMo) kui uut põlvkonda elektrokatalüsaator. T20: elektroodid valmistati kihtlisandustootmisega ehk monoliitse 3D-prinditud struktuurina. TRL 4: tegemist on laboritulemusega, mille kohta on tehtud katsed tööstuslikult asjakohastes tingimustes (200 h). Radari olemasolevaid signaale tekst otseselt ei puuduta.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "2f219fe51284",
@@ -708,7 +719,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-22",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 44,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -736,7 +747,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T15 ja Energiatehnoloogiad: tekst käsitleb otseselt rohevesiniku tootmist veeelektrolüüserite (AEMWE) abil ja nende eluea pikendamist. T01 ja Tehisintellekt: lahenduse tuum on tehisintellekt, täpsemalt füüsikateadlik närvivõrk ja stiimulõppel põhinev juhtimisalgoritm. Tehnoloogiline STEEPV-sektor, sest uudis kirjeldab tehnilist uurimistulemust. TRL 4, sest lahendust on valideeritud laboris päris elektrolüüseriga 200-tunnistes katsetes. Olemasolevaid radarisignaale ei seotud, sest ükski neist ei puuduta uudist otseselt.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "45510f929302",
@@ -745,7 +757,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2026-12-21",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 45,
    "hinne": 7,
    "liik": "kontekstitegur",
@@ -774,7 +786,8 @@
    "trl": "9",
    "kategooriate_pohjendus": "Tekst käsitleb DRAM-, NAND- ja HBM-mälukiipide tootmist ning EUV- ja DUV-litograafiat, mistõttu valiti T06 ja ELi kriitiline valdkond „Täiustatud pooljuhid”. Signaal p2 (geopoliitiline killustumine) on seotud USA, Hollandi ja Jaapani ekspordipiirangutega ning sellega, et Hiina mälu jääb USA turult välja. Signaal v1 (digitaalne suveräänsus) on seotud sellega, et Hiina riiklike fondide toetus ja HBM3E tootmine on suunatud oma tehisintellekti ökosüsteemi mäluvajaduse katmisele. TRL on 9, sest LPDDR6 DRAM on juba müügil olevas Xiaomi telefonis ning NAND- ja DRAM-mälu toodetakse masstootmises.",
    "uudsus": 3,
-   "moju": 4
+   "moju": 4,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "96dc5e10ac3d",
@@ -783,7 +796,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2026-12-21",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 46,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -809,7 +822,8 @@
    "trl": "8",
    "kategooriate_pohjendus": "T12 valiti, sest seadme elektroodid stimuleerivad otse kuulmisnärvi, mis on neurostimulatsioon. „Täiustatud sensortehnoloogiad“ valiti, sest tekstis kirjeldatakse keskkõrva luule kinnitatud piesoelektrilisi andureid ja kehamüra summutavaid nahaaluseid mikrofone. TRL 8: Med-Eli süsteem on Euroopas kaubanduslikult saadaval, kuid Cochleari ja Envoy seadmed on alles müügiloale eelnevates kliinilistes uuringutes. Ükski radari olemasolev signaal ei ole tekstiga otseselt seotud.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "cd131da6235b",
@@ -818,7 +832,7 @@
    "voog": "Innovation News Network",
    "kuupaev": "2026-12-22",
    "leitud": "2026-12-22",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 47,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -846,7 +860,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid“: tekst kirjeldab laserisüsteemi, mis on integreeritud väikesele fotoonikakiibile („integrated on a small photonic chip“). T07 ja „Täiustatud sensortehnoloogiad“: tehnoloogia on mõeldud täppismõõtmiseks, andurite jaoks (isejuhtivate sõidukite andurid, „sensing“) ja sideks („fibre-optic communications“, „communications“). Autonoomseid süsteeme ja kosmost mainitakse vaid võimalike kasutusaladena, seetõttu neid kategooriaid ei valitud. TRL 4: tegemist on laboris valideeritud kiibisüsteemiga, mida kirjeldatakse teadusuuringus.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "228c6c9ff0d0",
@@ -855,7 +870,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 34,
    "hinne": 8,
    "liik": "tehnoloogia",
@@ -881,7 +896,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "Valdkond on Tehnoloogiline, sest tekst käsitleb materjaliteaduse eksperimentaalset tulemust: ülijuhtivust vesinikurikastes ühendites (hydrogen-rich compounds) ülikõrge rõhu all. Seetõttu on valitud tehnoloogiagrupp T18 (uudsed materjalid) ja ELi valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt”. Valmidustase on 1, sest kolm artiklit raporteerivad alusuuringu tasemel nähtuse vaatlust. Uudsuse hinne on 4, sest tegemist on sõltumatult kinnitatud temperatuurirekordiga. Mõju hinne on 3, sest ülikõrge rõhu vajadus piirab praktilist kasutust. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "059297f77e4e",
@@ -890,7 +906,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-04",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 30,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -920,7 +936,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "T15 ja „Energiatehnoloogiad“: tekst keskendub vesinikkütuseelementide ORR-katalüsaatoritele ja puhta energia üleminekule. T18 ja „Täiustatud materjalid“: uuritakse uusi aatomitasandi katalüsaatormaterjale (kaheaatomilised katalüsaatorid), mis võivad asendada plaatinat. T01 ja „Tehisintellekt“: avastus põhineb masinõppel ja tõlgendataval masinõppel ning eesmärk on luua TI-agentidega autonoomne disainisüsteem. Kriitiliste toorainete (T17) seos plaatina asendamise kaudu on kaudne, seega jäeti see välja. Radari signaalidest ükski ei ole otseselt seotud. TRL 2: tulemus on teoreetiline printsiip ja ennustusraamistik, mitte rakenduses valideeritud lahendus.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "ca9487481671",
@@ -929,7 +946,7 @@
    "voog": "ScienceDaily – tehnoloogia",
    "kuupaev": "2026-12-03",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 31,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -957,7 +974,8 @@
    "trl": "2",
    "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut pooljuhtmaterjali ja selle elektroonset mehhanismi. T18: avastus puudutab uudset materjali (vismutsulfiid) ja materjalide kavandamise põhimõtet ('identified a new principle for designing semiconductors'). T06: tegemist on pooljuhiga, mille elektroonne struktuur ja laengukandjate käitumine on uuringu keskmes. Energiatehnoloogiad: eesmärk on tõhusamad päikesepaneelid ja päikesekütused. Täiustatud materjalid: materjaliandmebaaside sõelumine ja materjalide sihipärane kavandamine. TRL 2: teadlaste sõnul on demonstreeritud füüsikaline mehhanism, mitte valmis päikeseelement. Radari signaalidega otsene seos puudub.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "3d2ac2f84937",
@@ -966,7 +984,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-21",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 32,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -993,7 +1011,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T12: uuring mõõtis fMRI-ga ajutegevust somatosensoorses ajukoores ja tekst viitab otseselt aju-arvuti liidestele. T02: robotpöial on kantav robotseade, mis tegutseb füüsilises keskkonnas koos kasutaja kätega (esemete tõstmine ja liigutamine). Kriitiline valdkond „Robootika ja autonoomsed süsteemid“ tuleneb robotpöidla kui robootilise lisajäseme kasutamisest. Radari signaalidest ükski ei puuduta uuringut otseselt. TRL 3: katseline kontseptsioonitõendus laboris ja kodustes tingimustes, kliiniline rakendus puudub. STEEPV: põhisisu on tehnoloogiline ja teaduslik.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "23e5ec878712",
@@ -1002,7 +1021,7 @@
    "voog": "Phys.org – tehnoloogia",
    "kuupaev": "2026-12-19",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 33,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1032,7 +1051,8 @@
    "trl": "5",
    "kategooriate_pohjendus": "T13 ja Energiatehnoloogiad: tekst käsitleb võrgusalvestiks mõeldud soolaakut ja selle uut keemiat. T17: nikli kui ELi kriitilise tooraine asendamine raua ja tsingiga. Täiustatud materjalid, tootmine ja ringlussevõtt: uued katoodimaterjalid ja mainitud tööstuslik ringlussevõtt. m4: tekst viitab otseselt nikli kriitilisusele ja konkurentsile terasetööstusega selle pärast. TRL 5: moodulid katsetati simuleeritud reaalsetel koormusprofiilidel, kuid pikaajaline vastupidavus on tõestamata.",
    "uudsus": 3,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "321d4e815122",
@@ -1041,7 +1061,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 35,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1067,7 +1087,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "T18 (uudsed materjalid) ja ELi kriitiline valdkond „Täiustatud materjalid, tootmine ja ringlussevõtt“ on valitud, sest tekst kirjeldab uut materjali („a material that carries resistance-free electrical currents“). STEEPV-sektor on tehnoloogiline, sest teade käsitleb teaduslikku ja tehnoloogilist verstaposti. TRL 1 on valitud, sest tegu on alusuuringus täheldatud nähtusega, mida saab esile kutsuda vaid äärmuslikel rõhkudel („only under extreme pressures“). Radari olemasolevad signaalid ei puuduta seda teadet otseselt, seepärast on loend tühi. Energiavaldkonna kategooriaid ei valitud, sest allikas energiarakendusi ei maini.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "30e7b4c4fd2e",
@@ -1076,7 +1097,7 @@
    "voog": "Nature",
    "kuupaev": "2026-12-16",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 36,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1102,7 +1123,8 @@
    "trl": "1",
    "kategooriate_pohjendus": "STEEPV on „Tehnoloogiline“, sest tegu on teadusliku läbimurdega materjalide kujutamises („imaged with atomic-scale resolution“). T18 (uudsed materjalid) ja ELi valdkond „Täiustatud materjalid“ on valitud, sest uuringu objekt on altermagnetid kui ebatavaliste omadustega materjalide rühm („unusual qualities“). Elektroonikaga seotud kategooriaid (T06, pooljuhid) ei valitud, sest tekst mainib elektronide juhtimist vaid potentsiaalse huvina („attractive for controlling electrons“), mitte konkreetse rakendusena. Ükski radari olemasolev signaal ei ole otseselt seotud. TRL 1, sest tegu on alusuuringuga, mis kirjeldab nähtuse vaatlemist.",
    "uudsus": 4,
-   "moju": 2
+   "moju": 2,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "d7fff05b51f1",
@@ -1111,7 +1133,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-12-21",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 37,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1137,7 +1159,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "Tehnoloogiline: tekst kirjeldab uut elektrokeemilist protsessi ja elektrolüütide uuringut. T15: ammoniaak on vesinikupõhine kemikaal ja tekst rõhutab maagaasist vesiniku tootmise asendamist taastuvelektril põhineva elektrokeemilise sünteesiga. Energiatehnoloogiad: protsess on mõeldud toimima taastuvelektril (tuul, päike) ja vähendama energiamahukat Haber-Boschi protsessi. TRL 3: laboris tõestatud kontseptsioon, tööstuslik skaleerimine veel ees. Mõju 4, kuna ammoniaak moodustab umbes 2% globaalsest heitest; uudsus 3, kuna LiNRR on teada ja uuring laiendab elektrolüütide valikut. Radari signaalidega otsest seost pole.",
    "uudsus": 3,
-   "moju": 4
+   "moju": 4,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "62626f8cbcfd",
@@ -1146,7 +1169,7 @@
    "voog": "MIT News – teadus",
    "kuupaev": "2026-11-18",
    "leitud": "2026-12-21",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 38,
    "hinne": 7,
    "liik": "tehnoloogia",
@@ -1174,7 +1197,8 @@
    "trl": "4",
    "kategooriate_pohjendus": "T03 ja „Robootika ja autonoomsed süsteemid“: tegu on lennuva mikrorobotiga, mis on tekstis kirjeldatud kui „sensory and compute autonomous“ ning järgib trajektoore pardaarvutusega. T02: robot tegutseb füüsilises keskkonnas, tehislihased liigutavad selle tiibu ja see maandub täpselt päevalillele. „Täiustatud sensortehnoloogiad“: uudsuse keskne osa on andurikomplekt (IMU, optiline voog, lennuajaandur) ja kiire asukohahindamise algoritm. TRL 4: tehnoloogiat on demonstreeritud laboris väljaspool liikumisjälgimissüsteemi, kuid toide tuleb endiselt kaabli kaudu. Olemasolevaid radarisignaale tekst otseselt ei puuduta.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "41b5248342af",
@@ -1219,7 +1243,7 @@
    "voog": "IEEE Spectrum",
    "kuupaev": "2022-02-07",
    "leitud": "2026-12-20",
-   "staatus": "ootel",
+   "staatus": "kinnitatud",
    "issue": 29,
    "hinne": 8,
    "liik": "tehnoloogia",
@@ -1247,7 +1271,8 @@
    "trl": "3",
    "kategooriate_pohjendus": "T04 ja Kvanttehnoloogiad: tekst käsitleb ülijuhtivate kubittide miniaturiseerimist ja kvaliteeti kvantarvutuses. T18 ja Täiustatud materjalid: lahenduse tuum on 2D-materjalid hBN ja nioobiumdiseleniid ning nende virnastamine. T06 jäeti välja, sest kiibikesi mainitakse vaid alternatiivina. Signaali t4 ei seotud, sest krüptograafiat ei käsitleta. TRL 3: laboris demonstreeritud kondensaatori ja kubiti kontseptsioon, vahvli mõõtkavas tootmine on lahendamata.",
    "uudsus": 4,
-   "moju": 3
+   "moju": 3,
+   "otsustatud": "2026-12-29"
   },
   {
    "id": "f20750b61642",
