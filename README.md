@@ -1,6 +1,6 @@
 # MKM trendiradar
 
-Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniministeeriumi tarbeks. Signaalid paiknevad kuues STEEPV-sektoris ja neljal ajahorisondi ringil. Iga signaali **hoog** arvutatakse päris andmeallikatest ja uueneb iga nädal GitHub Actionsiga.
+Tulevikuseire (horizon scanning) trendiradar Majandus- ja Kommunikatsiooniministeeriumi tarbeks. Signaalid paiknevad kuues STEEPV-sektoris ja neljal ajahorisondi ringil. Iga signaali **hoog** arvutatakse päris andmeallikatest ja uueneb kord kuus GitHub Actionsiga.
 
 **Vaade:** https://karel150.github.io/trendiradar/
 **Manustatav vaade:** https://karel150.github.io/trendiradar/?embed=1
@@ -40,9 +40,9 @@ Uue radari lisamiseks loo `config/<nimi>.yaml` (vt `tehnoloogiad.yaml` struktuur
 
 **Analüütiku hinnang**: sektor, tüüp, horisont, mõju ja ebakindlus on käsitsi määratud failis `config/signaalid.yaml`. Andmed ei määra horisonti, need näitavad, kas tähelepanu kasvab.
 
-**Muutus**: igast nädala uuendusest salvestatakse hetkeseis kausta `docs/data/ajalugu/`. Kui hoog kasvab eelmise ülevaatega võrreldes vähemalt 8 punkti, märgitakse signaal kiirenevaks.
+**Muutus**: igast täisuuendusest salvestatakse hetkeseis kausta `docs/data/ajalugu/`. Kui hoog kasvab eelmise ülevaatega võrreldes vähemalt 8 punkti, märgitakse signaal kiirenevaks.
 
-**Vead ja vananenud andmed**: kui allikas ei vasta, kasutatakse eelmise uuenduse väärtust ning vaade näitab märget „vananenud“. Allikate seis on lehe jaluses.
+**Vead ja vananenud andmed**: kui allikas ei vasta, proovitakse käivituse lõpus uuesti. Kui ka see ei õnnestu, kasutatakse eelmise uuenduse väärtust ning vaade näitab märget „vananenud“. Allikate seis on lehe jaluses.
 
 ## Signaalide muutmine
 
@@ -53,16 +53,16 @@ Uue radari lisamiseks loo `config/<nimi>.yaml` (vt `tehnoloogiad.yaml` struktuur
 
 ## Käsitsi uuendamine
 
-Actions → **Uuenda trendiradarit** → Run workflow. Ajastatud täiskäivitus on esmaspäeviti hommikul ja kestab umbes 25 minutit.
+Actions → **Uuenda trendiradarit** → Run workflow. Tavaline käivitus kestab umbes 30–45 minutit ega uuenda patente. Märgi `taielik`, et käivitada sama täisuuendus, mis toimub automaatselt iga kuu 1. kuupäeval (patendid, kõik allikad ja pikk meediakiht, kuni ~5 tundi).
 
-**Meediakiht (GDELT)** uueneb eraldi töövoos **Uuenda meediaandmeid (GDELT)** iga öö väikeste osadena. GDELT piirab GitHubi jagatud IP-aadresside päringuid (HTTP 429), seega võtab iga käivitus ette kõige vanemate andmetega signaalid, kuni 15-minutiline ajaeelarve täis saab. Nädala jooksul jõuavad kõik signaalid ringiga läbi. Seni näitab vaade iga signaali juures viimast olemasolevat seisu.
+**Meediakiht (GDELT)** uueneb igakuise täisuuenduse sees. GDELT piirab GitHubi jagatud IP-aadresside päringuid (HTTP 429), seega proovitakse ebaõnnestunud signaale uuesti, kuni ajaeelarve (100 minutit radari kohta) täis saab. Vahepeal saab meediakihti uuendada käsitsi töövooga **Uuenda meediaandmeid (GDELT)**.
 
 Valikulised saladused (Settings → Secrets and variables → Actions):
 - `KONTAKT_EPOST`: e-post OpenAlexi „polite pool“ ja SEC EDGARi jaoks (SEC nõuab päringutes kontaktandmeid).
 - `OPENALEX_API_KEY`: tasuta OpenAlexi API võti suurema päevamahu jaoks.
 - `EPO_KEY` ja `EPO_SECRET`: EPO OPS rakenduse Consumer Key ja Consumer Secret (patendikiht). Ilma nendeta jäetakse patendid vahele.
 
-**Patendikiht (EPO)** uueneb eraldi töövoos **Uuenda patendiandmeid (EPO)** pühapäeva öösel, sest EPO lubab vaid umbes 5 otsingut minutis ja kogu kiht võtab ~25 minutit.
+**Patendikiht (EPO)** uueneb samuti igakuise täisuuenduse sees. EPO lubab vaid umbes 5 otsingut minutis ja kogu kiht võtab ~25 minutit. Eraldi saab selle käivitada töövooga **Uuenda patendiandmeid (EPO)**.
 
 Ühe allika eraldi uuendamiseks sisesta Run workflow aknas väljale `allikad` näiteks `epo`.
 
