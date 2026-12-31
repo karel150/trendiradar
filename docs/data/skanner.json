@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-30T12:56:14+00:00",
+ "uuendatud": "2026-12-31T13:08:26+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,24 +248,24 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 50,
-  "signaale": 10,
+  "hinnatud": 38,
+  "signaale": 1,
   "vigu": 0,
   "kasutus": {
-   "sisend": 23986,
-   "valjund": 26582,
-   "vahemalust": 88416,
-   "paringuid": 60
+   "sisend": 8824,
+   "valjund": 8088,
+   "vahemalust": 37962,
+   "paringuid": 39
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 4
+   "uusi": 2
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 8
+   "uusi": 7
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
@@ -285,15 +285,15 @@
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 5
+   "uusi": 1
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 2
+   "uusi": 3
   },
   "Innovation News Network": {
    "ok": true,
-   "uusi": 4
+   "uusi": 2
   },
   "Sifted (Euroopa idufirmad)": {
    "ok": true,
@@ -301,7 +301,7 @@
   },
   "ERR Novaator": {
    "ok": true,
-   "uusi": 8
+   "uusi": 4
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
@@ -309,6 +309,41 @@
   }
  },
  "signaalid": [
+  {
+   "id": "335b29a01fbf",
+   "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html",
+   "allika_pealkiri": "New software schedules quantum and classical computing tasks in a single workflow",
+   "voog": "Phys.org – tehnoloogia",
+   "kuupaev": "2026-12-24",
+   "leitud": "2026-12-31",
+   "staatus": "ootel",
+   "issue": 75,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "ORNL-i uudne tarkvaralahendus kvant- ja klassikalise arvutuse ülesannete ühtseks ajastamiseks HPC-süsteemides on selge signaal hübriidse kvantarvutuse taristu arengust. Tekst on lühike ja tulemuste ulatus pole selge, seega hinnang jääb mõõdukaks.",
+   "pealkiri": "Q-IRIS: ühine käitussüsteem kvant- ja klassikaliste arvutusülesannete ajastamiseks",
+   "alapealkiri": "Oak Ridge'i riiklik labor (ORNL) demonstreeris kontseptsioonitõendina tarkvara, mis haldab kvantprotsessoreid superarvutis samamoodi nagu muid kiirendeid",
+   "kokkuvote": "ORNL-i teadlased laiendasid oma IRIS-käitussüsteemi kvantülesannetele. Loodud Q-IRIS ajastab kvant- ja klassikalisi ülesandeid ühes töövoos. Katses jaotati neljakubitine GHZ-ahel kvantahela lõikamisega väiksemateks osadeks, mida töödeldi asünkroonselt 64 tuumal. Tulemus vastas teoreetilisele ootusele, kuid jõudlust ei mõõdetud. Tegemist on varajase kontseptsioonitõendiga.",
+   "kirjeldus": {
+    "ylevaade": "USA energeetikaministeeriumi (DOE) Oak Ridge'i riikliku labori (ORNL) teadlased töötasid välja kontseptsioonitõendi (proof of concept) Q-IRIS. See laiendab labori käitussüsteemi (runtime system) IRIS, mis jaotab ülesandeid eri tüüpi klassikaliste protsessorite vahel, nii, et ka kvantülesandeid saab ajastada koos klassikalistega. Q-IRIS ühendab IRIS-e ORNL-i tarkvaraga QIR-EE (Quantum Intermediate Representation Execution Engine), mis käitab kvantprogramme eri kvantprotsessoritel ja simulaatoritel. Tulemused avaldati SCA/HPCAsia 2026 töötubade ja IEEE DCAS 2026 konverentsi kogumikes.",
+    "uudsus": "Uudne on käsitlus, kus kvantprotsessorit (QPU) koheldakse kõrgjõudlusega andmetöötluse (HPC) süsteemis järjekordse spetsialiseeritud ressursina, sarnaselt graafikaprotsessoritele (GPU). Demonstratsioonis valmistati neljakubitine Greenberger-Horne-Zeilingeri (GHZ) olek, mis jaotati kvantahela lõikamise (quantum circuit cutting) abil väiksemateks ahelateks ja käitati asünkroonselt 64 tuumal. Tulemus oli teoreetilise ootusväärtusega statistiliselt kooskõlas ning iga ülesande simulatsioonikoormus vähenes.",
+    "rakendused": "Teadlaste sõnul võivad kvantprotsessorid tulevikus aidata keemia, materjaliteaduse ja optimeerimise valitud keerukate ülesannete lahendamisel. Q-IRIS võiks edaspidi toetada kvantmasinõpet, variatsioonilisi kvantalgoritme ja mitut kvantprotsessorit kasutavaid töövooge, kus protsessorid (CPU), GPU-d, programmeeritavad loogikamaatriksid (FPGA) ja QPU-d jagavad tööd.",
+    "voimalused": "Lähenemine annab aluse kvantarvutite lõimimiseks olemasolevasse superarvutustaristusse. Eesti jaoks on see oluline, kui riik ja ülikoolid osalevad Euroopa kõrgjõudlusega andmetöötluse ja kvantarvutuse taristu arendamisel ja kasutamisel: hübriidtöövoogude tarkvara ja -oskused võimaldavad kvantressursse kasutada ilma, et kogu töövoog peaks olema kvantpõhine. Allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Uuring ei mõõtnud jõudlust ja katse oli väga väikesemahuline (neli kubitit). Lahendamata on klassikaliste ja kvantressursside vahelise suhtlusviivituse vähendamine, ajastamise parandamine heterogeensetes süsteemides ja kvantarvutuste vigade haldamine. ORNL seob arenduse pikaajalise eksaskaala ökosüsteemi visiooniga, kus HPC, tehisintellekt ja kvanttehnoloogiad töötavad koos."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "3",
+   "kategooriate_pohjendus": "T04 ja 'Kvanttehnoloogiad': tekst kirjeldab kvantülesannete ajastamist koos klassikalistega, QPU-de lõimimist HPC-süsteemi ja GHZ-ahela käitamist kvantahela lõikamisega. Signaal t4 käsitleb kvantarvutust koos krüptograafiaga, kuid tekstis krüptograafiat ei mainita, seega jäetakse sidumata. TRL 3: tekst nimetab tööd kontseptsioonitõendiks, mida on tehtud simulaatoril ja väikesemahuliselt ilma jõudlusmõõtmiseta. Mõju on mõõdukast madalam, kuna tegemist on varajase taristutarkvaraga.",
+   "uudsus": 3,
+   "moju": 2
+  },
   {
    "id": "46487da0d21b",
    "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
@@ -3624,6 +3659,44 @@
   "61c18b65b9b7": "2026-12-30",
   "09e8b07fac52": "2026-12-30",
   "1baacc98db68": "2026-12-30",
-  "4e9b6e1bc642": "2026-12-30"
+  "4e9b6e1bc642": "2026-12-30",
+  "ca3ad27f1995": "2026-12-31",
+  "8cbeb30fe2b4": "2026-12-31",
+  "a43d9ad39ffc": "2026-12-31",
+  "a82d9704fae2": "2026-12-31",
+  "cc8142a386f6": "2026-12-31",
+  "6123bb61a7f0": "2026-12-31",
+  "552ab63d30cc": "2026-12-31",
+  "ff33cbc4fff1": "2026-12-31",
+  "df7d8c7e8f58": "2026-12-31",
+  "4f8000abe131": "2026-12-31",
+  "fb65dd01d04a": "2026-12-31",
+  "363d658755f9": "2026-12-31",
+  "04ab3ee80a21": "2026-12-31",
+  "475e76636d23": "2026-12-31",
+  "335b29a01fbf": "2026-12-31",
+  "4ca636e906aa": "2026-12-31",
+  "108bbf821a77": "2026-12-31",
+  "d73d7954b99e": "2026-12-31",
+  "efc6dd339bb8": "2026-12-31",
+  "de09486a6f89": "2026-12-31",
+  "6259e9b71b52": "2026-12-31",
+  "354b6e584dc8": "2026-12-31",
+  "f57f31f9fe20": "2026-12-31",
+  "ebeb85cf9fad": "2026-12-31",
+  "a3c593e6a14b": "2026-12-31",
+  "b02d82cef1a0": "2026-12-31",
+  "ab9d27f1a042": "2026-12-31",
+  "1d9594aaa21e": "2026-12-31",
+  "0b12f0f16bec": "2026-12-31",
+  "9970e3dd8422": "2026-12-31",
+  "aa65e4af0f06": "2026-12-31",
+  "9a5f7be3a355": "2026-12-31",
+  "cbc41444d9a5": "2026-12-31",
+  "63672cde3369": "2026-12-31",
+  "af7e27ab6a0f": "2026-12-31",
+  "ae2e9e4e75c0": "2026-12-31",
+  "60396d64638d": "2026-12-31",
+  "8caf1651ca60": "2026-12-31"
  }
 }
