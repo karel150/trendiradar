@@ -1,5 +1,5 @@
 {
- "uuendatud": "2026-12-31T13:08:26+00:00",
+ "uuendatud": "2027-01-01T13:41:16+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,14 +248,14 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 38,
-  "signaale": 1,
+  "hinnatud": 21,
+  "signaale": 2,
   "vigu": 0,
   "kasutus": {
-   "sisend": 8824,
-   "valjund": 8088,
-   "vahemalust": 37962,
-   "paringuid": 39
+   "sisend": 6561,
+   "valjund": 7105,
+   "vahemalust": 24758,
+   "paringuid": 23
   }
  },
  "vood_staatus": {
@@ -265,15 +265,15 @@
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 7
+   "uusi": 6
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
-   "uusi": 10
+   "uusi": 2
   },
   "TechXplore": {
    "ok": true,
-   "uusi": 10
+   "uusi": 2
   },
   "Nature": {
    "ok": true,
@@ -281,7 +281,7 @@
   },
   "MIT News – teadus": {
    "ok": true,
-   "uusi": 0
+   "uusi": 1
   },
   "MIT Technology Review": {
    "ok": true,
@@ -289,19 +289,19 @@
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 3
+   "uusi": 2
   },
   "Innovation News Network": {
    "ok": true,
-   "uusi": 2
+   "uusi": 0
   },
   "Sifted (Euroopa idufirmad)": {
    "ok": true,
-   "uusi": 2
+   "uusi": 0
   },
   "ERR Novaator": {
    "ok": true,
-   "uusi": 4
+   "uusi": 1
   },
   "Riigikogu Arenguseire Keskus": {
    "ok": true,
@@ -309,6 +309,82 @@
   }
  },
  "signaalid": [
+  {
+   "id": "a4a452ada003",
+   "url": "https://www.nature.com/articles/s41586-026-11487-3",
+   "allika_pealkiri": "Versatile photonic integration of modulation-free stabilized lasers",
+   "voog": "Nature",
+   "kuupaev": "2026-12-23",
+   "leitud": "2027-01-01",
+   "staatus": "ootel",
+   "issue": 76,
+   "hinne": 8,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature'is avaldatud tulemus näitab, et häälestatav ülistabiilne laser, selle referentsõõnsus ja modulatsioonivaba stabiliseerimine on integreeritud ühele kiibile. See on selge fotoonikasignaal, sest võimaldab kompaktseid ja kaasaskantavaid täppislasereid näiteks metroloogia, andurite ja kvanttehnoloogia jaoks.",
+   "pealkiri": "Kiibile integreeritud modulatsioonivaba stabiliseerimisega ülistabiilne laser",
+   "alapealkiri": "Häälestatav laser ja selle referentsresonaator ühel fotoonikakiibil võimaldavad kompaktseid ja kaasaskantavaid täppislasereid",
+   "kokkuvote": "Nature’is avaldatud töö kirjeldab häälestatavat ülistabiilset laserit, mis on koos oma referentsresonaatori (reference cavity) ja modulatsioonivaba stabiliseerimisarhitektuuriga integreeritud ühele kiibile. Autorite sõnul teeb see võimalikuks kompaktsete ja kaasaskantavate täppislaserite praktilise kasutuse. Lahendus kuulub integreeritud fotoonika valdkonda, kuid rakenduste ja valmiduse üksikasjad lühikokkuvõttes puuduvad.",
+   "kirjeldus": {
+    "ylevaade": "Ajakirjas Nature 23. detsembril 2026 avaldatud artikkel tutvustab fotoonilist integratsioonilahendust, kus häälestatav ülistabiilne laser (ultra-stable laser) ja selle referentsresonaator on paigutatud ühele kiibile. Laseri sagedust hoitakse stabiilsena modulatsioonivaba stabiliseerimisarhitektuuri (modulation-free stabilization architecture) abil. Allika lühikokkuvõte ei esita tehnilisi jõudlusnäitajaid.",
+    "uudsus": "Uudsus seisneb kolme komponendi – häälestatava laseri, referentsresonaatori ja stabiliseerimisskeemi – ühendamises ühele kiibile. Modulatsioonivaba lähenemine viitab sellele, et stabiliseerimiseks ei kasutata eraldi modulatsiooni, mis tavapäraselt lisab süsteemi keerukust. Pealkirja järgi on integratsioon mitmekülgne (versatile), kuid selle täpsem tähendus lühikokkuvõttest ei selgu.",
+    "rakendused": "Allikas nimetab otsese eesmärgina kompaktsete ja kaasaskantavate täppislaserite praktilist kasutust. Konkreetseid rakendusvaldkondi lühikokkuvõte ei loetle, mistõttu tuleb neid täpsustada täisteksti põhjal.",
+    "voimalused": "Täppislaserite viimine laboriseadmetest kiibitasandile võib avada uusi turge integreeritud fotoonika komponentidele. Eesti jaoks võib see olla huvipakkuv fotoonika- ja mõõtetehnoloogia uurimisrühmadele ning ettevõtetele, kes arendavad kompaktseid optilisi seadmeid; allikas Eestit otseselt ei käsitle.",
+    "valjakutsed": "Lühikokkuvõte ei anna teavet tootmise skaleeritavuse, hinna, jõudluse ega pikaajalise töökindluse kohta. Edasine areng sõltub sellest, kas kiibilahendus saavutab välitingimustes laborisüsteemidega võrreldava stabiilsuse ning kas seda saab toota olemasolevates fotoonikatehastes."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "STEEPV on tehnoloogiline, kuna tegemist on teadustulemusega laseritehnoloogias. T06 (pooljuhid, fotoonika) valiti, sest tekst kirjeldab 'photonic integration' ja laseri ning referentsresonaatori integreerimist 'onto a single chip'. ELi kriitiline valdkond 'Täiustatud pooljuhid' hõlmab integreeritud fotoonikat ja kiibilahendusi. Sensortehnoloogiaid ega signaale ei valitud, sest rakendusi tekstis otseselt ei nimetata. TRL 4 on hinnanguline: kiibile integreeritud prototüüp on laboris demonstreeritud, praktiline kasutus on alles võimalus.",
+   "uudsus": 4,
+   "moju": 3
+  },
+  {
+   "id": "906af0ccad1a",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "allika_pealkiri": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "voog": "MIT News – teadus",
+   "kuupaev": "2026-12-31",
+   "leitud": "2027-01-01",
+   "staatus": "ootel",
+   "issue": 77,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "MIT-i teadlased on töötanud välja tehisintellektil põhineva meetodi, millega simuleerida mikrostruktuursete defektide mõju ülijuhtivatele magnetitele. See ühendab TI ja materjaliteaduse uudselt ning võib kiirendada kompaktsete termotuumareaktorite arendust.",
+   "pealkiri": "Stiimulõppel põhinev defektide disain võib suurendada ülijuhtivate magnetite voolutihedust",
+   "alapealkiri": "MIT teadlased ühendasid tehisintellekti ja ülijuhtivuse simulatsioonid, et leida mikrostruktuursete defektide paigutusi, mis tõstavad ülijuhtivate õhukeste kilede kriitilist voolutihedust.",
+   "kokkuvote": "MIT teadlased töötasid välja stiimulõppel (reinforcement learning) põhineva meetodi, mis simuleerib tuhandeid katseid ja optimeerib defektide paigutust ülijuhtivates õhukestes kiledes. Simulatsioonides kasvas maksimaalne voolutihedus juhuslike defektipaigutustega võrreldes 15-kordseks. Meetod võib kiirendada tuumasünteesi, meditsiinilise kuvamise ja kvantseadmete materjalide disaini, kuid eksperimentaalne kinnitus puudub.",
+   "kirjeldus": {
+    "ylevaade": "Ülijuhtivad magnetid hoiavad tuumasünteesireaktoris plasmakütust ning paremad magnetid vähendavad reaktorite suurust ja kulu. MIT teadlased ühendasid ajast sõltuvad Ginzburgi-Landau simulatsioonid (time-dependent Ginzburg-Landau) stiimulõppe agendiga, mis paigutab, lisab ja eemaldab ülijuhtival õhukesel kilel defekte, et maksimeerida kriitilist voolutihedust. Täiendav masinõppemudel ennustab simulatsioonide tulemusi ja kiirendab treenimist. Töö ilmus ajakirjas Newton.",
+    "uudsus": "Traditsiooniliselt on defektide mõju uuritud aastakümneid kallite ja aeganõudvate katsetega, mis ei näita optimaalset disaini. Uus lähenemine on pöördprojekteerimine (inverse design): mõne saja vooru jooksul leidis mudel defektide tiheduse ja ruumilise korrelatsiooni, mis parandas voolutihedust defektivaba materjaliga võrreldes ligi 50% ja juhuslike paigutustega võrreldes 15-kordselt. Mudel saavutas ülijuhtivuse säilimise ligikaudu 60% teoreetilisest maksimumist (depairing limit), samas kui praktikas piirab keeriste liikumine seda tavaliselt umbes 10%-ni.",
+    "rakendused": "Tuumasünteesireaktorite ülijuhtivad magnetid, osakeste kiirendid, täiustatud meditsiinilise kuvamise seadmed ja kvantseadmed. Tulevikus võiks defekte lisada magnetitele juba tootmise käigus.",
+    "voimalused": "Meetod on rakendatav igale materjalile, millel on selgelt määratletud sihtnäitaja, ning täiendab suure läbilaskevõimega materjalisünteesi platvorme. Eestile pakub see võimalust rakendada materjaliteaduse ja tehisintellekti oskusi arvutuslikus materjalidisainis ning osaleda rahvusvahelistes tuumasünteesi ja ülijuhtivuse uuringutes ilma suure katsetaristuta.",
+    "valjakutsed": "Tulemused põhinevad üksnes simulatsioonidel; uute materjalide katsetused on alles plaanis. Li sõnul ei asenda arvutused kunagi katseid. Sünteesireaktori materjalid on umbes kümme korda suurema kiirguse käes kui lõhustumisreaktorites ning kiiritamise mõju ülijuhtivusele on ebaselge. Samuti pole veel ühtegi täielikku sünteesielektrijaama ehitatud."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T01",
+    "T18",
+    "T16"
+   ],
+   "kriitilised_valdkonnad": [
+    "Tehisintellekt",
+    "Täiustatud materjalid, tootmine ja ringlussevõtt",
+    "Energiatehnoloogiad"
+   ],
+   "seotud_signaalid": [
+    "w2"
+   ],
+   "trl": "3",
+   "kategooriate_pohjendus": "T01 ja „Tehisintellekt“: meetodi tuum on stiimulõppe agent ja masinõppemudel, mis simuleerib katseid. T18 ja „Täiustatud materjalid“: töö keskendub ülijuhtivate õhukeste kilede mikrostruktuursete defektide disainile. T16 ja „Energiatehnoloogiad“: eesmärk on parandada tuumasünteesireaktorite magneteid; tekstis mainitakse Commonwealth Fusion Systemsit ja sünteesireaktorite materjale. Signaal w2: töö on otseselt suunatud sünteesielektrijaamade tehnilise riski vähendamisele. TRL 3: tegemist on arvutusliku kontseptsioonitõendusega, eksperimentaalne valideerimine puudub. STEEPV-kategooria on „Tehnoloogiline“, sest tegu on uue tehnilise meetodiga.",
+   "uudsus": 4,
+   "moju": 3
+  },
   {
    "id": "335b29a01fbf",
    "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html",
@@ -3697,6 +3773,27 @@
   "af7e27ab6a0f": "2026-12-31",
   "ae2e9e4e75c0": "2026-12-31",
   "60396d64638d": "2026-12-31",
-  "8caf1651ca60": "2026-12-31"
+  "8caf1651ca60": "2026-12-31",
+  "a3c4d5794f86": "2027-01-01",
+  "5560c6d9f943": "2027-01-01",
+  "695000c0a345": "2027-01-01",
+  "17b1e1f185cd": "2027-01-01",
+  "96b73c2568f6": "2027-01-01",
+  "425227da0315": "2027-01-01",
+  "e8c6e0bd4329": "2027-01-01",
+  "055bec553cd8": "2027-01-01",
+  "73a7702ff565": "2027-01-01",
+  "a4a452ada003": "2027-01-01",
+  "8b0ca15edb3f": "2027-01-01",
+  "558b2bc8afc6": "2027-01-01",
+  "112b938b056d": "2027-01-01",
+  "87d948bb7919": "2027-01-01",
+  "b3c16ede6ccd": "2027-01-01",
+  "dd0bdbd3b012": "2027-01-01",
+  "906af0ccad1a": "2027-01-01",
+  "e4da0e864a27": "2027-01-01",
+  "5835376434a0": "2027-01-01",
+  "dbfc016a9cf5": "2027-01-01",
+  "8d57ed3dd625": "2027-01-01"
  }
 }
