@@ -1,5 +1,5 @@
 {
- "uuendatud": "2027-01-01T13:41:16+00:00",
+ "uuendatud": "2027-01-02T12:14:18+00:00",
  "lavi": 7,
  "taksonoomiad": {
   "steepv": [
@@ -248,48 +248,48 @@
   ]
  },
  "viimane_kaivitus": {
-  "hinnatud": 21,
+  "hinnatud": 10,
   "signaale": 2,
   "vigu": 0,
   "kasutus": {
-   "sisend": 6561,
-   "valjund": 7105,
-   "vahemalust": 24758,
-   "paringuid": 23
+   "sisend": 2313,
+   "valjund": 4721,
+   "vahemalust": 13472,
+   "paringuid": 12
   }
  },
  "vood_staatus": {
   "ScienceDaily – tehnoloogia": {
    "ok": true,
-   "uusi": 2
+   "uusi": 1
   },
   "ScienceDaily – teadus": {
    "ok": true,
-   "uusi": 6
+   "uusi": 3
   },
   "Phys.org – tehnoloogia": {
    "ok": true,
-   "uusi": 2
+   "uusi": 1
   },
   "TechXplore": {
    "ok": true,
-   "uusi": 2
+   "uusi": 1
   },
   "Nature": {
    "ok": true,
-   "uusi": 8
+   "uusi": 4
   },
   "MIT News – teadus": {
    "ok": true,
-   "uusi": 1
+   "uusi": 0
   },
   "MIT Technology Review": {
    "ok": true,
-   "uusi": 1
+   "uusi": 0
   },
   "IEEE Spectrum": {
    "ok": true,
-   "uusi": 2
+   "uusi": 1
   },
   "Innovation News Network": {
    "ok": true,
@@ -309,6 +309,79 @@
   }
  },
  "signaalid": [
+  {
+   "id": "f179f9765184",
+   "url": "https://www.nature.com/articles/s41586-026-11481-9",
+   "allika_pealkiri": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+   "voog": "Nature",
+   "kuupaev": "2026-12-23",
+   "leitud": "2027-01-02",
+   "staatus": "ootel",
+   "issue": 78,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature'is avaldatud tulemus näitab esmakordselt spin-squeezed olekute loomist optilistes pintsettides hoitud polaarsetes CaF-molekulides, mis on teaduslik edasiminek kvantmetroloogias ja molekulide koherentses juhtimises. Tegemist on varajase valmidustasemega alusuuringuga, millel on potentsiaal kvantsensorite ja kvantarvutuse arengus.",
+   "pealkiri": "Spinni kokkusurutud olekud optilistes pintsettides hoitud molekulides",
+   "alapealkiri": "Polaarsete CaF-molekulide massiivis saavutatud spinni kokkusurumine näitab head koherentset juhtimist ja avab võimalusi kvantmetroloogias",
+   "kokkuvote": "Nature’is avaldatud töös loodi spinni kokkusurutud olekud (spin-squeezed states) polaarsetes kaltsiummonofluoriidi (CaF) molekulides, mis on lõksustatud optiliste pintsettide massiivi (optical tweezer array). Tulemus näitab, et üksikuid molekule saab koherentselt juhtida. Sellised olekud on kasulikud metroloogias ehk ülitäpsetes mõõtmistes. Tegu on alusuuringu tasemel tulemusega.",
+   "kirjeldus": {
+    "ylevaade": "Uurimus näitab, et polaarseid CaF-molekule saab hoida optiliste pintsettide massiivis, kus laserkiired lõksustavad üksikuid osakesi, ja viia need spinni kokkusurutud olekusse. Spinni kokkusurumine on kvantkorrelatsiooni vorm, mis vähendab teatud mõõtesuuruse määramatust.",
+    "uudsus": "Allika järgi realiseeriti spinni kokkusurutud olekud pintsettidesse lõksustatud polaarsetes molekulides. Tulemus demonstreerib nende molekulide head koherentset juhtimist (coherent control). Senised sarnased katsed on tehtud valdavalt aatomitega; allikatekst ise seda võrdlust ei esita, mistõttu uudsuse ulatust saab hinnata vaid tekstis toodu põhjal.",
+    "rakendused": "Allikas nimetab otsese rakendusena metroloogilisi ülesandeid ehk täppismõõtmisi. Koherentne juhtimine on eelduseks ka laiemale molekulipõhisele kvanttehnoloogiale, kuid tekst konkreetseid tooteid ega rakendusvaldkondi ei too.",
+    "voimalused": "Tulemus tugevdab molekulide kasutamist kvantsensorite ja täppismõõtmise platvormina. Eestile on see eelkõige teadusliku jälgimise ja koostöö teema: kvantoptika, laserfüüsika ja metroloogia uurimisrühmad saavad tugineda rahvusvahelisele koostööle ning Euroopa kvanttehnoloogia programmidele, et arendada kompetentsi kvantsensorite valdkonnas.",
+    "valjakutsed": "Tegemist on laboritasemel demonstratsiooniga. Molekulide jahutamine, lõksustamine ja juhtimine nõuab keerukat laseri- ja vaakumtehnikat. Allikas ei esita andmeid mõõtetäpsuse kasvu ulatuse, süsteemi skaleeritavuse ega praktilise seadme kohta, seega jääb rakendusteni jõudmise ajakava ebaselgeks."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T04"
+   ],
+   "kriitilised_valdkonnad": [
+    "Kvanttehnoloogiad",
+    "Täiustatud sensortehnoloogiad"
+   ],
+   "seotud_signaalid": [],
+   "trl": "2",
+   "kategooriate_pohjendus": "T04 ja „Kvanttehnoloogiad”: tekst kirjeldab spinni kokkusurutud kvantolekute loomist ja lõksustatud molekulide koherentset juhtimist. „Täiustatud sensortehnoloogiad”: allikas rõhutab olekute kasulikkust metroloogilistes ülesannetes (täppismõõtmine, kvantsensorid). STEEPV on tehnoloogiline, kuna tegu on alusuuringu tulemusega. TRL 2: laboris demonstreeritud füüsikaline põhimõte, rakendus on alles sõnastatud. Radari signaale (nt t4 kvantarvutus ja krüptograafia) otseselt ei puudutata, mistõttu jäeti need sidumata.",
+   "uudsus": 4,
+   "moju": 2
+  },
+  {
+   "id": "ef65ed2016cd",
+   "url": "https://www.nature.com/articles/s41586-026-11456-w",
+   "allika_pealkiri": "On-chip training and planning with cognitive maps on a memristive chip",
+   "voog": "Nature",
+   "kuupaev": "2026-12-23",
+   "leitud": "2027-01-02",
+   "staatus": "ootel",
+   "issue": 79,
+   "hinne": 7,
+   "liik": "tehnoloogia",
+   "hinde_pohjendus": "Nature'is avaldatud töö näitab kognitiivsete kaartide täielikku kiibisisest treenimist ja planeerimist memristiivsel kiibil. See on uudne neuromorfse riistvara areng, millel on selged rakendused servaseadmetes, näiteks droonides ja robotites.",
+   "pealkiri": "Memristorkiip, mis õpib ja planeerib kognitiivsete kaartide abil täielikult kiibil",
+   "alapealkiri": "Nature'is avaldatud töö näitab riistvaratõhusat lahendust servaseadmete (edge devices) jaoks, näiteks kantavatele seadmetele, droonidele ja robotitele",
+   "kokkuvote": "Nature'is 23. detsembril 2026 avaldatud uuringus kirjeldatakse memristoritel (memristive) põhinevat kiipi, millel töötab kognitiivse kaardi (cognitive map) õppesüsteem. Nii treenimine kui ka planeerimine toimuvad täielikult kiibil. Autorite sõnul annab see riistvaratõhusa raamistiku servaseadmetele, näiteks kantavatele seadmetele, droonidele ja robotitele.",
+   "kirjeldus": {
+    "ylevaade": "Uuringus näidati kognitiivse kaardi õppesüsteemi memristorkiibil. Memristor on mälutakistiga elektroonikakomponent. Kognitiivne kaart on keskkonna sisemine esitus, mille abil süsteem saab tegevusi planeerida. Töö keskne tulemus on see, et nii mudeli treenimine (training) kui ka planeerimine (planning) toimuvad täielikult kiibil (on-chip), mitte välises arvutuskeskkonnas.",
+    "uudsus": "Uudne on täieliku kiibisisese õppe ja planeerimise ühendamine kognitiivse kaardi lähenemisega memristortehnoloogial. Autorid rõhutavad riistvaralist tõhusust. Lähteteksti lühikokkuvõte ei esita mõõdetud näitajaid, näiteks energiatarvet, kiirust ega võrdlust tavapärase riistvaraga.",
+    "rakendused": "Autorite nimetatud sihtrakendused on servaseadmed ehk seadmed, mis töötlevad andmeid kohapeal, mitte pilves. Näidetena tuuakse kantavad seadmed (wearables), droonid ja robotid.",
+    "voimalused": "Kiibisisene õpe võib võimaldada seadmetel kohaneda ja planeerida ilma pideva pilveühenduseta. Eesti jaoks võib suund olla asjakohane elektroonika-, robootika- ja droonivaldkonna arendajatele ning ülikoolide riistvara- ja tehisintellektiuuringutele. Lähtetekst Eesti seoseid eraldi ei käsitle.",
+    "valjakutsed": "Tegemist on teadusliku demonstratsiooniga ja lähtetekstist ei selgu, kui kaugel on tootmisvalmidus. Kokkuvõte ei anna andmeid ülesannete keerukuse, skaleeritavuse, töökindluse ega tootmiskulude kohta. Edasised sammud vajaksid katsetamist päris servaseadmetes ja võrdlust olemasolevate kiipidega."
+   },
+   "steepv": "Tehnoloogiline",
+   "tehnoloogiad": [
+    "T06",
+    "T01"
+   ],
+   "kriitilised_valdkonnad": [
+    "Täiustatud pooljuhid",
+    "Tehisintellekt"
+   ],
+   "seotud_signaalid": [],
+   "trl": "4",
+   "kategooriate_pohjendus": "T06 ja „Täiustatud pooljuhid”: töö keskmes on memristorkiip (memristive chip), mis on uut tüüpi elektroonikakomponent. T01 ja „Tehisintellekt”: kiibil toimub õppesüsteemi treenimine ja planeerimine (on-chip training and planning with cognitive maps). Droone ja roboteid mainitakse vaid võimalike rakendustena, mitte arenduse objektina, seetõttu T02, T03 ega robootika valdkonda ei valitud. Olemasolevatest signaalidest ükski ei puuduta teemat otseselt. TRL 4 on hinnang laboritingimustes tehtud kiibidemonstratsiooni põhjal.",
+   "uudsus": 4,
+   "moju": 3
+  },
   {
    "id": "a4a452ada003",
    "url": "https://www.nature.com/articles/s41586-026-11487-3",
@@ -3794,6 +3867,16 @@
   "e4da0e864a27": "2027-01-01",
   "5835376434a0": "2027-01-01",
   "dbfc016a9cf5": "2027-01-01",
-  "8d57ed3dd625": "2027-01-01"
+  "8d57ed3dd625": "2027-01-01",
+  "67a1fd49f875": "2027-01-02",
+  "ee544ee98e61": "2027-01-02",
+  "4f8a60e64187": "2027-01-02",
+  "8eeb0cb5734c": "2027-01-02",
+  "f179f9765184": "2027-01-02",
+  "1ba9c28dcf98": "2027-01-02",
+  "44ccd189caee": "2027-01-02",
+  "ef65ed2016cd": "2027-01-02",
+  "2c030d42b5d9": "2027-01-02",
+  "94c091bdb7f9": "2027-01-02"
  }
 }
